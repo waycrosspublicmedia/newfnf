@@ -1,0 +1,87 @@
+
+function dadSkin(){
+    return 'uiElements/notes/buttonsandnotes';
+}
+function bfSkin(){
+    return 'uiElements/notes/buttonsandnotes';
+}
+
+function quants(){
+    return false;
+}
+
+function noteSplash(offsets){
+    for(offset in offsets){
+        offset.y = -580;
+    }
+    offsets[0].x += 360;
+    offsets[1].x += 175;
+    offsets[2].x += -35;
+    offsets[3].x += -220;
+
+    offsets[4].x += 68;
+    offsets[4].y += -143;
+
+    offsets[5].x += 305;
+    offsets[5].y += 200;
+    offsets[6].x += -538;
+    offsets[6].y += 200;
+
+    return 'uiElements/notes/NOTESPLASH';
+}
+
+function offset(noteOff, strumOff, susOff){
+    noteOff[0].x = 26.5;
+    noteOff[1].x = -6;
+    noteOff[2].x = -38;
+    noteOff[3].x = -70.5;
+    noteOff[4].x = -430;
+    noteOff[5].x = -590;
+    noteOff[6].x = -347;
+
+    strumOff[0].x = -195;
+    strumOff[1].x = -62;
+    strumOff[2].x = 96;
+    strumOff[3].x = 226;
+    strumOff[4].x = -265;
+    for(i in 0...5){
+        noteOff[i].y = 3000;
+        strumOff[i].y = 262.5;
+        strumOff[i].x -= 45;
+        noteOff[i].x += 5;
+
+
+        susOff[i].y = -130;
+    }
+
+    for(i in 0...4){
+        susOff[i].x = 3;
+        susOff[i].y = 40;
+    }
+
+    for(i in 5...7){
+        noteOff[i].y = 3000;
+        strumOff[i].y = 262.5;
+        strumOff[i].x -= 45;
+        noteOff[i].x += 5;
+
+        
+        susOff[i].y = 220;
+    }
+    susOff[4].y += 115;
+
+    susOff[5].x = 253;
+    susOff[6].x = 609;
+
+    strumOff[4].y = 405;
+    strumOff[5].x = -970;
+    strumOff[5].y = 50;
+    strumOff[6].x = 20;
+    strumOff[6].y = 50;
+
+    noteOff[5].y += -130;
+    noteOff[6].y += -130;
+
+    noteOff[5].x += -12;
+    noteOff[6].x += -368;
+}

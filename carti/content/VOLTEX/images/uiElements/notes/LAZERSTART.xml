@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="LAZERSTART.png">
+	<!-- Created with Adobe Animate version 20.0.3.25487 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="L.LAZER INCOMING instance 10000" x="2" y="2" width="41" height="113"/>
+	<SubTexture name="R.LAZER INCOMING instance 10000" x="47" y="2" width="42" height="113"/>
+</TextureAtlas>

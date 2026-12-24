@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="GO!!.png">
+	<!-- Created with Adobe Animate version 20.0.3.25487 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Go appear instance 10000" x="2" y="2" width="425" height="185" frameX="-197" frameY="0" frameWidth="839" frameHeight="185"/>
+	<SubTexture name="Go appear instance 10001" x="431" y="2" width="472" height="177" frameX="-176" frameY="-4" frameWidth="839" frameHeight="185"/>
+	<SubTexture name="Go appear instance 10002" x="907" y="2" width="565" height="173" frameX="-131" frameY="-6" frameWidth="839" frameHeight="185"/>
+	<SubTexture name="Go appear instance 10003" x="2" y="191" width="657" height="165" frameX="-87" frameY="-10" frameWidth="839" frameHeight="185"/>
+	<SubTexture name="Go appear instance 10004" x="663" y="191" width="748" height="161" frameX="-44" frameY="-12" frameWidth="839" frameHeight="185"/>
+	<SubTexture name="Go appear instance 10005" x="2" y="360" width="839" height="166" frameX="0" frameY="-10" frameWidth="839" frameHeight="185"/>
+	<SubTexture name="Go appear instance 10006" x="845" y="360" width="480" height="171" frameX="-170" frameY="-7" frameWidth="839" frameHeight="185"/>
+	<SubTexture name="Go appear instance 10007" x="1329" y="360" width="496" height="177" frameX="-162" frameY="-4" frameWidth="839" frameHeight="185"/>
+	<SubTexture name="Go appear instance 10008" x="2" y="541" width="484" height="173" frameX="-168" frameY="-6" frameWidth="839" frameHeight="185"/>
+	<SubTexture name="Go appear instance 10009" x="490" y="541" width="496" height="177" frameX="-162" frameY="-4" frameWidth="839" frameHeight="185"/>
+	<SubTexture name="Go appear instance 10010" x="990" y="541" width="438" height="157" frameX="-191" frameY="-14" frameWidth="839" frameHeight="185"/>
+	<SubTexture name="Go appear instance 10011" x="1432" y="541" width="440" height="159" frameX="-190" frameY="-13" frameWidth="839" frameHeight="185"/>
+</TextureAtlas>

@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="MAXIMA.png">
+	<!-- Created with Adobe Animate version 20.0.3.25487 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="MAXIMA GO0000" x="2" y="2" width="180" height="233"/>
+	<SubTexture name="MAXIMA GO0001" x="186" y="2" width="180" height="233"/>
+	<SubTexture name="MAXIMA GO0002" x="370" y="2" width="180" height="233"/>
+	<SubTexture name="MAXIMA GO0003" x="554" y="2" width="180" height="233"/>
+	<SubTexture name="MAXIMA GO0004" x="738" y="2" width="180" height="233"/>
+	<SubTexture name="MAXIMA GO0005" x="922" y="2" width="180" height="233"/>
+	<SubTexture name="MAXIMA LISTEN0000" x="1106" y="2" width="181" height="233"/>
+	<SubTexture name="MAXIMA LISTEN0001" x="1291" y="2" width="181" height="233"/>
+	<SubTexture name="MAXIMA LISTEN0002" x="1476" y="2" width="181" height="233"/>
+	<SubTexture name="MAXIMA LISTEN0003" x="1661" y="2" width="181" height="233"/>
+	<SubTexture name="MAXIMA LISTEN0004" x="1846" y="2" width="181" height="233"/>
+	<SubTexture name="MAXIMA LISTEN0005" x="2" y="239" width="181" height="233"/>
+	<SubTexture name="MAXIMA LISTEN0006" x="187" y="239" width="181" height="233"/>
+	<SubTexture name="MAXIMA LISTEN0007" x="372" y="239" width="181" height="233"/>
+	<SubTexture name="MAXIMA LISTEN0008" x="557" y="239" width="181" height="233"/>
+	<SubTexture name="MAXIMA LISTEN0009" x="742" y="239" width="181" height="233"/>
+	<SubTexture name="MAXIMA LISTEN0010" x="927" y="239" width="181" height="233"/>
+	<SubTexture name="MAXIMA LISTEN0011" x="1112" y="239" width="181" height="233"/>
+	<SubTexture name="MAXIMA MAX STATIC0000" x="1297" y="239" width="181" height="233"/>
+	<SubTexture name="MAXIMA MAX STATIC0001" x="1482" y="239" width="181" height="233"/>
+	<SubTexture name="MAXIMA MAX STATIC0002" x="1667" y="239" width="181" height="233"/>
+	<SubTexture name="MAXIMA MAX STATIC0003" x="1852" y="239" width="181" height="233"/>
+	<SubTexture name="MAXIMA MAX STATIC0004" x="2" y="476" width="181" height="233"/>
+	<SubTexture name="MAXIMA MAX STATIC0005" x="187" y="476" width="181" height="233"/>
+	<SubTexture name="MAXIMA ONE MORE SET0000" x="372" y="476" width="181" height="233"/>
+	<SubTexture name="MAXIMA ONE MORE SET0001" x="557" y="476" width="181" height="233"/>
+	<SubTexture name="MAXIMA ONE MORE SET0002" x="742" y="476" width="181" height="233"/>
+	<SubTexture name="MAXIMA ONE MORE SET0003" x="927" y="476" width="181" height="233"/>
+	<SubTexture name="MAXIMA ONE MORE SET0004" x="1112" y="476" width="181" height="233"/>
+	<SubTexture name="MAXIMA ONE MORE SET0005" x="1297" y="476" width="181" height="233"/>
+	<SubTexture name="MAXIMA ONE MORE SET0006" x="1482" y="476" width="181" height="233"/>
+	<SubTexture name="MAXIMA ONE MORE SET0007" x="1667" y="476" width="181" height="233"/>
+	<SubTexture name="MAXIMA ONE MORE SET0008" x="1852" y="476" width="181" height="233"/>
+	<SubTexture name="MAXIMA ONE MORE SET0009" x="2" y="713" width="181" height="233"/>
+	<SubTexture name="MAXIMA ONE MORE SET0010" x="187" y="713" width="181" height="233"/>
+	<SubTexture name="MAXIMA ONE MORE SET0011" x="372" y="713" width="181" height="233"/>
+	<SubTexture name="MAXIMA STATIC0000" x="557" y="713" width="181" height="233"/>
+	<SubTexture name="MAXIMA STATIC0001" x="742" y="713" width="181" height="233"/>
+	<SubTexture name="MAXIMA STATIC0002" x="927" y="713" width="181" height="233"/>
+	<SubTexture name="MAXIMA STATIC0003" x="1112" y="713" width="181" height="233"/>
+	<SubTexture name="MAXIMA STATIC0004" x="1297" y="713" width="181" height="233"/>
+	<SubTexture name="MAXIMA STATIC0005" x="1482" y="713" width="181" height="233"/>
+</TextureAtlas>

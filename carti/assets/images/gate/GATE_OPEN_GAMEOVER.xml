@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="GATE_OPEN_GAMEOVER.png" width="5288" height="1102">
+	<SubTexture name="GATE OPEN FAILURE instance 10000" x="1975" y="1" width="655" height="360" frameX="-315" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN FAILURE instance 10001" x="1065" y="371" width="655" height="360" frameX="-315" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN FAILURE instance 10002" x="1638" y="741" width="655" height="360" frameX="-315" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN FAILURE instance 10003" x="1730" y="371" width="655" height="360" frameX="-315" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN FAILURE instance 10004" x="1730" y="371" width="655" height="360" frameX="-315" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN FAILURE instance 10005" x="1730" y="371" width="655" height="360" frameX="-315" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN FAILURE instance 10006" x="2303" y="741" width="655" height="360" frameX="-315" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN FAILURE instance 10007" x="2640" y="1" width="655" height="360" frameX="-315" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN FAILURE instance 10008" x="2395" y="371" width="655" height="360" frameX="-315" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN FAILURE instance 10009" x="2968" y="741" width="655" height="360" frameX="-315" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN FAILURE instance 10010" x="3305" y="1" width="655" height="360" frameX="-315" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN FAILURE instance 10011" x="3060" y="371" width="655" height="360" frameX="-315" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN FAILURE instance 10012" x="3633" y="741" width="655" height="360" frameX="-315" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN FAILURE instance 10013" x="3970" y="1" width="655" height="360" frameX="-315" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN FAILURE instance 10014" x="3725" y="371" width="653" height="360" frameX="-316" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN FAILURE instance 10015" x="4298" y="741" width="653" height="360" frameX="-316" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN FAILURE instance 10016" x="4635" y="1" width="652" height="360" frameX="-316" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN FAILURE instance 10017" x="1730" y="371" width="655" height="360" frameX="-315" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN FAILURE instance 10018" x="4388" y="371" width="641" height="360" frameX="-322" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN FAILURE instance 10019" x="1298" y="1" width="667" height="360" frameX="-309" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN FAILURE instance 10020" x="884" y="741" width="744" height="360" frameX="-270" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN FAILURE instance 10021" x="1" y="741" width="873" height="360" frameX="-206" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN FAILURE instance 10022" x="1" y="371" width="1054" height="360" frameX="-116" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN FAILURE instance 10023" x="1" y="1" width="1287" height="360" frameX="-0" frameY="-0" frameWidth="1287" frameHeight="360"/>
+</TextureAtlas>

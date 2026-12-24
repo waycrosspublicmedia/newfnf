@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="ONE.png">
+	<!-- Created with Adobe Animate version 20.0.3.25487 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="One static instance 10000" x="2" y="2" width="365" height="149"/>
+	<SubTexture name="One static instance 10001" x="371" y="2" width="365" height="149"/>
+	<SubTexture name="One static instance 10002" x="2" y="155" width="365" height="149"/>
+	<SubTexture name="One static instance 10003" x="371" y="155" width="365" height="149"/>
+	<SubTexture name="One static instance 10004" x="2" y="308" width="365" height="149"/>
+	<SubTexture name="One static instance 10005" x="371" y="308" width="365" height="149"/>
+	<SubTexture name="One static instance 10006" x="2" y="461" width="365" height="149"/>
+	<SubTexture name="One static instance 10007" x="371" y="461" width="365" height="149"/>
+	<SubTexture name="One static instance 10008" x="2" y="614" width="365" height="149"/>
+	<SubTexture name="One static instance 10009" x="371" y="614" width="365" height="149"/>
+	<SubTexture name="One static instance 10010" x="2" y="767" width="365" height="149"/>
+	<SubTexture name="One static instance 10011" x="371" y="767" width="365" height="149"/>
+</TextureAtlas>

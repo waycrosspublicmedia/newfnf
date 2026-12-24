@@ -1,0 +1,18 @@
+/* Base start-page styles; the Diesmos theme layer (diesmos-theme/theme.css + theme.js) restyles #start into the
+   hero layout used by the other ports. These rules only matter before theme.js runs or if it fails to load. */
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#160d2b;color:#fff;font-family:system-ui,sans-serif}
+#openfl-content{position:absolute;inset:0}
+#start{position:fixed;inset:0;display:grid;place-items:center;background:#160d2b;z-index:20}
+.boot-art{display:none}
+.boot-card{width:min(560px,92vw);max-height:96vh;overflow-y:auto;padding:24px 30px;background:#160d2b;border-top:4px solid #ff5cb8;border-radius:12px}
+.boot-logo{display:block;max-width:60%;margin:0 auto}
+.boot-card small{display:block;text-align:center;font-size:12px;color:#ff5cb8}
+h1{text-align:center;margin:8px 0}
+.boot-options{display:grid;gap:10px;margin:18px 0}
+button{width:100%;padding:14px;background:#ff5cb8;color:#160d2b;border:0;border-radius:10px;font-size:24px;cursor:pointer}
+.load-track{height:6px;margin-top:16px;background:#ffffff24;border-radius:3px;overflow:hidden}
+#boot-bar{height:100%;width:0;background:#ff5cb8}
+#progress{margin-top:10px;font-size:13px;color:#c9d3de}
+#error{position:fixed;inset:0;background:#160d2b;color:#fff;z-index:99;white-space:pre-wrap;padding:20px;overflow:auto}
+[hidden]{display:none!important}

@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="JUDGELINE.png">
+	<!-- Created with Adobe Animate version 20.0.3.25487 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="JUDGELINE instance 10000" x="2" y="2" width="480" height="33"/>
+	<SubTexture name="JUDGELINE instance 10001" x="486" y="2" width="480" height="33"/>
+	<SubTexture name="JUDGELINE instance 10002" x="2" y="39" width="480" height="33"/>
+	<SubTexture name="JUDGELINE instance 10003" x="486" y="39" width="480" height="33"/>
+	<SubTexture name="JUDGELINE instance 10004" x="2" y="76" width="480" height="33"/>
+	<SubTexture name="JUDGELINE instance 10005" x="486" y="76" width="480" height="33"/>
+	<SubTexture name="JUDGELINE instance 10006" x="2" y="113" width="480" height="33"/>
+	<SubTexture name="JUDGELINE instance 10007" x="486" y="113" width="480" height="33"/>
+	<SubTexture name="JUDGELINE instance 10008" x="2" y="150" width="480" height="33"/>
+	<SubTexture name="JUDGELINE instance 10009" x="486" y="150" width="480" height="33"/>
+	<SubTexture name="JUDGELINE instance 10010" x="2" y="187" width="480" height="33"/>
+	<SubTexture name="JUDGELINE instance 10011" x="486" y="187" width="480" height="33"/>
+	<SubTexture name="JUDGELINE instance 10012" x="2" y="224" width="480" height="33"/>
+	<SubTexture name="JUDGELINE instance 10013" x="486" y="224" width="480" height="33"/>
+	<SubTexture name="JUDGELINE instance 10014" x="2" y="261" width="480" height="33"/>
+	<SubTexture name="JUDGELINE instance 10015" x="486" y="261" width="480" height="33"/>
+	<SubTexture name="JUDGELINE instance 10016" x="2" y="298" width="480" height="33"/>
+	<SubTexture name="JUDGELINE instance 10017" x="486" y="298" width="480" height="33"/>
+	<SubTexture name="JUDGELINE instance 10018" x="2" y="335" width="480" height="33"/>
+	<SubTexture name="JUDGELINE instance 10019" x="486" y="335" width="480" height="33"/>
+	<SubTexture name="JUDGELINE instance 10020" x="2" y="372" width="480" height="33"/>
+	<SubTexture name="JUDGELINE instance 10021" x="486" y="372" width="480" height="33"/>
+	<SubTexture name="JUDGELINE instance 10022" x="2" y="409" width="480" height="33"/>
+	<SubTexture name="JUDGELINE instance 10023" x="486" y="409" width="480" height="33"/>
+</TextureAtlas>

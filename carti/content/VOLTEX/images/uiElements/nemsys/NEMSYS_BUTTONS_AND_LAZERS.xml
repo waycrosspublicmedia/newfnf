@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="NEMSYS_BUTTONS_AND_LAZERS.png" width="521" height="508">
+	<SubTexture name="BT-A0000" x="448" y="127" width="69" height="51" frameX="-2" frameY="-2" frameWidth="79" frameHeight="58"/>
+	<SubTexture name="BT-A press0000" x="448" y="73" width="69" height="51" frameX="-6" frameY="-25" frameWidth="86" frameHeight="85"/>
+	<SubTexture name="BT-A press0001" x="305" y="130" width="69" height="73" rotated="true" frameX="-4" frameY="-8" frameWidth="86" frameHeight="85"/>
+	<SubTexture name="BT-A press0002" x="303" y="303" width="73" height="69" frameX="-4" frameY="-8" frameWidth="86" frameHeight="85"/>
+	<SubTexture name="BT-A press0003" x="77" y="349" width="73" height="68" frameX="-4" frameY="-8" frameWidth="86" frameHeight="85"/>
+	<SubTexture name="BT-A press0004" x="231" y="77" width="70" height="74" rotated="true" frameX="-4" frameY="-8" frameWidth="86" frameHeight="85"/>
+	<SubTexture name="BT-A press0005" x="377" y="75" width="68" height="73" rotated="true" frameX="-4" frameY="-8" frameWidth="86" frameHeight="85"/>
+	<SubTexture name="BT-B0000" x="452" y="289" width="68" height="50" frameX="-3" frameY="-2" frameWidth="77" frameHeight="58"/>
+	<SubTexture name="BT-B press0000" x="77" y="420" width="67" height="50" frameX="-7" frameY="-31" frameWidth="85" frameHeight="91"/>
+	<SubTexture name="BT-B press0001" x="155" y="1" width="72" height="74" frameX="-4" frameY="-9" frameWidth="85" frameHeight="91"/>
+	<SubTexture name="BT-B press0002" x="156" y="78" width="72" height="73" frameX="-4" frameY="-9" frameWidth="85" frameHeight="91"/>
+	<SubTexture name="BT-B press0003" x="231" y="154" width="71" height="72" frameX="-4" frameY="-9" frameWidth="85" frameHeight="91"/>
+	<SubTexture name="BT-B press0004" x="1" y="1" width="74" height="75" frameX="-4" frameY="-9" frameWidth="85" frameHeight="91"/>
+	<SubTexture name="BT-B press0005" x="1" y="274" width="71" height="72" frameX="-4" frameY="-9" frameWidth="85" frameHeight="91"/>
+	<SubTexture name="BT-C0000" x="1" y="421" width="67" height="50" frameX="-2" frameY="-2" frameWidth="76" frameHeight="58"/>
+	<SubTexture name="BT-C press0000" x="432" y="447" width="68" height="50" frameX="-7" frameY="-31" frameWidth="85" frameHeight="91"/>
+	<SubTexture name="BT-C press0001" x="1" y="200" width="74" height="71" rotated="true" frameX="-6" frameY="-9" frameWidth="85" frameHeight="91"/>
+	<SubTexture name="BT-C press0002" x="230" y="1" width="71" height="73" frameX="-6" frameY="-9" frameWidth="85" frameHeight="91"/>
+	<SubTexture name="BT-C press0003" x="153" y="274" width="71" height="72" frameX="-6" frameY="-9" frameWidth="85" frameHeight="91"/>
+	<SubTexture name="BT-C press0004" x="1" y="79" width="75" height="73" rotated="true" frameX="-4" frameY="-9" frameWidth="85" frameHeight="91"/>
+	<SubTexture name="BT-C press0005" x="75" y="275" width="72" height="71" rotated="true" frameX="-6" frameY="-9" frameWidth="85" frameHeight="91"/>
+	<SubTexture name="BT-D0000" x="448" y="181" width="69" height="51" frameX="-2" frameY="-2" frameWidth="78" frameHeight="58"/>
+	<SubTexture name="BT-D press0000" x="448" y="235" width="68" height="51" frameX="-7" frameY="-25" frameWidth="86" frameHeight="85"/>
+	<SubTexture name="BT-D press0001" x="227" y="347" width="73" height="69" frameX="-4" frameY="-8" frameWidth="86" frameHeight="85"/>
+	<SubTexture name="BT-D press0002" x="1" y="349" width="73" height="69" frameX="-4" frameY="-8" frameWidth="86" frameHeight="85"/>
+	<SubTexture name="BT-D press0003" x="377" y="151" width="68" height="73" rotated="true" frameX="-4" frameY="-8" frameWidth="86" frameHeight="85"/>
+	<SubTexture name="BT-D press0004" x="227" y="274" width="73" height="70" frameX="-4" frameY="-8" frameWidth="86" frameHeight="85"/>
+	<SubTexture name="BT-D press0005" x="377" y="227" width="68" height="73" rotated="true" frameX="-4" frameY="-8" frameWidth="86" frameHeight="85"/>
+	<SubTexture name="FX0000" x="1" y="474" width="113" height="25" frameX="-0" frameY="-2" frameWidth="118" frameHeight="31"/>
+	<SubTexture name="FX press0000" x="147" y="421" width="115" height="28" frameX="-12" frameY="-19" frameWidth="142" frameHeight="63"/>
+	<SubTexture name="FX press0001" x="1" y="155" width="126" height="42" frameX="-6" frameY="-8" frameWidth="142" frameHeight="63"/>
+	<SubTexture name="FX press0002" x="153" y="230" width="126" height="41" frameX="-6" frameY="-8" frameWidth="142" frameHeight="63"/>
+	<SubTexture name="FX press0003" x="304" y="1" width="40" height="126" rotated="true" frameX="-6" frameY="-8" frameWidth="142" frameHeight="63"/>
+	<SubTexture name="FX press0004" x="303" y="375" width="126" height="39" frameX="-6" frameY="-8" frameWidth="142" frameHeight="63"/>
+	<SubTexture name="FX press0005" x="303" y="417" width="126" height="39" frameX="-6" frameY="-8" frameWidth="142" frameHeight="63"/>
+	<SubTexture name="KNOB L0000" x="278" y="459" width="62" height="48" frameX="-0" frameY="-5" frameWidth="66" frameHeight="66"/>
+	<SubTexture name="KNOB L press0000" x="213" y="452" width="62" height="48" frameX="-9" frameY="-10" frameWidth="83" frameHeight="80"/>
+	<SubTexture name="KNOB L press0001" x="78" y="1" width="74" height="75" frameX="-2" frameY="-0" frameWidth="83" frameHeight="80"/>
+	<SubTexture name="KNOB L press0002" x="156" y="154" width="72" height="73" frameX="-3" frameY="-1" frameWidth="83" frameHeight="80"/>
+	<SubTexture name="KNOB L press0003" x="347" y="1" width="70" height="71" frameX="-4" frameY="-2" frameWidth="83" frameHeight="80"/>
+	<SubTexture name="KNOB L press0004" x="379" y="303" width="70" height="69" frameX="-4" frameY="-3" frameWidth="83" frameHeight="80"/>
+	<SubTexture name="KNOB L press0005" x="432" y="375" width="68" height="69" frameX="-5" frameY="-3" frameWidth="83" frameHeight="80"/>
+	<SubTexture name="KNOB R0000" x="343" y="459" width="61" height="48" frameX="-0" frameY="-1" frameWidth="65" frameHeight="58"/>
+	<SubTexture name="KNOB R press0000" x="147" y="452" width="63" height="48" frameX="-6" frameY="-10" frameWidth="82" frameHeight="80"/>
+	<SubTexture name="KNOB R press0001" x="79" y="79" width="74" height="73" rotated="true" frameX="-2" frameY="-0" frameWidth="82" frameHeight="80"/>
+	<SubTexture name="KNOB R press0002" x="78" y="200" width="72" height="72" frameX="-3" frameY="-1" frameWidth="82" frameHeight="80"/>
+	<SubTexture name="KNOB R press0003" x="303" y="229" width="71" height="71" frameX="-3" frameY="-2" frameWidth="82" frameHeight="80"/>
+	<SubTexture name="KNOB R press0004" x="153" y="349" width="69" height="69" frameX="-4" frameY="-3" frameWidth="82" frameHeight="80"/>
+	<SubTexture name="KNOB R press0005" x="420" y="1" width="69" height="69" frameX="-4" frameY="-3" frameWidth="82" frameHeight="80"/>
+</TextureAtlas>
