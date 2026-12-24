@@ -1,0 +1,21 @@
+:root{color-scheme:dark}
+@font-face{font-family:Voiid;src:url("assets/fonts/vcr.ttf") format("truetype");font-display:swap}
+#voiid-start,#song-loading{position:fixed;inset:0;box-sizing:border-box;color:#fff;font-family:Voiid,monospace;text-align:center;background-color:#10091c}
+#voiid-start{z-index:10;display:grid;place-items:center;overflow:auto;padding:clamp(10px,3vh,28px);background-image:radial-gradient(ellipse at 50% 45%,#140a2480,#090510ee),url("assets/images/main%20menu/new/3_BG.png");background-size:cover;background-position:center}
+.boot-card{width:min(100%,32rem);display:grid;justify-items:center;gap:clamp(10px,2vh,22px)}
+.boot-logo{display:block;width:min(100%,449px);height:auto;max-height:48dvh;object-fit:contain;filter:drop-shadow(0 8px 24px #000)}
+#voiid-start #play{min-width:min(16rem,100%);padding:.65em 1.15em;font:inherit;font-size:clamp(18px,3vw,28px);color:white;background:linear-gradient(#7d43b2,#462272);border:1px solid #dcacff;border-radius:.45rem;box-shadow:0 4px 0 #200e35,0 8px 30px #190b2f;cursor:pointer}
+#voiid-start #play:hover:not(:disabled){background:linear-gradient(#9552cc,#5e318e)}
+#voiid-start #play:disabled{opacity:.65;cursor:wait}
+#voiid-start :focus-visible{outline:3px solid #fff;outline-offset:4px}
+.boot-options{display:flex;flex-wrap:wrap;justify-content:center;gap:.55rem;padding:.35rem}
+.boot-options label{display:flex;align-items:center;gap:.45rem;padding:.55rem .75rem;border-radius:.45rem;background:#160e25e6;border:1px solid #a380bc66;cursor:pointer}
+.boot-options input{margin:0;accent-color:#b774ed}
+#song-loading{z-index:20;display:grid;align-items:end;justify-items:center;padding:clamp(14px,5vh,54px) 16px max(clamp(14px,5vh,54px),env(safe-area-inset-bottom));background-image:linear-gradient(transparent 46%,#10091cea),url("assets/images/loading/loadingscreen.png");background-size:100% 100%,contain;background-repeat:no-repeat;background-position:center}
+.loading-card{box-sizing:border-box;width:min(100%,38rem);padding:clamp(12px,2.5vh,22px);border:1px solid #c49ae68c;border-radius:.65rem;background:#140c20ed;box-shadow:0 10px 40px #000a}
+#loading-status{font-size:clamp(15px,3vw,22px);overflow-wrap:anywhere}
+#loading-progress{display:block;width:100%;height:.8rem;margin-top:.65rem;accent-color:#ca88ff}
+#error{z-index:30!important}
+@media(max-height:420px){.boot-logo{max-height:40dvh}.boot-options label{padding:.35rem .6rem}}
+
+#song-loading[hidden],#loading-progress[hidden]{display:none}
