@@ -1,0 +1,66 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [40, 140],
+			"anim": "idle",
+			"fps": 24,
+			"name": "IDLE",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [147, 101],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "DOWN",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [89, 115],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "RIGHT",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [51, 184],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "UP",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [65, 133],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "LEFT",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/telmex",
+	"position": [50, 200],
+	"dance_every_num_beats": 2,
+	"player_camera_position": [
+		0,
+		0
+	],
+	"healthicon": "cedric",
+	"swap_sing_sides": false,
+	"vslice_sustains": true,
+	"flip_x": false,
+	"healthbar_colors": [42, 51, 255],
+	"camera_position": [0, -40],
+	"player_position": [
+		0,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 0.9,
+	"_editor_isPlayer": false
+}

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="agus-granite.png">
+<SubTexture name="whenhacestusmomosenelxmlbutnadielosveranopapu0000" x="0" y="0" width="374" height="580" frameX="-123" frameY="-52" frameWidth="598" frameHeight="610" />
+<SubTexture name="whenhacestusmomosenelxmlbutnadielosveranopapu0001" x="374" y="0" width="370" height="581" frameX="-126" frameY="-51" frameWidth="598" frameHeight="610" />
+<SubTexture name="whenhacestusmomosenelxmlbutnadielosveranopapu0002" x="0" y="581" width="372" height="584" frameX="-124" frameY="-47" frameWidth="598" frameHeight="610" />
+<SubTexture name="whenhacestusmomosenelxmlbutnadielosveranopapu0003" x="372" y="581" width="373" height="590" frameX="-123" frameY="-41" frameWidth="598" frameHeight="610" />
+<SubTexture name="whenhacestusmomosenelxmlbutnadielosveranopapu0004" x="0" y="1171" width="373" height="591" frameX="-123" frameY="-40" frameWidth="598" frameHeight="610" />
+</TextureAtlas>

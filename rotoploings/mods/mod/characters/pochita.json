@@ -1,0 +1,34 @@
+{
+	"animations": [
+		{
+			"offsets": [-42, 221],
+			"loop": true,
+			"fps": 2,
+			"anim": "idle",
+			"indices": [],
+			"name": "pochita"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/POCHITA",
+	"position": [-350, 30],
+	"dance_every_num_beats": 2,
+	"player_camera_position": [
+		0,
+		0
+	],
+	"healthicon": "face",
+	"swap_sing_sides": false,
+	"vslice_sustains": false,
+	"flip_x": false,
+	"healthbar_colors": [161, 161, 161],
+	"camera_position": [110, 370],
+	"player_position": [
+		0,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 0.25,
+	"_editor_isPlayer": false
+}

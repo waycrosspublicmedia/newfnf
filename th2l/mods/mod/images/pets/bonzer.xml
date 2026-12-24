@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="bonzer.png">
+<SubTexture name="idle0000" x="0" y="0" width="122" height="154" frameX="-42" frameY="-30" frameWidth="200" frameHeight="200" />
+<SubTexture name="idle0001" x="122" y="0" width="123" height="154" frameX="-41" frameY="-30" frameWidth="200" frameHeight="200" />
+</TextureAtlas>

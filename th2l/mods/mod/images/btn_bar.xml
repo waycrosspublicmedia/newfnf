@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="btn_bar.png">
+<SubTexture name="0a0000" x="0" y="0" width="81" height="81" frameX="0" frameY="0" frameWidth="81" frameHeight="81" />
+<SubTexture name="1a0000" x="162" y="99" width="51" height="9" frameX="-15" frameY="-72" frameWidth="81" frameHeight="81" />
+<SubTexture name="2a0000" x="162" y="78" width="71" height="21" frameX="-5" frameY="-60" frameWidth="81" frameHeight="81" />
+<SubTexture name="3a0000" x="162" y="45" width="80" height="33" frameX="-1" frameY="-48" frameWidth="81" frameHeight="81" />
+<SubTexture name="4a0000" x="162" y="0" width="81" height="45" frameX="0" frameY="-36" frameWidth="81" frameHeight="81" />
+<SubTexture name="5a0000" x="81" y="81" width="81" height="57" frameX="0" frameY="-24" frameWidth="81" frameHeight="81" />
+<SubTexture name="6a0000" x="0" y="81" width="81" height="69" frameX="0" frameY="-12" frameWidth="81" frameHeight="81" />
+<SubTexture name="7a0000" x="81" y="0" width="81" height="81" frameX="0" frameY="0" frameWidth="81" frameHeight="81" />
+</TextureAtlas>

@@ -1,0 +1,11 @@
+{
+  "name": "TH2L",
+  "storyMode": false,
+  "titleImage": false,
+  "loadingImage": true,
+  "portCredit": "Ported by Diesmos Games - Build 63 - 2026-12-23 15:51",
+  "menuAssets": [],
+  "songs": [
+    "begin"
+  ]
+}

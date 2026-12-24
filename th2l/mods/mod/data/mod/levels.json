@@ -1,0 +1,21 @@
+{
+    "pLvl_mei": 1,
+    "wLvl_mei": 2,
+    "sLvl_mei": 3,
+    "bLvl_mei": 4,
+
+    "pLvl_seiko": 5,
+    "wLvl_seiko": 6,
+    "sLvl_seiko": 7,
+    "bLvl_seiko": 8,
+
+    "pLvl_hailey": 9,
+    "wLvl_hailey": 10,
+    "sLvl_hailey": 11,
+    "bLvl_hailey": 12,
+
+    "pLvl_shifumi": 13,
+    "wLvl_shifumi": 14,
+    "sLvl_shifumi": 15,
+    "bLvl_shifumi": 16
+}

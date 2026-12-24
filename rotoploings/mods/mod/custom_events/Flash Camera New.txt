@@ -1,0 +1,4 @@
+Flashes Camera
+
+Value 1: speed
+Value 2: Alpha (start) - default is at 0.7

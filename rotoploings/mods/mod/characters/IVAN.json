@@ -1,0 +1,66 @@
+{
+	"animations": [
+		{
+			"offsets": [-88, 8],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "idle"
+		},
+		{
+			"offsets": [-88, 8],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "down"
+		},
+		{
+			"offsets": [-88, 8],
+			"loop": false,
+			"fps": 12,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "left"
+		},
+		{
+			"offsets": [-88, 8],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "right"
+		},
+		{
+			"offsets": [-88, 8],
+			"loop": false,
+			"fps": 12,
+			"anim": "singUP",
+			"indices": [],
+			"name": "up"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/IVAN",
+	"position": [-30, 150],
+	"dance_every_num_beats": 2,
+	"player_camera_position": [
+		0,
+		0
+	],
+	"healthicon": "ivan",
+	"swap_sing_sides": false,
+	"vslice_sustains": false,
+	"flip_x": false,
+	"healthbar_colors": [68, 78, 106],
+	"camera_position": [170, -70],
+	"player_position": [
+		0,
+		0
+	],
+	"sing_duration": 6.1,
+	"scale": 1.3,
+	"_editor_isPlayer": false
+}

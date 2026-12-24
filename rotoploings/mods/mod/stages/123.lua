@@ -1,0 +1,33 @@
+function onCreate()
+    makeLuaSprite('sprite1', 'bgs/bgyagopizza/solynube', -1819, -1341)
+    setScrollFactor('sprite1', 0.2, 0.3)
+    scaleObject('sprite1', 2, 2)
+    setProperty('sprite1.antialiasing', true)
+    addLuaSprite('sprite1', false)
+
+    makeAnimatedLuaSprite('sprite2', 'bgs/bgyagopizza/stillwater', -2258, 483)
+    addAnimationByPrefix('sprite2', 'idle', 'stillwater', 24, true)
+    setScrollFactor('sprite2', 0.3, 0.5)
+    scaleObject('sprite2', 2, 2)
+    setProperty('sprite2.antialiasing', true)
+    addLuaSprite('sprite2', false)
+
+    makeLuaSprite('sprite3', 'bgs/bgyagopizza/nose', -2262, -479)
+    setScrollFactor('sprite3', 0.9, 0.9)
+    scaleObject('sprite3', 2, 2)
+    setProperty('sprite3.antialiasing', true)
+    addLuaSprite('sprite3', false)
+
+    makeLuaSprite('sprite4', 'bgs/bgyagopizza/floorr', -2144, -1277)
+    setScrollFactor('sprite4', 1, 1)
+    scaleObject('sprite4', 2, 2)
+    setProperty('sprite4.antialiasing', true)
+    addLuaSprite('sprite4', false)
+
+    makeLuaSprite('sprite5', 'bgs/bgyagopizza/light', -1787, -879)
+    setBlendMode('sprite5', 'add')
+    setScrollFactor('sprite5', 1, 1)
+    scaleObject('sprite5', 1.6, 1.6)
+    setProperty('sprite5.antialiasing', true)
+    addLuaSprite('sprite5', true)
+end

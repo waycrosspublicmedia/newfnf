@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="fly.png">
+<SubTexture name="idle0000" x="515" y="0" width="336" height="167" frameX="-25" frameY="-18" frameWidth="400" frameHeight="200" />
+<SubTexture name="idle0001" x="0" y="180" width="347" height="169" frameX="-26" frameY="-16" frameWidth="400" frameHeight="200" />
+<SubTexture name="anim0000" x="0" y="0" width="258" height="180" frameX="-74" frameY="-12" frameWidth="400" frameHeight="200" />
+<SubTexture name="anim0001" x="258" y="0" width="257" height="179" frameX="-76" frameY="-13" frameWidth="400" frameHeight="200" />
+</TextureAtlas>

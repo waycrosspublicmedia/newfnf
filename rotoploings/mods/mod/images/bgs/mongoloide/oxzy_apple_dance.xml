@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="oxzy_apple_dance.png">
+	<!-- Created with Adobe Animate version 21.0.7.42652 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="dance idle0000" x="0" y="0" width="263" height="253"/>
+	<SubTexture name="dance idle0001" x="263" y="0" width="261" height="253" frameX="-1" frameY="0" frameWidth="263" frameHeight="253"/>
+	<SubTexture name="dance idle0002" x="0" y="0" width="263" height="253"/>
+	<SubTexture name="dance idle0003" x="263" y="0" width="261" height="253" frameX="-1" frameY="0" frameWidth="263" frameHeight="253"/>
+	<SubTexture name="dance idle0004" x="524" y="0" width="263" height="253"/>
+	<SubTexture name="dance idle0005" x="0" y="253" width="261" height="253" frameX="-1" frameY="0" frameWidth="263" frameHeight="253"/>
+	<SubTexture name="dance idle0006" x="0" y="0" width="263" height="253"/>
+	<SubTexture name="dance idle0007" x="263" y="0" width="261" height="253" frameX="-1" frameY="0" frameWidth="263" frameHeight="253"/>
+	<SubTexture name="dance idle0008" x="0" y="0" width="263" height="253"/>
+	<SubTexture name="dance idle0009" x="263" y="0" width="261" height="253" frameX="-1" frameY="0" frameWidth="263" frameHeight="253"/>
+	<SubTexture name="dance idle0010" x="0" y="0" width="263" height="253"/>
+	<SubTexture name="dance idle0011" x="263" y="0" width="261" height="253" frameX="-1" frameY="0" frameWidth="263" frameHeight="253"/>
+	<SubTexture name="dance idle0012" x="0" y="0" width="263" height="253"/>
+	<SubTexture name="dance idle0013" x="263" y="0" width="261" height="253" frameX="-1" frameY="0" frameWidth="263" frameHeight="253"/>
+</TextureAtlas>

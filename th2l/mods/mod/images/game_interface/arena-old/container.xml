@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="container.png">
+<SubTexture name="idle0000" x="0" y="0" width="147" height="162" frameX="-17" frameY="-14" frameWidth="170" frameHeight="170" />
+<SubTexture name="idle0001" x="147" y="0" width="148" height="162" frameX="-16" frameY="-14" frameWidth="170" frameHeight="170" />
+<SubTexture name="anim0000" x="137" y="162" width="128" height="130" frameX="-24" frameY="-21" frameWidth="170" frameHeight="170" />
+<SubTexture name="anim0001" x="295" y="0" width="145" height="150" frameX="-14" frameY="-13" frameWidth="170" frameHeight="170" />
+<SubTexture name="anim0002" x="0" y="162" width="137" height="139" frameX="-19" frameY="-17" frameWidth="170" frameHeight="170" />
+<SubTexture name="sun0000" x="0" y="301" width="94" height="94" frameX="-11" frameY="-11" frameWidth="110" frameHeight="110" />
+<SubTexture name="sun0001" x="94" y="301" width="94" height="94" frameX="-11" frameY="-11" frameWidth="110" frameHeight="110" />
+<SubTexture name="take0000" x="265" y="162" width="114" height="114" frameX="-1" frameY="-1" frameWidth="110" frameHeight="110" />
+</TextureAtlas>

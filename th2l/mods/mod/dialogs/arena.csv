@@ -1,0 +1,42 @@
+sep=;
+ID;ES;EN;
+left;RESTANTES;LEFT;
+round;RONDA;ROUND
+cleared;¡DESPEJADO!;CLEARED!
+deactivate;Defusa la Bomba;Deactivate the Bomb
+leaving;Irte ahora te recompensará con;Leaving now will reward you with
+cds;Discos;CDs
+shards;Fragmentos;Shards
+cardsA;Compra una Ventaja;Buy an Advantage
+cardsB;¿Esta es tu Desventaja?;Is this your Disadvantage?
+newThreat;¡Nueva Amenaza!;New Threat!
+oneRound;¡Las cartas solo duran una ronda!;The cards only last one round!
+a1;Cura todos tus puntos de vida;Heal all your Heal Points
+a2;Aumenta 2 puntos de daño;Increases damage by 2 points
+a3;Mejora el Bloqueo-Alterno;Improves Switch-Block
+a4;Activa un Escudo;Creates a Shield
+a5;Revives al morir una vez (permanente);You revive after dying once (permanent)
+a6;Inhabilita a "Bloom";Disables "Bloom"
+b1;Nada, suertudo.;Nothing, lucky you.
+b2;Disminuye el Tiempo;Decrease the Time
+b3;Te ciega;Blinds you
+b4;-5 PV para ambos luchadores;-5 HP for both fighters
+b5;Agrega otro enemigo;Adds another enemy
+b6;El "Sol" es mas agresivo;The "Sun" is more aggressive
+tokens;Fichas;Tokens
+buyA;Adquirir por;Pick up for
+skipA;Saltar >;Skip >
+buyB;Saltar por;Skip for 
+skipB;Adquitir >;Pick up >
+bloom;Solo estorbará;It's just in the way;
+bunjo;Acaricialo cuando se enrojezca;Pet it when it turns red;
+sun;Cúbrete hasta que se vaya;Cover yourself until it's gone;
+vora;Intercambia repetidas veces;Switch repeatedly;
+doppel;Cancelará tus ataques;It will cancel your attacks;
+angel;Anula su Ritual con Cancel, Parry o Bloqueo-Alterno;Disable its ritual with Cancel, Parry, or Switch-Block
+dice;Si el contador llega a 0, usa el Bloqueo-Alterno;If the counter reaches 0, Switch-Block
+ready;OK;OK
+enemies;Enemigos;Enemies
+leave;Vete.;Leave.
+gameover;Perdiste.;Game Over.
+maxRigor;RIGOR MORTIS;RIGOR MORTIS

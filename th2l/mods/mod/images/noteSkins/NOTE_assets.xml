@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="NOTE_assets.png">
+<SubTexture name="arrowDOWN0000" x="204" y="38" width="1" height="1" frameX="0" frameY="0" frameWidth="0" frameHeight="0" />
+<SubTexture name="blue0000" x="79" y="79" width="79" height="79" frameX="-11" frameY="0" frameWidth="79" frameHeight="79" />
+<SubTexture name="blue hold piece0000" x="158" y="38" width="46" height="20" frameX="-7" frameY="0" frameWidth="68" frameHeight="20" />
+<SubTexture name="blue hold end0000" x="158" y="0" width="79" height="1" frameX="-62" frameY="-59" frameWidth="79" frameHeight="38" />
+
+<SubTexture name="arrowLEFT0000" x="204" y="38" width="1" height="1" frameX="0" frameY="0" frameWidth="0" frameHeight="0" />
+<SubTexture name="purple0000" x="0" y="79" width="79" height="79" frameX="-11" frameY="0" frameWidth="79" frameHeight="79" />
+<SubTexture name="purple hold piece0000" x="158" y="38" width="46" height="20" frameX="-7" frameY="0" frameWidth="68" frameHeight="20" />
+<SubTexture name="purple hold end0000" x="158" y="0" width="79" height="1" frameX="-62" frameY="-59" frameWidth="79" frameHeight="38" />
+
+<SubTexture name="arrowUP0000" x="204" y="38" width="1" height="1" frameX="0" frameY="0" frameWidth="0" frameHeight="0" />
+<SubTexture name="green0000" x="79" y="0" width="79" height="79" frameX="-11" frameY="0" frameWidth="79" frameHeight="79" />
+<SubTexture name="green hold piece0000" x="158" y="38" width="46" height="20" frameX="-7" frameY="0" frameWidth="68" frameHeight="20" />
+<SubTexture name="green hold end0000" x="158" y="0" width="79" height="1" frameX="-62" frameY="-59" frameWidth="79" frameHeight="38" />
+
+<SubTexture name="arrowRIGHT0000" x="204" y="38" width="1" height="1" frameX="0" frameY="0" frameWidth="0" frameHeight="0" />
+<SubTexture name="red0000" x="0" y="0" width="79" height="79" frameX="-11" frameY="0" frameWidth="79" frameHeight="79" />
+<SubTexture name="red hold piece0000" x="158" y="38" width="46" height="20" frameX="-7" frameY="0" frameWidth="68" frameHeight="20" />
+<SubTexture name="red hold end0000" x="158" y="0" width="79" height="1" frameX="-62" frameY="-59" frameWidth="79" frameHeight="38" />
+
+</TextureAtlas>

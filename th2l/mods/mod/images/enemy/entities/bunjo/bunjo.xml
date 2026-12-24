@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="bunjo.png">
+<SubTexture name="idle0000" x="179" y="0" width="183" height="157" frameX="-15" frameY="-30" frameWidth="200" frameHeight="200" />
+<SubTexture name="idle0001" x="0" y="0" width="179" height="158" frameX="-17" frameY="-30" frameWidth="200" frameHeight="200" />
+<SubTexture name="idle0002" x="0" y="158" width="183" height="155" frameX="-16" frameY="-31" frameWidth="200" frameHeight="200" />
+<SubTexture name="anim0000" x="362" y="155" width="180" height="153" frameX="-17" frameY="-33" frameWidth="200" frameHeight="200" />
+<SubTexture name="anim0001" x="183" y="158" width="176" height="155" frameX="-20" frameY="-33" frameWidth="200" frameHeight="200" />
+<SubTexture name="anim0002" x="0" y="313" width="168" height="147" frameX="-21" frameY="-36" frameWidth="200" frameHeight="200" />
+<SubTexture name="anim0003" x="168" y="313" width="182" height="145" frameX="-7" frameY="-42" frameWidth="200" frameHeight="200" />
+<SubTexture name="anim0004" x="362" y="0" width="193" height="155" frameX="-6" frameY="-30" frameWidth="200" frameHeight="200" />
+</TextureAtlas>

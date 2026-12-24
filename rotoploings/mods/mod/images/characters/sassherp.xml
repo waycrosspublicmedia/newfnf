@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="sassherp.png">
+<SubTexture name="sasidle0000" x="0" y="0" width="478" height="475" frameX="-169" frameY="-200" frameWidth="766" frameHeight="800" />
+<SubTexture name="sasidle0001" x="478" y="0" width="490" height="496" frameX="-155" frameY="-178" frameWidth="766" frameHeight="800" />
+<SubTexture name="sasidle0002" x="968" y="0" width="480" height="478" frameX="-168" frameY="-196" frameWidth="766" frameHeight="800" />
+<SubTexture name="sasidle0003" x="0" y="496" width="478" height="476" frameX="-170" frameY="-198" frameWidth="766" frameHeight="800" />
+<SubTexture name="sasidle0004" x="478" y="496" width="476" height="476" frameX="-172" frameY="-198" frameWidth="766" frameHeight="800" />
+<SubTexture name="sasleft0000" x="954" y="496" width="388" height="468" frameX="-125" frameY="-205" frameWidth="766" frameHeight="800" />
+<SubTexture name="sasleft0001" x="0" y="972" width="387" height="478" frameX="-140" frameY="-196" frameWidth="766" frameHeight="800" />
+<SubTexture name="sasdown0000" x="387" y="972" width="574" height="344" frameX="-120" frameY="-332" frameWidth="766" frameHeight="800" />
+<SubTexture name="sasdown0001" x="961" y="972" width="541" height="375" frameX="-137" frameY="-298" frameWidth="766" frameHeight="800" />
+<SubTexture name="sasup0000" x="0" y="1450" width="463" height="491" frameX="-174" frameY="-177" frameWidth="766" frameHeight="800" />
+<SubTexture name="sasup0001" x="463" y="1450" width="463" height="474" frameX="-180" frameY="-195" frameWidth="766" frameHeight="800" />
+<SubTexture name="sasright0000" x="926" y="1450" width="504" height="469" frameX="-295" frameY="-189" frameWidth="766" frameHeight="800" />
+<SubTexture name="sasright0001" x="0" y="1941" width="467" height="472" frameX="-339" frameY="-185" frameWidth="766" frameHeight="800" />
+<SubTexture name="sasmiss0000" x="467" y="1941" width="421" height="389" frameX="-205" frameY="-244" frameWidth="766" frameHeight="800" />
+<SubTexture name="sasmiss0001" x="888" y="1941" width="390" height="390" frameX="-218" frameY="-243" frameWidth="766" frameHeight="800" />
+</TextureAtlas>

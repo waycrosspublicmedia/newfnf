@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="lalusi.png">
+	<!-- Created with Adobe Animate version 19.2.1.408 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="lalusi0000" x="0" y="0" width="315" height="610"/>
+	<SubTexture name="lalusi0001" x="0" y="0" width="315" height="610"/>
+	<SubTexture name="lalusi0002" x="0" y="0" width="315" height="610"/>
+	<SubTexture name="lalusi0003" x="0" y="0" width="315" height="610"/>
+	<SubTexture name="lalusi0004" x="0" y="0" width="315" height="610"/>
+	<SubTexture name="lalusi0005" x="0" y="0" width="315" height="610"/>
+	<SubTexture name="lalusi0006" x="0" y="0" width="315" height="610"/>
+	<SubTexture name="lalusi0007" x="315" y="0" width="315" height="610"/>
+	<SubTexture name="lalusi0008" x="315" y="0" width="315" height="610"/>
+	<SubTexture name="lalusi0009" x="315" y="0" width="315" height="610"/>
+	<SubTexture name="lalusi0010" x="315" y="0" width="315" height="610"/>
+	<SubTexture name="lalusi0011" x="315" y="0" width="315" height="610"/>
+	<SubTexture name="lalusi0012" x="315" y="0" width="315" height="610"/>
+	<SubTexture name="lalusi0013" x="315" y="0" width="315" height="610"/>
+</TextureAtlas>

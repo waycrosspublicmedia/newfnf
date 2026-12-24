@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="miku.png">
+<SubTexture name="idle0000" x="197" y="0" width="198" height="176" frameX="-24" frameY="-51" frameWidth="250" frameHeight="250" />
+<SubTexture name="idle0001" x="0" y="177" width="199" height="173" frameX="-22" frameY="-52" frameWidth="250" frameHeight="250" />
+<SubTexture name="idle0002" x="0" y="0" width="197" height="177" frameX="-24" frameY="-52" frameWidth="250" frameHeight="250" />
+</TextureAtlas>

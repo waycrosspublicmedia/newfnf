@@ -1,0 +1,3 @@
+pone lyrics en un personaje y asi
+value 1: char
+value 2: texto

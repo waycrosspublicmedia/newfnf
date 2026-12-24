@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="gui.png">
+<SubTexture name="active_passive0000" x="552" y="138" width="124" height="124" frameX="0" frameY="0" frameWidth="122" frameHeight="122" />
+<SubTexture name="active_special0000" x="676" y="138" width="124" height="124" frameX="0" frameY="0" frameWidth="122" frameHeight="122" />
+<SubTexture name="icon_bf0000" x="0" y="254" width="161" height="195" frameX="-1" frameY="-18" frameWidth="184" frameHeight="211" />
+<SubTexture name="btn_block0000" x="552" y="262" width="124" height="124" frameX="0" frameY="0" frameWidth="122" frameHeight="122" />
+<SubTexture name="btn_passive0000" x="676" y="262" width="124" height="124" frameX="0" frameY="0" frameWidth="122" frameHeight="122" />
+<SubTexture name="btn_note0000" x="389" y="254" width="124" height="124" frameX="0" frameY="0" frameWidth="122" frameHeight="122" />
+<SubTexture name="btn_special0000" x="0" y="449" width="124" height="124" frameX="0" frameY="0" frameWidth="122" frameHeight="122" />
+<SubTexture name="icon_gf0000" x="222" y="0" width="180" height="212" frameX="-1" frameY="-1" frameWidth="184" frameHeight="211" />
+<SubTexture name="item_slot0000" x="372" y="449" width="105" height="105" frameX="-1" frameY="-1" frameWidth="104" frameHeight="104" />
+<SubTexture name="icon_seiko0000" x="402" y="0" width="150" height="205" frameX="-8" frameY="-8" frameWidth="184" frameHeight="211" />
+<SubTexture name="order0000" x="552" y="0" width="319" height="138" frameX="0" frameY="0" frameWidth="317" frameHeight="137" />
+<SubTexture name="key0000" x="800" y="190" width="40" height="39" frameX="0" frameY="0" frameWidth="38" frameHeight="37" />
+<SubTexture name="square_order0000" x="477" y="449" width="84" height="84" frameX="0" frameY="0" frameWidth="82" frameHeight="82" />
+<SubTexture name="gamepad0000" x="561" y="449" width="82" height="70" frameX="0" frameY="0" frameWidth="80" frameHeight="68" />
+<SubTexture name="bg_player0000" x="0" y="0" width="222" height="254" frameX="-1" frameY="0" frameWidth="221" frameHeight="252" />
+<SubTexture name="rank0000" x="229" y="254" width="160" height="153" frameX="-1" frameY="-1" frameWidth="159" frameHeight="152" />
+<SubTexture name="bar_player0000" x="161" y="254" width="68" height="176" frameX="-1" frameY="-1" frameWidth="67" frameHeight="175" />
+<SubTexture name="bar_enemy0000" x="552" y="386" width="238" height="47" frameX="0" frameY="0" frameWidth="236" frameHeight="45" />
+<SubTexture name="switch0000" x="124" y="449" width="124" height="124" frameX="0" frameY="0" frameWidth="122" frameHeight="122" />
+<SubTexture name="nums0000" x="800" y="138" width="50" height="52" frameX="0" frameY="0" frameWidth="48" frameHeight="50" />
+<SubTexture name="auto0000" x="248" y="449" width="124" height="124" frameX="0" frameY="0" frameWidth="122" frameHeight="122" />
+</TextureAtlas>

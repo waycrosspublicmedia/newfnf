@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="coconut.png">
+<SubTexture name="coconut idle0000" x="427" y="562" width="536" height="538" frameX="-91" frameY="-62" frameWidth="900" frameHeight="600" />
+<SubTexture name="coconut idle0001" x="963" y="562" width="535" height="538" frameX="-92" frameY="-62" frameWidth="900" frameHeight="600" />
+<SubTexture name="coconut right0000" x="1105" y="1114" width="497" height="520" frameX="-127" frameY="-80" frameWidth="800" frameHeight="600" />
+<SubTexture name="coconut right0001" x="2075" y="0" width="492" height="518" frameX="-125" frameY="-82" frameWidth="800" frameHeight="600" />
+<SubTexture name="coconut left0000" x="964" y="0" width="562" height="553" frameX="-40" frameY="-47" frameWidth="800" frameHeight="600" />
+<SubTexture name="coconut left0001" x="414" y="0" width="550" height="557" frameX="-51" frameY="-43" frameWidth="800" frameHeight="600" />
+<SubTexture name="coconut down0000" x="2567" y="1403" width="467" height="437" frameX="-128" frameY="-163" frameWidth="800" frameHeight="600" />
+<SubTexture name="coconut down0001" x="2567" y="960" width="456" height="443" frameX="-134" frameY="-157" frameWidth="800" frameHeight="600" />
+<SubTexture name="coconut up0000" x="0" y="0" width="414" height="562" frameX="-126" frameY="-38" frameWidth="800" frameHeight="600" />
+<SubTexture name="coconut up0001" x="0" y="562" width="427" height="552" frameX="-117" frameY="-48" frameWidth="800" frameHeight="600" />
+<SubTexture name="coconut prepare0000" x="0" y="1114" width="555" height="523" frameX="-44" frameY="-77" frameWidth="900" frameHeight="600" />
+<SubTexture name="coconut prepare0001" x="555" y="1114" width="550" height="523" frameX="-53" frameY="-77" frameWidth="900" frameHeight="600" />
+<SubTexture name="coconut prepare0002" x="1526" y="0" width="549" height="525" frameX="-57" frameY="-75" frameWidth="900" frameHeight="600" />
+<SubTexture name="coconut basic0000" x="0" y="1637" width="745" height="487" frameX="-154" frameY="-113" frameWidth="900" frameHeight="600" />
+<SubTexture name="coconut basic0001" x="745" y="1637" width="681" height="485" frameX="-151" frameY="-115" frameWidth="900" frameHeight="600" />
+<SubTexture name="coconut basic0002" x="1426" y="1637" width="680" height="485" frameX="-150" frameY="-115" frameWidth="900" frameHeight="600" />
+<SubTexture name="coconut hurt0000" x="2567" y="0" width="515" height="480" frameX="-95" frameY="-120" frameWidth="900" frameHeight="600" />
+<SubTexture name="coconut hurt0001" x="2567" y="480" width="512" height="480" frameX="-94" frameY="-120" frameWidth="900" frameHeight="600" />
+<SubTexture name="coconut angry0000" x="1526" y="525" width="542" height="521" frameX="-83" frameY="-79" frameWidth="900" frameHeight="600" />
+<SubTexture name="coconut angry0001" x="1526" y="525" width="542" height="521" frameX="-85" frameY="-79" frameWidth="900" frameHeight="600" />
+</TextureAtlas>

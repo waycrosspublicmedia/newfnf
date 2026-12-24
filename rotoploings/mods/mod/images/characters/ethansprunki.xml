@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="ethansprunki.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="ethan0000" x="0" y="0" width="411" height="552" frameX="-146" frameY="-214" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="ethan0001" x="0" y="552" width="410" height="553" frameX="-146" frameY="-213" frameWidth="768" frameHeight="768"/>
+</TextureAtlas>

@@ -1,0 +1,43 @@
+sep=;
+ID;EN;ES;
+title;SOLAR WISHES;DESEOS SOLARES;;
+cat0;Pets;Mascotas;Animali;Mascotes;;
+cat1;Characters;Personajes;;
+cat2;Customization;Personalización;;
+cat3;Extra Songs;Canciones;;
+cat4;Arena Music;Música;;
+inventory;Inventory;Inventario;;
+reward;Reward;Regalo;;
+equip_false;Locked;Bloqueado;
+equip_true;Equip;Equipar;
+equip_accept;Equipped;Equipado
+unlock_false;Locked;Bloqueado;
+unlock_true;Unlocked;Desbloqueado;
+play;Play;Jugar
+desc_chaos;+0.2s Cancel Time/n+0.5 Vulnerability;+0,2 Segundos de Cancel./n+0,5 Vulnerabilidad
+desc_bonzer;+0.4 DMG/n+2 Max HP;+0,4 Daño/n+2 Vida Máxima;
+desc_silverine;Heal +1 HP to the/nsinger every 20 seconds.;+1 PV al cantante/ncada 20 segundos.
+desc_maia;+0.2s Parry Time/n-1 Switch Block;+0,2 Segundos de Parry/n-1 Bloqueo Alterno
+desc_speedz;+3 Max HP/n+1 Key;+3 Vida Máxima/n+1 Llave;
+desc_erazor;+0.5 Critic DMG Mult./n+0.4 Scroll Speed;+0,5 Mult. de Daño Crítico/n+0,4 Velocidad de Notas;
+desc_kanxz;+1 Switch Block/n-2 Max HP;+1 Bloqueo Alterno/n-2 Vida Máxima;
+desc_neru;+5% Crit. Chance/n+0.2 DMG;+5% Prob. de Crítico/n+0,2 Daño;
+desc_thedoor;+0.6 DMG/n+0.5 Vulnerability;+0.5 Daño/n+0.5 Vulnerabilidad
+desc_toazt;+2 Max HP/nSome Hits will be Randomly Cancelled;+2 Vida Máxima/nAlgunos ataques serán Cancelados
+desc_gf;Our beautiful/nsecond companion!;¡Nuestra hermosa/nsegunda acompañante!
+desc_miku;The charismatic/npolice officer, Hatsune Miku!;¡La carismática/npolicía, Hatsune Miku!
+desc_mei;The protagonist and light/nof chaos, Mei Marley.;La protagonista y luz/ndel caos, Mei Marley.
+desc_death;Looks like hes/nwaiting for you, huh?;Parece que está/nesperando por ti, ¿hm?
+desc_witch;Her beauty doesn't come/nfrom a spell! ...Or does it?;¡Su hermosura no viene/nde un hechizo! ...o sí?
+desc_drained;Oh, dear moonlight.../nbreak her from the inside!;Oh, luz de luna.../n¡Tortura su cordura!
+desc_circle;A circle inside/nanother circle, wow.;Un circulo dentro/nde otro circulo, wow.
+desc_line;Straighten your notes!;¡Endereza tus notas!
+desc_diagonal;I hope you won't confuse!;¡Espero no te confundas!
+desc_diamond;It would probably/nlook better in blue.;Probablemente se/nvería mejor azul.
+desc_heart;To sing on a day as loving as this!;¡Para cantar en un/ndía tan amoroso como este!
+desc_moon;Under this moon,/nyour notes illuminate us!;¡Bajo esta luna,/ntus notas nos alumbran!
+desc_sun;Their deity.;Su deidad.
+desc_star;Keep fighting and/nnever stop shining!;¡Continua luchando y/nno dejes de brillar!
+desc_haxe;Whole bugs and/nissues was caused by:;Un monton de bugs y/nproblemas causados por:
+desc_lua;My love;Mi amada
+unlocked;You've unlocked;Has desbloqueado a

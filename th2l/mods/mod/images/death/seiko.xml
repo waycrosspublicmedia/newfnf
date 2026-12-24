@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="seiko.png">
+<SubTexture name="idle0000" x="131" y="0" width="131" height="172" frameX="-49" frameY="-52" frameWidth="250" frameHeight="250" />
+<SubTexture name="idle0001" x="262" y="0" width="133" height="171" frameX="-48" frameY="-52" frameWidth="250" frameHeight="250" />
+<SubTexture name="idle0002" x="0" y="0" width="131" height="176" frameX="-51" frameY="-52" frameWidth="250" frameHeight="250" />
+</TextureAtlas>

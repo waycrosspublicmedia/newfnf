@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="rototung.png">
+	<!-- Created with Adobe Animate version 24.0.0.305 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="2idle0000" x="0" y="0" width="347" height="564"/>
+	<SubTexture name="down0000" x="347" y="0" width="377" height="306" frameX="0" frameY="-199" frameWidth="377" frameHeight="505"/>
+	<SubTexture name="down0001" x="347" y="0" width="377" height="306" frameX="0" frameY="-199" frameWidth="377" frameHeight="505"/>
+	<SubTexture name="down0002" x="724" y="0" width="377" height="505"/>
+	<SubTexture name="down0003" x="724" y="0" width="377" height="505"/>
+	<SubTexture name="idle0000" x="1101" y="0" width="347" height="564"/>
+	<SubTexture name="left0000" x="1448" y="0" width="380" height="524" frameX="0" frameY="-1" frameWidth="380" frameHeight="525"/>
+	<SubTexture name="left0001" x="1448" y="0" width="380" height="524" frameX="0" frameY="-1" frameWidth="380" frameHeight="525"/>
+	<SubTexture name="left0002" x="0" y="564" width="367" height="525" frameX="-13" frameY="0" frameWidth="380" frameHeight="525"/>
+	<SubTexture name="left0003" x="0" y="564" width="367" height="525" frameX="-13" frameY="0" frameWidth="380" frameHeight="525"/>
+	<SubTexture name="right0000" x="367" y="564" width="530" height="444" frameX="0" frameY="-12" frameWidth="530" frameHeight="456"/>
+	<SubTexture name="right0001" x="367" y="564" width="530" height="444" frameX="0" frameY="-12" frameWidth="530" frameHeight="456"/>
+	<SubTexture name="right0002" x="897" y="564" width="515" height="456" frameX="0" frameY="0" frameWidth="530" frameHeight="456"/>
+	<SubTexture name="right0003" x="897" y="564" width="515" height="456" frameX="0" frameY="0" frameWidth="530" frameHeight="456"/>
+	<SubTexture name="up0000" x="1412" y="564" width="347" height="617"/>
+	<SubTexture name="up0001" x="1412" y="564" width="347" height="617"/>
+	<SubTexture name="up0002" x="0" y="1181" width="347" height="607" frameX="0" frameY="-10" frameWidth="347" frameHeight="617"/>
+	<SubTexture name="up0003" x="0" y="1181" width="347" height="607" frameX="0" frameY="-10" frameWidth="347" frameHeight="617"/>
+</TextureAtlas>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="lechudie.png" width="4049" height="4085">
+	<SubTexture name="DIE0001" x="603" y="3064" width="600" height="1018" frameX="-225" frameY="-151" frameWidth="1076" frameHeight="1229"/>
+	<SubTexture name="DIE0002" x="1" y="3064" width="599" height="1020" frameX="-234" frameY="-152" frameWidth="1076" frameHeight="1229"/>
+	<SubTexture name="DIE0003" x="3350" y="1746" width="602" height="862" frameX="-249" frameY="-338" frameWidth="1076" frameHeight="1229"/>
+	<SubTexture name="DIE0004" x="3350" y="878" width="596" height="865" frameX="-249" frameY="-332" frameWidth="1076" frameHeight="1229"/>
+	<SubTexture name="DIE0005" x="3350" y="878" width="596" height="865" frameX="-249" frameY="-332" frameWidth="1076" frameHeight="1229"/>
+	<SubTexture name="altright0000" x="1" y="1" width="1397" height="968" frameX="-248" frameY="-196" frameWidth="1669" frameHeight="1187"/>
+	<SubTexture name="altright0001" x="1401" y="1" width="1310" height="958" frameX="-247" frameY="-204" frameWidth="1669" frameHeight="1187"/>
+	<SubTexture name="altright0002" x="1" y="972" width="1317" height="960" frameX="-243" frameY="-201" frameWidth="1669" frameHeight="1187"/>
+	<SubTexture name="altright0003" x="1321" y="972" width="1315" height="960" frameX="-243" frameY="-201" frameWidth="1669" frameHeight="1187"/>
+	<SubTexture name="down0000" x="3350" y="1" width="698" height="874" frameX="-111" frameY="-385" frameWidth="1656" frameHeight="1290"/>
+	<SubTexture name="down0001" x="2639" y="1040" width="708" height="883" frameX="-103" frameY="-369" frameWidth="1656" frameHeight="1290"/>
+	<SubTexture name="idle0000" x="2625" y="1935" width="597" height="1033" frameX="-160" frameY="-132" frameWidth="1669" frameHeight="1187"/>
+	<SubTexture name="idle0001" x="2012" y="1935" width="610" height="1038" frameX="-150" frameY="-123" frameWidth="1669" frameHeight="1187"/>
+	<SubTexture name="left0000" x="1366" y="1935" width="643" height="1054" frameX="-75" frameY="-109" frameWidth="1669" frameHeight="1187"/>
+	<SubTexture name="left0001" x="2714" y="1" width="629" height="1036" frameX="-88" frameY="-126" frameWidth="1669" frameHeight="1187"/>
+	<SubTexture name="right0000" x="1206" y="3037" width="856" height="968" frameX="-238" frameY="-196" frameWidth="1669" frameHeight="1187"/>
+	<SubTexture name="right0001" x="2065" y="2976" width="793" height="961" frameX="-235" frameY="-200" frameWidth="1669" frameHeight="1187"/>
+	<SubTexture name="up0000" x="1" y="1935" width="679" height="1126" frameX="-88" frameY="-26" frameWidth="1669" frameHeight="1187"/>
+	<SubTexture name="up0001" x="683" y="1935" width="680" height="1099" frameX="-82" frameY="-56" frameWidth="1669" frameHeight="1187"/>
+</TextureAtlas>

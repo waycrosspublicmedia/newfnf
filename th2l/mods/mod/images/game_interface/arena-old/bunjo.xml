@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="bunjo.png">
+<SubTexture name="idle0000" x="124" y="143" width="95" height="100" frameX="-51" frameY="-51" frameWidth="200" frameHeight="200" />
+<SubTexture name="idle0001" x="286" y="0" width="95" height="99" frameX="-51" frameY="-52" frameWidth="200" frameHeight="200" />
+<SubTexture name="wait0000" x="286" y="99" width="89" height="99" frameX="-51" frameY="-51" frameWidth="200" frameHeight="200" />
+<SubTexture name="anim0000" x="0" y="270" width="94" height="97" frameX="-51" frameY="-53" frameWidth="200" frameHeight="200" />
+<SubTexture name="anim0001" x="94" y="270" width="94" height="96" frameX="-51" frameY="-53" frameWidth="200" frameHeight="200" />
+<SubTexture name="anim0002" x="188" y="270" width="98" height="92" frameX="-50" frameY="-59" frameWidth="200" frameHeight="200" />
+<SubTexture name="anim0003" x="0" y="143" width="124" height="127" frameX="-40" frameY="-39" frameWidth="200" frameHeight="200" />
+<SubTexture name="anim0004" x="146" y="0" width="140" height="142" frameX="-33" frameY="-34" frameWidth="200" frameHeight="200" />
+<SubTexture name="anim0005" x="0" y="0" width="146" height="143" frameX="-30" frameY="-34" frameWidth="200" frameHeight="200" />
+</TextureAtlas>

@@ -1,0 +1,66 @@
+{
+	"animations": [
+		{
+			"offsets": [0, 0],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "idle bf"
+		},
+		{
+			"offsets": [-29, -87],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "down"
+		},
+		{
+			"offsets": [-62, 121],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "up"
+		},
+		{
+			"loop": false,
+			"offsets": [-169, -37],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [94, -26],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "right",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/bf_lo",
+	"position": [20, 320],
+	"dance_every_num_beats": 2,
+	"player_camera_position": [
+		70,
+		30
+	],
+	"healthicon": "icon-bf",
+	"swap_sing_sides": false,
+	"vslice_sustains": true,
+	"flip_x": false,
+	"healthbar_colors": [255, 255, 255],
+	"camera_position": [80, 0],
+	"player_position": [
+		40,
+		340
+	],
+	"sing_duration": 4,
+	"scale": 1.4,
+	"_editor_isPlayer": true
+}

@@ -1,0 +1,12 @@
+sep=;
+ID;EN;ES;IT
+lang;English;Español;Italiano;Português;Русский
+warn;BE CAREFUL!;¡TEN CUIDADO!;EHI, FAI ATTENZIONO!;CUIDADO!;БУДЬТЕ ОСТОРОЖНЫ!
+desc;A small percentage of players may experience issues with the game's visual effects. If this happens to you, you can customize them in the options. If you continue to experience problems despite this, please refrain from playing.;Un pequeño porcentaje de los jugadores podría experimentar incomodidad con los efectos visuales del juego, si es tu caso, puedes optar por desactivarlos en las opciones. Si a pesar de esto sigues sintiéndote mal, abstente de jugar.;---;---;У небольшого процента игроков могут возникнуть проблемы из-за визуальных эффектов игры. Мерцающие и иные визуальные эффекты можно отключить в настройках. В случае при наличии дальнейших проблем, пожалуйста, воздержитесь от игры.
+mod;This game is a modified version of Friday Night Funkin’ and Psych Engine, credits to their respective developers.;Este juego es una versión modificada de Friday Night Funkin’ y Psych Engine, que son propiedad de sus respectivos desarrolladores.;---;---;Эта игра представляет собой мод на Friday Night Funkin' и Psych Engine, авторство которых принадлежит соответствующим разработчикам.
+key;Press any key to continue;Presiona cualquier tecla para continuar;---;---;Нажмите любую клавишу, чтобы продолжить
+touch;Touch the screen to continue;Presiona la pantalla para continuar;---;---;---;
+tutorial;TUTORIAL;TUTORIAL
+tutodesc;Would you like to see some lessons to learn how to play TH2L?;¿Te gustaría ver algunas lecciones para aprender a cómo jugar TH2L?
+yes;Practice;Ver ahora
+no;Later;Ver luego

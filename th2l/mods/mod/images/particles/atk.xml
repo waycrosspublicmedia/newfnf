@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="atk.png">
+<SubTexture name="1atk0000" x="1166" y="1052" width="337" height="340" frameX="-100" frameY="-180" frameWidth="540" frameHeight="570" />
+<SubTexture name="1atk0001" x="962" y="570" width="426" height="421" frameX="-35" frameY="-136" frameWidth="540" frameHeight="570" />
+<SubTexture name="1atk0002" x="1434" y="451" width="465" height="448" frameX="-20" frameY="-122" frameWidth="540" frameHeight="570" />
+<SubTexture name="1atk0003" x="0" y="1052" width="480" height="438" frameX="-15" frameY="-115" frameWidth="540" frameHeight="570" />
+<SubTexture name="1atk0004" x="0" y="0" width="540" height="570" frameX="0" frameY="0" frameWidth="540" frameHeight="570" />
+<SubTexture name="2atk0000" x="1503" y="1052" width="304" height="328" frameX="-120" frameY="-172" frameWidth="540" frameHeight="570" />
+<SubTexture name="2atk0001" x="480" y="1052" width="418" height="421" frameX="-33" frameY="-122" frameWidth="540" frameHeight="570" />
+<SubTexture name="2atk0002" x="0" y="570" width="471" height="482" frameX="-18" frameY="-88" frameWidth="540" frameHeight="570" />
+<SubTexture name="2atk0003" x="1434" y="0" width="480" height="451" frameX="-16" frameY="-83" frameWidth="540" frameHeight="570" />
+<SubTexture name="2atk0004" x="0" y="0" width="540" height="570" frameX="0" frameY="0" frameWidth="540" frameHeight="570" />
+<SubTexture name="3atk0000" x="898" y="1052" width="268" height="388" frameX="-123" frameY="-118" frameWidth="540" frameHeight="570" />
+<SubTexture name="3atk0001" x="1017" y="0" width="417" height="526" frameX="-52" frameY="-44" frameWidth="540" frameHeight="570" />
+<SubTexture name="3atk0002" x="540" y="0" width="477" height="563" frameX="-44" frameY="-7" frameWidth="540" frameHeight="570" />
+<SubTexture name="3atk0003" x="471" y="570" width="491" height="471" frameX="-36" frameY="-2" frameWidth="540" frameHeight="570" />
+<SubTexture name="3atk0004" x="0" y="0" width="540" height="570" frameX="0" frameY="0" frameWidth="540" frameHeight="570" />
+</TextureAtlas>

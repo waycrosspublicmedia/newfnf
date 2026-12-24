@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="charbg.png">
+<SubTexture name="bf0000" x="0" y="0" width="118" height="118" frameX="0" frameY="0" frameWidth="116" frameHeight="116" />
+<SubTexture name="gf0000" x="118" y="0" width="118" height="118" frameX="0" frameY="0" frameWidth="116" frameHeight="116" />
+<SubTexture name="mei0000" x="0" y="118" width="118" height="118" frameX="0" frameY="0" frameWidth="116" frameHeight="116" />
+<SubTexture name="miku0000" x="118" y="118" width="118" height="118" frameX="0" frameY="0" frameWidth="116" frameHeight="116" />
+<SubTexture name="seiko0000" x="236" y="0" width="118" height="118" frameX="0" frameY="0" frameWidth="116" frameHeight="116" />
+</TextureAtlas>

@@ -1,0 +1,22 @@
+sep=;
+ID;ES;EN;RU
+results;RESULTADOS;RESULTS;РЕЗУЛЬТАТЫ
+crushing_t;ENEMIGO DERROTADO;ENEMY DEFEATED;ВРАГ ПОВЕРЖЕН
+draw_t;EL TIEMPO TERMINÓ;TIME OVER;ВРЕМЯ ЗАКОНЧИЛОСЬ
+finish_t;FIN DE LA RONDA;ROUND END;РАУНД ОКОНЧЕН
+defeat_t;EQUIPO DERROTADO;TEAM DEFEATED;КОМАНДА ПОВЕРЖЕНА
+completed_t;ENCARGO EXITOSO;SUCCESSFUL ORDER;ЗАКАЗ ВЫПОЛНЕН
+accu;PRECISIÓN:;ACCURACY:;
+combo;COMBO MAX.:;MAX. COMBO:;
+misses;FALLOS:;MISSES:;
+cancel;CANCELS:;CANCELS:;
+parry;PARRYS:;PARRYS:;
+dmgdealt;DAÑO HECHO:;DMG DEALT:;
+dmgtaken;DAÑO RECIBIDO:;DMG TAKEN:;
+style;ESTILO:;STYLE:;
+switchblocks;BLQ-ALTERNOS:;SWITCH-BLOCKS;
+items;OBJETOS USADOS:;ITEMS USED:;
+lastround;ÚLTIMA RONDA:;LAST ROUND:;
+entities;ENTIDADES ESQ:;ENTITIES DODGED:;
+restart;Reiniciar;Restart;Перезапустить
+continue;Continuar;Continue;Продолжить

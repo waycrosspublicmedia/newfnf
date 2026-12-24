@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="gatixroblox.png">
+<SubTexture name="gatixidle0000" x="0" y="0" width="345" height="612" frameX="-273" frameY="-149" frameWidth="768" frameHeight="768" />
+<SubTexture name="gatixidle0001" x="345" y="0" width="340" height="613" frameX="-277" frameY="-148" frameWidth="768" frameHeight="768" />
+<SubTexture name="gatixidle0002" x="685" y="0" width="339" height="621" frameX="-282" frameY="-140" frameWidth="768" frameHeight="768" />
+<SubTexture name="gatixidle0003" x="1024" y="0" width="342" height="625" frameX="-283" frameY="-136" frameWidth="768" frameHeight="768" />
+<SubTexture name="gatixidle0004" x="0" y="625" width="343" height="625" frameX="-283" frameY="-136" frameWidth="768" frameHeight="768" />
+<SubTexture name="gatixleft0000" x="343" y="625" width="342" height="624" frameX="-193" frameY="-137" frameWidth="768" frameHeight="768" />
+<SubTexture name="gatixleft0001" x="685" y="625" width="349" height="622" frameX="-187" frameY="-138" frameWidth="768" frameHeight="768" />
+<SubTexture name="gatixright0000" x="1034" y="625" width="397" height="537" frameX="-268" frameY="-222" frameWidth="768" frameHeight="768" />
+<SubTexture name="gatixright0001" x="0" y="1250" width="387" height="547" frameX="-277" frameY="-211" frameWidth="768" frameHeight="768" />
+<SubTexture name="gatixup0000" x="387" y="1250" width="395" height="656" frameX="-220" frameY="-110" frameWidth="768" frameHeight="768" />
+<SubTexture name="gatixup0001" x="782" y="1250" width="408" height="645" frameX="-214" frameY="-121" frameWidth="768" frameHeight="768" />
+<SubTexture name="gatixright0002" x="1190" y="1250" width="496" height="609" frameX="-186" frameY="-144" frameWidth="768" frameHeight="768" />
+<SubTexture name="gatixright0003" x="0" y="1906" width="515" height="616" frameX="-182" frameY="-136" frameWidth="768" frameHeight="768" />
+</TextureAtlas>

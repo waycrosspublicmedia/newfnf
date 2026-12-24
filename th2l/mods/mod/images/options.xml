@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="options.png">
+<SubTexture name="2rec0000" x="0" y="0" width="566" height="684" frameX="0" frameY="0" frameWidth="560" frameHeight="680" />
+<SubTexture name="2select0000" x="0" y="686" width="1026" height="93" frameX="0" frameY="0" frameWidth="1020" frameHeight="87" />
+<SubTexture name="back0000" x="1598" y="686" width="65" height="56" frameX="0" frameY="0" frameWidth="59" frameHeight="50" />
+<SubTexture name="category0000" x="1026" y="686" width="510" height="93" frameX="0" frameY="0" frameWidth="506" frameHeight="87" />
+<SubTexture name="device0000" x="512" y="872" width="518" height="71" frameX="0" frameY="0" frameWidth="515" frameHeight="65" />
+<SubTexture name="deselect0000" x="1033" y="872" width="518" height="71" frameX="0" frameY="0" frameWidth="515" frameHeight="65" />
+<SubTexture name="false0000" x="1538" y="747" width="30" height="30" frameX="-55" frameY="-20" frameWidth="134" frameHeight="65" />
+<SubTexture name="icon0000" x="1538" y="686" width="60" height="61" frameX="-1" frameY="0" frameWidth="55" frameHeight="55" />
+<SubTexture name="input0000" x="0" y="779" width="253" height="91" frameX="0" frameY="0" frameWidth="249" frameHeight="87" />
+<SubTexture name="inselect0000" x="255" y="779" width="253" height="91" frameX="0" frameY="0" frameWidth="249" frameHeight="87" />
+<SubTexture name="line0000" x="1708" y="0" width="1766" height="12" frameX="0" frameY="0" frameWidth="1760" frameHeight="6" />
+<SubTexture name="name0000" x="1536" y="779" width="140" height="50" frameX="0" frameY="0" frameWidth="134" frameHeight="44" />
+<SubTexture name="option0000" x="510" y="779" width="1024" height="91" frameX="0" frameY="0" frameWidth="1020" frameHeight="87" />
+<SubTexture name="select0000" x="0" y="872" width="512" height="93" frameX="0" frameY="0" frameWidth="506" frameHeight="87" />
+<SubTexture name="true0000" x="1663" y="686" width="35" height="35" frameX="-52" frameY="-18" frameWidth="134" frameHeight="65" />
+<SubTexture name="rec0000" x="566" y="0" width="1142" height="684" frameX="0" frameY="0" frameWidth="1136" frameHeight="680" />
+</TextureAtlas>

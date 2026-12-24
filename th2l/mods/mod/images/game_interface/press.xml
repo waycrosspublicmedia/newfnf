@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="press.png">
+<SubTexture name="press idle0000" x="114" y="237" width="81" height="81" frameX="-20" frameY="-20" frameWidth="120" frameHeight="120" />
+<SubTexture name="press idle0001" x="0" y="0" width="115" height="120" frameX="-3" frameY="0" frameWidth="120" frameHeight="120" />
+<SubTexture name="press idle0002" x="0" y="120" width="120" height="117" frameX="0" frameY="-2" frameWidth="120" frameHeight="120" />
+<SubTexture name="press idle0003" x="115" y="0" width="120" height="120" frameX="0" frameY="0" frameWidth="120" frameHeight="120" />
+<SubTexture name="press idle0004" x="235" y="0" width="120" height="120" frameX="0" frameY="0" frameWidth="120" frameHeight="120" />
+<SubTexture name="press idle0005" x="237" y="120" width="115" height="115" frameX="-3" frameY="-3" frameWidth="120" frameHeight="120" />
+<SubTexture name="press idle0006" x="0" y="237" width="114" height="113" frameX="-3" frameY="-4" frameWidth="120" frameHeight="120" />
+<SubTexture name="press idle0007" x="120" y="120" width="117" height="117" frameX="-2" frameY="-2" frameWidth="120" frameHeight="120" />
+</TextureAtlas>

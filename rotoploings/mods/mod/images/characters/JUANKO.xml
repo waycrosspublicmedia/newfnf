@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="JUANKO.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="idle0000" x="683" y="0" width="163" height="272" frameX="-239" frameY="-264" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="idle0001" x="328" y="292" width="163" height="275" frameX="-239" frameY="-261" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="idle0002" x="0" y="292" width="164" height="275" frameX="-234" frameY="-261" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="right0000" x="491" y="292" width="162" height="275" frameX="-255" frameY="-262" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="right0001" x="683" y="272" width="162" height="273" frameX="-249" frameY="-264" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="up0000" x="0" y="0" width="171" height="292" frameX="-224" frameY="-245" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="up0001" x="171" y="0" width="171" height="285" frameX="-224" frameY="-252" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="down0000" x="517" y="0" width="166" height="275" frameX="-256" frameY="-262" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="down0001" x="0" y="567" width="157" height="275" frameX="-256" frameY="-262" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="left0000" x="342" y="0" width="175" height="276" frameX="-219" frameY="-261" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="left0001" x="164" y="292" width="164" height="275" frameX="-230" frameY="-262" frameWidth="640" frameHeight="640"/>
+</TextureAtlas>

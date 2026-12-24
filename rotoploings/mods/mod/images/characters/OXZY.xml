@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="OXZY.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="oxzy0000" x="822" y="0" width="818" height="1112" frameX="2" frameY="2" frameWidth="814" frameHeight="1108"/>
+	<SubTexture name="oxzy0001" x="0" y="0" width="822" height="1115" frameX="2" frameY="2" frameWidth="818" frameHeight="1111"/>
+</TextureAtlas>

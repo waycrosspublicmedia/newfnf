@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="IVAN.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="idle0000" x="524" y="579" width="262" height="579" frameX="2" frameY="2" frameWidth="258" frameHeight="575"/>
+	<SubTexture name="right0000" x="524" y="0" width="262" height="579" frameX="2" frameY="2" frameWidth="258" frameHeight="575"/>
+	<SubTexture name="right0001" x="0" y="579" width="262" height="579" frameX="2" frameY="2" frameWidth="258" frameHeight="575"/>
+	<SubTexture name="up0000" x="262" y="579" width="262" height="579" frameX="2" frameY="2" frameWidth="258" frameHeight="575"/>
+	<SubTexture name="up0001" x="0" y="0" width="262" height="579" frameX="2" frameY="2" frameWidth="258" frameHeight="575"/>
+	<SubTexture name="left0000" x="1048" y="0" width="262" height="579" frameX="2" frameY="2" frameWidth="258" frameHeight="575"/>
+	<SubTexture name="left0001" x="786" y="0" width="262" height="579" frameX="2" frameY="2" frameWidth="258" frameHeight="575"/>
+	<SubTexture name="down0000" x="786" y="579" width="262" height="579" frameX="2" frameY="2" frameWidth="258" frameHeight="575"/>
+	<SubTexture name="down0001" x="262" y="0" width="262" height="579" frameX="2" frameY="2" frameWidth="258" frameHeight="575"/>
+</TextureAtlas>

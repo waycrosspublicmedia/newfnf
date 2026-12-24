@@ -1,0 +1,14 @@
+{
+	"directory": "week1",
+	"defaultZoom": 0.45,
+	"stageUI": "",
+
+	"boyfriend": [931, 157],
+	"girlfriend": [384, -1],
+	"opponent": [25, 114],
+	"hide_girlfriend": false,
+	"camera_boyfriend": [150, 0],
+	"camera_opponent": [0, 0],
+	"camera_girlfriend": [450, 350],
+	"camera_speed": 1
+}

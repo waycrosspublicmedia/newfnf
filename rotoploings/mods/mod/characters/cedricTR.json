@@ -1,0 +1,98 @@
+{
+	"animations": [
+		{
+			"offsets": [0, 0],
+			"loop": false,
+			"fps": 12,
+			"anim": "idle",
+			"indices": [],
+			"name": "Cedric idle"
+		},
+		{
+			"offsets": [0, 0],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Cedric down0"
+		},
+		{
+			"offsets": [10, 0],
+			"loop": false,
+			"fps": 12,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Cedric right0"
+		},
+		{
+			"offsets": [0, 0],
+			"loop": false,
+			"fps": 12,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Cedric up0"
+		},
+		{
+			"offsets": [0, 0],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWNmiss",
+			"indices": [],
+			"name": "Cedric downmiss"
+		},
+		{
+			"offsets": [10, 0],
+			"loop": false,
+			"fps": 12,
+			"anim": "singLEFTmiss",
+			"indices": [],
+			"name": "Cedric rightmiss"
+		},
+		{
+			"offsets": [0, 0],
+			"loop": false,
+			"fps": 12,
+			"anim": "singUPmiss",
+			"indices": [],
+			"name": "Cedric upmiss"
+		},
+		{
+			"offsets": [60, 0],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Cedric left0"
+		},
+		{
+			"offsets": [60, 0],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHTmiss",
+			"indices": [],
+			"name": "Cedric leftmiss"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/Cedric",
+	"position": [-100, -10],
+	"dance_every_num_beats": 2,
+	"player_camera_position": [
+		70,
+		30
+	],
+	"healthicon": "icon-telmexx",
+	"swap_sing_sides": false,
+	"vslice_sustains": true,
+	"flip_x": false,
+	"healthbar_colors": [208, 0, 80],
+	"camera_position": [80, 0],
+	"player_position": [
+		40,
+		340
+	],
+	"sing_duration": 4,
+	"scale": 0.9,
+	"_editor_isPlayer": true
+}

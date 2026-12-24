@@ -1,0 +1,56 @@
+
+    titleback = new FlxText(FlxG.width - 633, 50, 0, "test", 0);
+    titleback.alignment = "right";
+	titleback.setFormat(Paths.font("Arial.ttf"), 70, FlxColor.RED, "right");
+    titleback.visible = false;
+    FlxTween.tween(titleback, {x: FlxG.width - 629, y: 53}, 1.5, {type: FlxTween.PINGPONG});
+    add(titleback);
+
+    title = new FlxText(FlxG.width - 628, 53, 0, "test", 0);
+    title.alignment = "right";
+	title.setFormat(Paths.font("Arial.ttf"), 70, FlxColor.BLUE, "right");
+    title.visible = false;
+    FlxTween.tween(title, {x: FlxG.width - 632, y: 55}, 3, {type: FlxTween.PINGPONG});
+    add(title);
+
+    penterback = new FlxText(FlxG.width - 331, FlxG.height - 98, 0, "Press Enter", 0);
+    penterback.alignment = "right";
+	penterback.setFormat(Paths.font("Arial.ttf"), 40, FlxColor.RED, "right");
+    penterback.visible = false;
+    FlxTween.tween(penterback, {x: FlxG.width - 330, y: FlxG.height - 96}, 1.5, {type: FlxTween.PINGPONG});
+    add(penterback);
+
+    penter = new FlxText(FlxG.width - 330, FlxG.height - 97, 0, "Press Enter", 0);
+    penter.alignment = "right";
+	penter.setFormat(Paths.font("Arial.ttf"), 40, FlxColor.BLUE, "right");
+    penter.visible = false;
+    FlxTween.tween(penter, {x: FlxG.width - 331, y: FlxG.height - 96}, 3, {type: FlxTween.PINGPONG});
+    add(penter);
+
+    creditsback = new FlxText(703, 150, 0, creditspersong[cursel], 0);
+    creditsback.alignment = "right";
+	creditsback.setFormat(Paths.font("Arial.ttf"), 40, FlxColor.RED, "right");
+    creditsback.visible = false;
+    FlxTween.tween(creditsback, {x: 701, y: 147}, 1.5, {type: FlxTween.PINGPONG});
+    add(creditsback);
+
+    credits = new FlxText(700, 148, 0, creditspersong[cursel], 0);
+    credits.alignment = "right";
+	credits.setFormat(Paths.font("Arial.ttf"), 40, FlxColor.BLUE, "right");
+    credits.visible = false;
+    FlxTween.tween(credits, {x: 701, y: 150}, 3, {type: FlxTween.PINGPONG});
+    add(credits);
+
+    scoreback = new FlxText(703, creditsback.height + 145, 0, "0", 0);
+    scoreback.alignment = "right";
+	scoreback.setFormat(Paths.font("Arial.ttf"), 40, FlxColor.RED, "right");
+    scoreback.visible = false;
+    FlxTween.tween(scoreback, {x: 701, y: creditsback.height + 145 - 1}, 1.5, {type: FlxTween.PINGPONG});
+    add(scoreback);
+
+    score = new FlxText(700, credits.height + 143, 0, "0", 0);
+    score.alignment = "right";
+	score.setFormat(Paths.font("Arial.ttf"), 40, FlxColor.BLUE, "right");
+    score.visible = false;
+    FlxTween.tween(score, {x: 701, y: credits.height + 146 + 2}, 3, {type: FlxTween.PINGPONG});
+    add(score);

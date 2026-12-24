@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="rotosprite.png">
+	<!-- Created with Adobe Animate version 24.0.0.305 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="gggf instancia 10000" x="0" y="0" width="386" height="353" frameX="-15" frameY="0" frameWidth="429" frameHeight="353"/>
+	<SubTexture name="gggf instancia 10001" x="386" y="0" width="429" height="342" frameX="0" frameY="-6" frameWidth="429" frameHeight="353"/>
+</TextureAtlas>

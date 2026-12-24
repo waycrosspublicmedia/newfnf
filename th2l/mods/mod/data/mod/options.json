@@ -1,0 +1,16 @@
+{
+    "sing0Key": "A",
+    "sing1Key": "S",
+    "sing2Key": "D",
+    "sing3Key": "F",
+    "punchKey": "G",
+    "weaponKey": "H",
+    "specialKey": "J",
+    "blockKey": "K",
+    "switchKey": "L",
+    "slot1Key": "Q",
+    "slot2Key": "W",
+    "slot3Key": "E",
+    "downscroll": true,
+    "blood": false
+}

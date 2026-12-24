@@ -1,0 +1,63 @@
+sep=;
+ID;ES;EN;RU
+version;Versión;Version;
+options;OPCIONES;OPTIONS;
+0cat;GENERAL;GENERAL;
+1cat;VISUALES;VISUALS;
+2cat;SONIDO;SOUND;
+3cat;ENTRADA;INPUT;
+4cat;EXTRA;EXTRA;
+5cat;SALIR;EXIT;
+fulls;PANTALLA COMPLETA;FULLSCREEN;
+down;CAÍDA DE FLECHAS;DOWNSCROLL;
+showctrl;MOSTRAR CONTROLES;SHOW CONTROLS;
+vibration;VIBRACIÓN DEL MANDO;GAMEPAD RUMBLE
+lang;IDIOMA;LANGUAGE;
+voicelang;IDIOMA DE LAS VOCES;VOICES LANGUAGE;
+fps;FPS;FPS;
+fx;REDUCIR EFECTOS;REDUCE VFX;
+move;MOVIMIENTO REDUCIDO;REDUCED MOVEMENT;
+underlay;CONTRASTE DE NOTAS;UNDERLAY;
+opp;NOTAS DEL ENEMIGO;ENEMY NOTES;
+blood;SANGRAMIENTO;BLEEDING
+offset;AJUSTE DE MÚSICA;OFFSET;
+manualoffset;AJUSTE DE NOTAS;OFFSET (TH2L);
+master;VOLUMEN GENERAL;MASTER VOLUME;
+music;VOLUMEN DE MÚSICA;MUSIC VOLUME;
+sound;VOLUMEN DE SONIDO;SOUND VOLUME;
+dialog;VOLUMEN DE DIALOGOS;DIALOGUE VOLUME;
+grunts;GRUÑIDOS;GRUNTS;
+ñ;ñ;not ñ;
+credits;CRÉDITOS;CREDITS;
+psychopts;OPCIONES DE PSYCH;PSYCH OPTIONS;
+unlockall;DESBLOQUEAR TODO;UNLOCK EVERYTHING;
+infmoney;DINERO INFINITO;INFINITE MONEY;
+mobile;PRUEBA DE MÓVIL;MOBILE TEST;
+desc_fulls;Cambia la ventana del juego para que se muestre en toda la pantalla.;Changes the game windows to display it in fullscreen.
+desc_down;Hace que las notas caigan desde arriba hacia abajo en vez abajo hacia arriba.;Makes notes fall from top to bottom instead of bottom to top.
+desc_showctrl;Muestra siempre los botones asignados de cada acción.;Always show the assigned buttons to each action.
+desc_vibration;El mando vibrará con las acciones del juego.;The controller will rumble with the game's actions.
+desc_lang;Cambia el idioma de los textos al seleccionado.;Changes the language of the texts to the selected one.
+desc_voicelang;Cambia el idioma de las lineas de voz al seleccionado.;Changes the language of the voice lines to the selected one.
+desc_fps;Ajusta los FPS en los que ves el juego para verlo mas fluidamente.;Adjusts the FPS at which you view the game to see it more smoothly.
+desc_fx;Reduce efectos visuales y shaders, puede mejorar el rendimiento.;Reduces the visual effects and shaders, can improve performance.
+desc_move;Reduce los movimientos de la cámara.;Reduces camera movements.
+desc_underlay;Pone un cuadro oscuro detrás de tus notas para verlas mas claramente;Puts a dark box behind your notes so you can see them more clearly.
+desc_opp;Te permite ver ligeramente las notas del enemigo.;Allows you to see the enemy's notes slightly.
+desc_blood;Muestra manchas rojas en la pantalla al tener poca vida como aviso.;"Displays blood stains on the screen when the hp is low as a warning. "
+desc_offset;Ajusta la sincronización rítmica de los visuales y la música.;Adjusts the rhythmic synchronization of the visuals and music.
+desc_master;Ajusta el volumen general del juego.;Adjusts the general volume of the game.
+desc_music;Ajusta el volumen de la música del juego. (no afecta las vocales en las canciones);Adjusts the volume of the game music. (Does not affect vocals in songs.)
+desc_sound;Ajusta el volumen de los efectos de sonidos del juego.;Adjusts the volume of the sfx.
+desc_dialog;Ajusta el volumen de las líneas de voz del juego.;Adjusts the volume of the voicelines.
+desc_grunts;Permite a los luchadores y enemigos hacer gruñidos al golpear.;Allows the fighters and enemies do grunts when hitting
+desc_ñ;aparato reproductor masculino;male reproductive system
+desc_credits;¡Ven a visitarnos cuando termines de jugar! ^-^;Come visit us when u finish playing! ^-^
+desc_psychopts;(Port web) Abre el menú de opciones original de Psych Engine.;(Web port) Opens Psych Engine's own options menu.
+desc_unlockall;(Port web) Desbloquea todas las canciones, actos, personajes y objetos. Al desactivarlo no se vuelven a bloquear.;(Web port) Unlocks every song, act, character and item. Turning it off does not lock them again.
+desc_infmoney;(Port web) Discos, monedas y llaves siempre al máximo.;(Web port) Discs, coins and keys always stay at the maximum.
+desc_mobile;test;test
+single;SOLO;SINGLE
+coop;CO-OP;CO-OP;
+keybind;Presiona un botón;Press a Button;
+?;?;?;

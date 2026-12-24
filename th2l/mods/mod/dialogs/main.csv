@@ -1,0 +1,43 @@
+sep=;
+ID;EN;ES;
+changers;Changers;Modificadores;
+shop;Shop;Tienda;
+gacha;Wishes;Deseos;
+mod;Modules;Módulos;
+novel;Novel;Novela;
+work;Arena;Arena;
+by;by;de;
+act;ACT;ACTO;
+act1;Saving our Haven...;Salva el Refugio...;
+act2;Blinded by Greed...;Sesgado por Avaricia...;
+actblood1;With Soul and Repentance...;Con Alma y Arrepentimiento...;
+order;DAILY ORDERS;ENCARGOS DIARIOS;
+ord_desc;New Orders Tomorrow!;¡Nuevos Encargos Mañana!;
+takeorder;Take Order;Tomar Encargo;
+ordmod1;Normal;Normal;
+ordmod2;Solo;Solo;
+name_weak;WEAKENING;DEBILITAR;INDEBOLIMENTO;ENFRAQUECIMENTO;
+name_speedup;SPEED UP;MÁS RÁPIDO!;PIÙ VELOCE!;MAIS RÁPIDO!;
+name_switch;SWITCHBLOCK;ALTERNAR;
+name_fragile;FRAGILE;FRÁGIL;
+name_noheal;NO HEAL;SIN CURA;
+name_entity;ENTITY;ENTIDAD;
+name_stamina;STAMINA;AGUANTE;
+name_rage;RAGE;RABIA;
+name_blind;BLINDNESS;CEGUERA;
+name_sing;FIGHTLESS;SOLO CANTO;SOLO CANTO;APENAS CANTO;
+name_fight;SINGLESS;SOLO LUCHA;SOLO LOTTA;APENAS LUTA;
+desc_weak;Defeat the weakened enemy;Derrota al enemigo debilitado;
+desc_speedup;Finish the song with 20% more speed;Acaba la canción con un 20% mas de velocidad;
+desc_switch;Finish the song using only Switch Blocks;Acaba la canción usando Bloqueos Alternos;
+desc_fragile;Finish the song with just one life point left;Acaba la canción con solo un punto de vida;
+desc_noheal;Finish the song without healing;Acaba la canción sin poder curarte;
+desc_entity;Survive the Solar Erazor and the Bloom Erazor;Sobrevive al Erazor Solar y el Erazor Flor;
+desc_stamina;Finish the song with a fatigue meter;Acaba la canción con un medidor de cansancio;
+desc_blind;Finish the song with blindness;Acaba la canción con ceguera;
+desc_sing;Finish the song without fighter;Acaba la canción sin el luchador;
+desc_fight;Finish the song without singer;Acaba la canción sin el cantante;
+;Finish the song;Acaba la canción sin el cantante;
+cds;CDs;Discos;---
+lastRound;MAX. ROUND;RONDA MAX
+battleground;Battleground;CAMPO DE BATALLA

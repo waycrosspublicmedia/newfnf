@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="yuki.png">
+<SubTexture name="idle0000" x="0" y="262" width="215" height="248" frameX="-34" frameY="-35" frameWidth="300" frameHeight="300" />
+<SubTexture name="idle0001" x="215" y="262" width="214" height="248" frameX="-35" frameY="-35" frameWidth="300" frameHeight="300" />
+<SubTexture name="anim0000" x="429" y="262" width="213" height="247" frameX="-33" frameY="-37" frameWidth="300" frameHeight="300" />
+<SubTexture name="anim0001" x="441" y="0" width="262" height="252" frameX="-9" frameY="-25" frameWidth="300" frameHeight="300" />
+<SubTexture name="anim0002" x="0" y="510" width="212" height="241" frameX="-40" frameY="-21" frameWidth="300" frameHeight="300" />
+<SubTexture name="anim0003" x="0" y="0" width="182" height="262" frameX="-60" frameY="-10" frameWidth="300" frameHeight="300" />
+<SubTexture name="anim0004" x="703" y="0" width="208" height="246" frameX="-54" frameY="-17" frameWidth="300" frameHeight="300" />
+<SubTexture name="crush0000" x="182" y="0" width="259" height="258" frameX="-17" frameY="-31" frameWidth="300" frameHeight="300" />
+</TextureAtlas>

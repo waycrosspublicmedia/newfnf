@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="3boatlechumsylucy.png">
+	<!-- Created with Adobe Animate version 19.2.1.408 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="lechumsyluki0000" x="5" y="548" width="540" height="538" frameX="-2" frameY="0" frameWidth="542" frameHeight="538"/>
+	<SubTexture name="lechumsyluki0001" x="5" y="548" width="540" height="538" frameX="-2" frameY="0" frameWidth="542" frameHeight="538"/>
+	<SubTexture name="lechumsyluki0002" x="5" y="548" width="540" height="538" frameX="-2" frameY="0" frameWidth="542" frameHeight="538"/>
+	<SubTexture name="lechumsyluki0003" x="5" y="548" width="540" height="538" frameX="-2" frameY="0" frameWidth="542" frameHeight="538"/>
+	<SubTexture name="lechumsyluki0004" x="5" y="548" width="540" height="538" frameX="-2" frameY="0" frameWidth="542" frameHeight="538"/>
+	<SubTexture name="lechumsyluki0005" x="5" y="548" width="540" height="538" frameX="-2" frameY="0" frameWidth="542" frameHeight="538"/>
+	<SubTexture name="lechumsyluki0006" x="5" y="548" width="540" height="538" frameX="-2" frameY="0" frameWidth="542" frameHeight="538"/>
+	<SubTexture name="lechumsyluki0007" x="5" y="548" width="540" height="538" frameX="-2" frameY="0" frameWidth="542" frameHeight="538"/>
+	<SubTexture name="lechumsyluki0008" x="5" y="548" width="540" height="538" frameX="-2" frameY="0" frameWidth="542" frameHeight="538"/>
+	<SubTexture name="lechumsyluki0009" x="5" y="548" width="540" height="538" frameX="-2" frameY="0" frameWidth="542" frameHeight="538"/>
+	<SubTexture name="lechumsyluki0010" x="5" y="548" width="540" height="538" frameX="-2" frameY="0" frameWidth="542" frameHeight="538"/>
+	<SubTexture name="lechumsyluki0011" x="5" y="548" width="540" height="538" frameX="-2" frameY="0" frameWidth="542" frameHeight="538"/>
+	<SubTexture name="lechumsyluki0012" x="5" y="548" width="540" height="538" frameX="-2" frameY="0" frameWidth="542" frameHeight="538"/>
+	<SubTexture name="lechumsyluki0013" x="5" y="548" width="540" height="538" frameX="-2" frameY="0" frameWidth="542" frameHeight="538"/>
+	<SubTexture name="lechumsyluki0014" x="5" y="548" width="540" height="538" frameX="-2" frameY="0" frameWidth="542" frameHeight="538"/>
+	<SubTexture name="lechumsyluki0015" x="5" y="5" width="542" height="538"/>
+	<SubTexture name="lechumsyluki0016" x="5" y="5" width="542" height="538"/>
+	<SubTexture name="lechumsyluki0017" x="5" y="5" width="542" height="538"/>
+	<SubTexture name="lechumsyluki0018" x="5" y="5" width="542" height="538"/>
+	<SubTexture name="lechumsyluki0019" x="5" y="5" width="542" height="538"/>
+	<SubTexture name="lechumsyluki0020" x="5" y="5" width="542" height="538"/>
+	<SubTexture name="lechumsyluki0021" x="5" y="5" width="542" height="538"/>
+	<SubTexture name="lechumsyluki0022" x="5" y="5" width="542" height="538"/>
+	<SubTexture name="lechumsyluki0023" x="5" y="5" width="542" height="538"/>
+	<SubTexture name="lechumsyluki0024" x="5" y="5" width="542" height="538"/>
+	<SubTexture name="lechumsyluki0025" x="5" y="5" width="542" height="538"/>
+	<SubTexture name="lechumsyluki0026" x="5" y="5" width="542" height="538"/>
+	<SubTexture name="lechumsyluki0027" x="5" y="5" width="542" height="538"/>
+	<SubTexture name="lechumsyluki0028" x="5" y="5" width="542" height="538"/>
+	<SubTexture name="lechumsyluki0029" x="5" y="5" width="542" height="538"/>
+</TextureAtlas>

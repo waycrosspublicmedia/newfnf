@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="ILLY.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="idle0000" x="450" y="1191" width="440" height="603" frameX="-149" frameY="-147" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="idle0001" x="0" y="1798" width="433" height="611" frameX="-160" frameY="-139" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="idle0002" x="1970" y="0" width="435" height="617" frameX="-162" frameY="-133" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="idle0003" x="2405" y="0" width="434" height="617" frameX="-163" frameY="-133" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="left0000" x="0" y="0" width="499" height="613" frameX="-83" frameY="-138" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="left0001" x="1014" y="0" width="493" height="611" frameX="-94" frameY="-140" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="down0000" x="0" y="613" width="520" height="578" frameX="-143" frameY="-173" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="down0001" x="499" y="0" width="515" height="587" frameX="-152" frameY="-164" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="up0000" x="2405" y="617" width="419" height="638" frameX="-173" frameY="-113" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="up0001" x="1970" y="617" width="427" height="628" frameX="-168" frameY="-123" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="right0000" x="0" y="1191" width="450" height="607" frameX="-213" frameY="-144" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="right0001" x="1507" y="0" width="463" height="615" frameX="-197" frameY="-136" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="miss0000" x="2405" y="1255" width="154" height="183" frameX="-241" frameY="-551" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="miss0001" x="2405" y="1438" width="147" height="173" frameX="-306" frameY="-561" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="miss0002" x="2559" y="1255" width="144" height="181" frameX="-291" frameY="-553" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="miss0003" x="2405" y="1611" width="142" height="179" frameX="-294" frameY="-554" frameWidth="768" frameHeight="768"/>
+</TextureAtlas>

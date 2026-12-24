@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="mateoh.png">
+	<!-- Created with Adobe Animate version 21.0.8.42666 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="mateoh down0000" x="0" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh down0001" x="0" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh down0002" x="327" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh down0003" x="327" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh down0004" x="327" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh down0005" x="327" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh down0006" x="327" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh down0007" x="327" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh down0008" x="327" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh down0009" x="327" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh down0010" x="327" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh down0011" x="327" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh down0012" x="327" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh down0013" x="327" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh idle0000" x="654" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh left0000" x="981" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh left0001" x="981" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh left0002" x="1308" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh left0003" x="1308" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh left0004" x="1308" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh left0005" x="1308" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh left0006" x="1308" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh left0007" x="1308" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh left0008" x="1308" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh left0009" x="1308" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh left0010" x="1308" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh left0011" x="1308" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh left0012" x="1308" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh left0013" x="1308" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh right0000" x="1635" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh right0001" x="1635" y="0" width="327" height="525"/>
+	<SubTexture name="mateoh right0002" x="0" y="525" width="327" height="525"/>
+	<SubTexture name="mateoh right0003" x="0" y="525" width="327" height="525"/>
+	<SubTexture name="mateoh right0004" x="0" y="525" width="327" height="525"/>
+	<SubTexture name="mateoh right0005" x="0" y="525" width="327" height="525"/>
+	<SubTexture name="mateoh right0006" x="0" y="525" width="327" height="525"/>
+	<SubTexture name="mateoh right0007" x="0" y="525" width="327" height="525"/>
+	<SubTexture name="mateoh right0008" x="0" y="525" width="327" height="525"/>
+	<SubTexture name="mateoh right0009" x="0" y="525" width="327" height="525"/>
+	<SubTexture name="mateoh right0010" x="0" y="525" width="327" height="525"/>
+	<SubTexture name="mateoh right0011" x="0" y="525" width="327" height="525"/>
+	<SubTexture name="mateoh right0012" x="0" y="525" width="327" height="525"/>
+	<SubTexture name="mateoh right0013" x="0" y="525" width="327" height="525"/>
+	<SubTexture name="mateoh up0000" x="327" y="525" width="327" height="525"/>
+	<SubTexture name="mateoh up0001" x="327" y="525" width="327" height="525"/>
+	<SubTexture name="mateoh up0002" x="654" y="525" width="327" height="525"/>
+	<SubTexture name="mateoh up0003" x="654" y="525" width="327" height="525"/>
+	<SubTexture name="mateoh up0004" x="654" y="525" width="327" height="525"/>
+	<SubTexture name="mateoh up0005" x="654" y="525" width="327" height="525"/>
+	<SubTexture name="mateoh up0006" x="654" y="525" width="327" height="525"/>
+	<SubTexture name="mateoh up0007" x="654" y="525" width="327" height="525"/>
+	<SubTexture name="mateoh up0008" x="654" y="525" width="327" height="525"/>
+	<SubTexture name="mateoh up0009" x="654" y="525" width="327" height="525"/>
+	<SubTexture name="mateoh up0010" x="654" y="525" width="327" height="525"/>
+	<SubTexture name="mateoh up0011" x="654" y="525" width="327" height="525"/>
+	<SubTexture name="mateoh up0012" x="654" y="525" width="327" height="525"/>
+	<SubTexture name="mateoh up0013" x="654" y="525" width="327" height="525"/>
+</TextureAtlas>

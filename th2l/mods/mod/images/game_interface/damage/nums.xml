@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="nums.png">
+<SubTexture name="0num0000" x="0" y="0" width="84" height="104" frameX="0" frameY="0" frameWidth="78" frameHeight="98" />
+<SubTexture name="1num0000" x="183" y="104" width="70" height="98" frameX="0" frameY="0" frameWidth="64" frameHeight="93" />
+<SubTexture name="2num0000" x="98" y="208" width="91" height="98" frameX="0" frameY="0" frameWidth="85" frameHeight="92" />
+<SubTexture name="3num0000" x="93" y="104" width="90" height="102" frameX="0" frameY="0" frameWidth="84" frameHeight="96" />
+<SubTexture name="4num0000" x="268" y="102" width="77" height="101" frameX="0" frameY="0" frameWidth="71" frameHeight="95" />
+<SubTexture name="5num0000" x="268" y="0" width="89" height="102" frameX="0" frameY="0" frameWidth="83" frameHeight="96" />
+<SubTexture name="6num0000" x="84" y="0" width="93" height="104" frameX="0" frameY="0" frameWidth="87" frameHeight="98" />
+<SubTexture name="7num0000" x="0" y="208" width="98" height="99" frameX="0" frameY="0" frameWidth="92" frameHeight="93" />
+<SubTexture name="8num0000" x="177" y="0" width="91" height="104" frameX="0" frameY="0" frameWidth="85" frameHeight="98" />
+<SubTexture name="9num0000" x="0" y="104" width="93" height="104" frameX="0" frameY="0" frameWidth="87" frameHeight="98" />
+<SubTexture name="comma0000" x="189" y="208" width="48" height="58" frameX="0" frameY="-54" frameWidth="42" frameHeight="106" />
+</TextureAtlas>

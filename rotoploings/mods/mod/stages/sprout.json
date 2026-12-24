@@ -1,0 +1,14 @@
+{
+	"directory": "",
+	"defaultZoom": 0.7,
+	"stageUI": "",
+
+	"boyfriend": [816, 96],
+	"girlfriend": [377, 130],
+	"opponent": [112, 67],
+	"hide_girlfriend": true,
+	"camera_boyfriend": [200, 0],
+	"camera_opponent": [-150, 0],
+	"camera_girlfriend": [0, 0],
+	"camera_speed": 2
+}

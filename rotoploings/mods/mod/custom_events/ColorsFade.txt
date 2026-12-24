@@ -1,0 +1,2 @@
+Value 1: Color
+Value 2: In/Out, Seconds

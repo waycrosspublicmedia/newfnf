@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="GATIX_POSSER.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="idle0000" x="1011" y="379" width="243" height="374" frameX="-66" frameY="-17" frameWidth="368" frameHeight="430"/>
+	<SubTexture name="idle0001" x="273" y="379" width="240" height="375" frameX="-68" frameY="-16" frameWidth="368" frameHeight="430"/>
+	<SubTexture name="idle0002" x="238" y="755" width="239" height="379" frameX="-69" frameY="-11" frameWidth="368" frameHeight="430"/>
+	<SubTexture name="idle0003" x="1261" y="0" width="238" height="380" frameX="-70" frameY="-10" frameWidth="368" frameHeight="430"/>
+	<SubTexture name="idle0004" x="0" y="755" width="238" height="382" frameX="-70" frameY="-8" frameWidth="368" frameHeight="430"/>
+	<SubTexture name="left0000" x="273" y="0" width="252" height="379" frameX="-56" frameY="-14" frameWidth="368" frameHeight="430"/>
+	<SubTexture name="left0001" x="1011" y="0" width="250" height="379" frameX="-60" frameY="-13" frameWidth="368" frameHeight="430"/>
+	<SubTexture name="down0000" x="0" y="0" width="273" height="377" frameX="-50" frameY="-16" frameWidth="368" frameHeight="430"/>
+	<SubTexture name="down0001" x="0" y="377" width="268" height="378" frameX="-52" frameY="-15" frameWidth="368" frameHeight="430"/>
+	<SubTexture name="up0000" x="1261" y="380" width="219" height="391" frameX="-64" frameY="0" frameWidth="368" frameHeight="430"/>
+	<SubTexture name="up0001" x="1499" y="0" width="215" height="389" frameX="-63" frameY="-2" frameWidth="368" frameHeight="430"/>
+	<SubTexture name="right0000" x="769" y="0" width="242" height="392" frameX="-82" frameY="2" frameWidth="368" frameHeight="430"/>
+	<SubTexture name="right0001" x="525" y="0" width="244" height="391" frameX="-78" frameY="1" frameWidth="368" frameHeight="430"/>
+</TextureAtlas>

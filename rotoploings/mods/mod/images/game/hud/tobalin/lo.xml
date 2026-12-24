@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="loooo.png">
+	<!-- Created with Adobe Animate version 19.2.1.408 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="lo chill0000" x="0" y="0" width="333" height="358"/>
+	<SubTexture name="lo chill0001" x="0" y="0" width="333" height="358"/>
+	<SubTexture name="lo chill0002" x="0" y="0" width="333" height="358"/>
+	<SubTexture name="lo chill0003" x="0" y="0" width="333" height="358"/>
+	<SubTexture name="lo chill0004" x="0" y="0" width="333" height="358"/>
+	<SubTexture name="lo chill0005" x="0" y="0" width="333" height="358"/>
+	<SubTexture name="lo chill0006" x="333" y="0" width="333" height="358"/>
+	<SubTexture name="lo chill0007" x="333" y="0" width="333" height="358"/>
+	<SubTexture name="lo chill0008" x="333" y="0" width="333" height="358"/>
+	<SubTexture name="lo chill0009" x="333" y="0" width="333" height="358"/>
+	<SubTexture name="lo chill0010" x="333" y="0" width="333" height="358"/>
+	<SubTexture name="lo chill0011" x="333" y="0" width="333" height="358"/>
+	<SubTexture name="lo mad0000" x="666" y="0" width="333" height="358"/>
+	<SubTexture name="lo mad0001" x="666" y="0" width="333" height="358"/>
+	<SubTexture name="lo mad0002" x="666" y="0" width="333" height="358"/>
+	<SubTexture name="lo mad0003" x="666" y="0" width="333" height="358"/>
+	<SubTexture name="lo mad0004" x="666" y="0" width="333" height="358"/>
+	<SubTexture name="lo mad0005" x="666" y="0" width="333" height="358"/>
+	<SubTexture name="lo mad0006" x="0" y="358" width="333" height="358"/>
+	<SubTexture name="lo mad0007" x="0" y="358" width="333" height="358"/>
+	<SubTexture name="lo mad0008" x="0" y="358" width="333" height="358"/>
+	<SubTexture name="lo mad0009" x="0" y="358" width="333" height="358"/>
+	<SubTexture name="lo mad0010" x="0" y="358" width="333" height="358"/>
+	<SubTexture name="lo mad0011" x="0" y="358" width="333" height="358"/>
+</TextureAtlas>

@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="gatoqliao.png">
+	<!-- Created with Adobe Animate version 24.0.0.305 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="idle0000" x="0" y="0" width="222" height="196" frameX="0" frameY="-6" frameWidth="222" frameHeight="202"/>
+	<SubTexture name="idle0001" x="0" y="0" width="222" height="196" frameX="0" frameY="-6" frameWidth="222" frameHeight="202"/>
+	<SubTexture name="idle0002" x="222" y="0" width="220" height="194" frameX="-2" frameY="-8" frameWidth="222" frameHeight="202"/>
+	<SubTexture name="idle0003" x="222" y="0" width="220" height="194" frameX="-2" frameY="-8" frameWidth="222" frameHeight="202"/>
+	<SubTexture name="idle0004" x="442" y="0" width="217" height="193" frameX="-5" frameY="-8" frameWidth="222" frameHeight="202"/>
+	<SubTexture name="idle0005" x="442" y="0" width="217" height="193" frameX="-5" frameY="-8" frameWidth="222" frameHeight="202"/>
+	<SubTexture name="idle0006" x="659" y="0" width="216" height="198" frameX="-6" frameY="-3" frameWidth="222" frameHeight="202"/>
+	<SubTexture name="idle0007" x="659" y="0" width="216" height="198" frameX="-6" frameY="-3" frameWidth="222" frameHeight="202"/>
+	<SubTexture name="idle0008" x="0" y="198" width="216" height="200" frameX="-6" frameY="-1" frameWidth="222" frameHeight="202"/>
+	<SubTexture name="idle0009" x="0" y="198" width="216" height="200" frameX="-6" frameY="-1" frameWidth="222" frameHeight="202"/>
+	<SubTexture name="idle0010" x="216" y="198" width="216" height="201" frameX="-6" frameY="0" frameWidth="222" frameHeight="202"/>
+	<SubTexture name="idle0011" x="216" y="198" width="216" height="201" frameX="-6" frameY="0" frameWidth="222" frameHeight="202"/>
+	<SubTexture name="idle0012" x="216" y="198" width="216" height="201" frameX="-6" frameY="0" frameWidth="222" frameHeight="202"/>
+	<SubTexture name="idle0013" x="216" y="198" width="216" height="201" frameX="-6" frameY="0" frameWidth="222" frameHeight="202"/>
+	<SubTexture name="idle0014" x="432" y="198" width="218" height="196" frameX="-4" frameY="-6" frameWidth="222" frameHeight="202"/>
+	<SubTexture name="idle0015" x="432" y="198" width="218" height="196" frameX="-4" frameY="-6" frameWidth="222" frameHeight="202"/>
+	<SubTexture name="idle0016" x="650" y="198" width="216" height="193" frameX="-6" frameY="-9" frameWidth="222" frameHeight="202"/>
+	<SubTexture name="idle0017" x="650" y="198" width="216" height="193" frameX="-6" frameY="-9" frameWidth="222" frameHeight="202"/>
+	<SubTexture name="idle0018" x="0" y="399" width="214" height="193" frameX="-8" frameY="-8" frameWidth="222" frameHeight="202"/>
+	<SubTexture name="idle0019" x="0" y="399" width="214" height="193" frameX="-8" frameY="-8" frameWidth="222" frameHeight="202"/>
+	<SubTexture name="idle0020" x="214" y="399" width="214" height="198" frameX="-8" frameY="-3" frameWidth="222" frameHeight="202"/>
+	<SubTexture name="idle0021" x="214" y="399" width="214" height="198" frameX="-8" frameY="-3" frameWidth="222" frameHeight="202"/>
+	<SubTexture name="idle0022" x="428" y="399" width="215" height="199" frameX="-7" frameY="-2" frameWidth="222" frameHeight="202"/>
+	<SubTexture name="idle0023" x="428" y="399" width="215" height="199" frameX="-7" frameY="-2" frameWidth="222" frameHeight="202"/>
+	<SubTexture name="idle0024" x="643" y="399" width="216" height="200" frameX="-6" frameY="-1" frameWidth="222" frameHeight="202"/>
+	<SubTexture name="idle0025" x="643" y="399" width="216" height="200" frameX="-6" frameY="-1" frameWidth="222" frameHeight="202"/>
+	<SubTexture name="idle0026" x="643" y="399" width="216" height="200" frameX="-6" frameY="-1" frameWidth="222" frameHeight="202"/>
+	<SubTexture name="idle0027" x="643" y="399" width="216" height="200" frameX="-6" frameY="-1" frameWidth="222" frameHeight="202"/>
+</TextureAtlas>

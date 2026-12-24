@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="POCHITA.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="pochita0000" x="0" y="0" width="1115" height="988" frameX="-74" frameY="-197" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="pochita0001" x="1115" y="0" width="1125" height="979" frameX="-67" frameY="-206" frameWidth="1280" frameHeight="1280"/>
+</TextureAtlas>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="crosshair.png">
+<SubTexture name="0an0000" x="0" y="0" width="70" height="70" frameX="0" frameY="0" frameWidth="68" frameHeight="68" />
+<SubTexture name="1an0000" x="70" y="0" width="70" height="70" frameX="0" frameY="0" frameWidth="68" frameHeight="68" />
+<SubTexture name="2an0000" x="0" y="70" width="70" height="70" frameX="0" frameY="0" frameWidth="68" frameHeight="68" />
+<SubTexture name="3an0000" x="70" y="70" width="70" height="70" frameX="0" frameY="0" frameWidth="68" frameHeight="68" />
+<SubTexture name="4an0000" x="140" y="0" width="70" height="70" frameX="0" frameY="0" frameWidth="68" frameHeight="68" />
+<SubTexture name="5an0000" x="140" y="70" width="70" height="70" frameX="0" frameY="0" frameWidth="68" frameHeight="68" />
+<SubTexture name="6an0000" x="0" y="140" width="70" height="70" frameX="0" frameY="0" frameWidth="68" frameHeight="68" />
+<SubTexture name="7an0000" x="70" y="140" width="70" height="70" frameX="0" frameY="0" frameWidth="68" frameHeight="68" />
+<SubTexture name="8an0000" x="140" y="140" width="70" height="70" frameX="0" frameY="0" frameWidth="68" frameHeight="68" />
+<SubTexture name="9an0000" x="140" y="140" width="70" height="70" frameX="0" frameY="0" frameWidth="68" frameHeight="68" />
+</TextureAtlas>

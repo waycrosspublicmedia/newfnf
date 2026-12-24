@@ -1,0 +1,50 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [-689, 134],
+			"anim": "deathConfirm",
+			"fps": 24,
+			"name": "death confirm",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-781, 124],
+			"anim": "deathLoop",
+			"fps": 24,
+			"name": "death loop",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-691, 124],
+			"anim": "firstDeath",
+			"fps": 24,
+			"name": "death",
+			"indices": [0, 1, 2, 3, 4, 5, 6, 7, 8]
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/death_bf_lo",
+	"position": [-1500, 350],
+	"dance_every_num_beats": 2,
+	"player_camera_position": [
+		0,
+		0
+	],
+	"healthicon": "bf",
+	"swap_sing_sides": false,
+	"vslice_sustains": false,
+	"flip_x": true,
+	"healthbar_colors": [49, 176, 209],
+	"camera_position": [700, -20],
+	"player_position": [
+		0,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 1.3,
+	"_editor_isPlayer": false
+}

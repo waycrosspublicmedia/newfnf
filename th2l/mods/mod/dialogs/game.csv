@@ -1,0 +1,59 @@
+sep=;
+ID;EN;ES;
+hp;HP;PV;
+time_left;TIME LEFT;DURACIÓN;
+sing_time;SINGING;HORA DE CANTAR;
+fight_time;FIGHTING;HORA DE PELEAR;
+practicing;Practicing;Practicando;
+sick;Flawless!;¡Impecable!;
+good;Decent;Decente;
+bad;Good;Bien;
+shit;Meh;Meh;
+miss;Missed;Fallido;
+break;BREAK;ROTO;
+player;P;J;
+acard0;I Increase your damage;Aumento tu daño;;;;
+acard1;I Heal you to full health;Sano toda tu vida;;;;
+acard2;Blocking will absorb all damage;Bloquear absorberá todo el daño;;;;
+acard3;I Regenerate you with each defeat;Te regenero con cada derrota;;;;
+acard4;I poison the enemy;Enveneno al enemigo;;;;
+acard5;Each Switch-Block increases your damage;Cada Bloqueo Alterno aumento tu daño;;;;
+acard6;Each Switch-Block deals damage;Cada Bloqueo Alterno daño;;;;
+acard7;I gives you a second chance upon death;Te doy una segunda chance al morir;;;;
+bcard0;Decreases time;Disminuye el tiempo;;;;
+bcard1;Increases difficulty +1 (cumulative);Aumenta la dificultad +1 (acumulativo);;;;
+bcard2;Takes away half your health;Te quita la mitad de la vida;;;;
+bcard3;Random disadvantage;Desventaja aleatoria;;;;
+bcard4;Increases the enemy's health;Aumenta la vida del enemigo;;;;
+bcard5;Increases the enemy's damage;Aumenta el daño del enemigo;;;;
+bcard6;Damaging you will regenerate their health;Dañarte regenerará su vida;;;;
+bcard7;Blinds you;Te ciega;;;;
+eLeft;Left;Restantes;;;;
+eBomb;Deactivate the E-Bomb!;¡Desactiva la Bomba Erazor!;;;;
+chooseA;Choose an Advantage;Escoge una Ventaja;;;;
+chooseB;Choose an Disadvantage;Escoge una Desventaja;;;;
+newThreat;New Threat;Nueva Amenaza
+cardMechanic;Cards only last for one round!;¡Las cartas duran solo una ronda!;;;;
+floor;ROUND;RONDA;;;;
+doppel;It will cancel some of your hits.;Cancelará alguno de tus golpes.
+angel;Cancel its Ritual only with Parry or Cancel.;Anula su ritual solo con Parry o Cancelación.
+bloom;It's just annoying.;Solo molesta.
+sun;Cover yourself until it goes away.;Cúbrete hasta que se vaya.
+vora;Switch quickly until it disappears.;Intercambia rápido hasta que desaparezca.
+bunjo;Pet him when he looks at you.;Acaricialo cuando te mire.
+combo;COMBO;COMBO;
+g_combo;GREAT COMBO;GRAN COMBO
+p_combo;PERFECT COMBO;COMBO PERFECTO
+l_combo;GODLIKE COMBO;COMBO DE DIOS
+parry;PARRY;PARRY;
+c_parry;PARRY MASTER;PARRY MAESTRO
+cancel;CANCEL;CANCELACION;
+p_cancel;PERFECT CANCEL;CANCELACION PERFECTA
+switchblock;SWITCH BLOCK;BLOQUEO ALTERNO;
+perfectblock;PERFECT BLOCK;BLOQUEO PERFECTO;
+abusive;DISRESPECT;ABUSIVO
+anarchic;ANARCHIC;ANARQUICO
+assist;ASSIST;ASISTENCIA
+p_critic;PERFECT CRITIC;CRITICO PERFECTO
+superreflex;SUPER-REFLEX;SUPERREFLEJO
+healedup;HEALED UP;SANADO

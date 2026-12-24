@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="watertemple.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="ezgif-frame-0010000" x="1494" y="724" width="1494" height="724" frameX="2" frameY="2" frameWidth="1490" frameHeight="720"/>
+	<SubTexture name="ezgif-frame-0030000" x="0" y="724" width="1494" height="724" frameX="2" frameY="2" frameWidth="1490" frameHeight="720"/>
+	<SubTexture name="ezgif-frame-0040000" x="1494" y="1448" width="1494" height="724" frameX="2" frameY="2" frameWidth="1490" frameHeight="720"/>
+	<SubTexture name="ezgif-frame-0050000" x="0" y="0" width="1494" height="724" frameX="2" frameY="2" frameWidth="1490" frameHeight="720"/>
+	<SubTexture name="ezgif-frame-0060000" x="0" y="2172" width="1494" height="724" frameX="2" frameY="2" frameWidth="1490" frameHeight="720"/>
+	<SubTexture name="ezgif-frame-0070000" x="2988" y="724" width="1494" height="724" frameX="2" frameY="2" frameWidth="1490" frameHeight="720"/>
+	<SubTexture name="ezgif-frame-0080000" x="1494" y="0" width="1494" height="724" frameX="2" frameY="2" frameWidth="1490" frameHeight="720"/>
+	<SubTexture name="ezgif-frame-0090000" x="1494" y="2172" width="1494" height="724" frameX="2" frameY="2" frameWidth="1490" frameHeight="720"/>
+	<SubTexture name="ezgif-frame-0100000" x="0" y="1448" width="1494" height="724" frameX="2" frameY="2" frameWidth="1490" frameHeight="720"/>
+	<SubTexture name="ezgif-frame-0110000" x="2988" y="0" width="1494" height="724" frameX="2" frameY="2" frameWidth="1490" frameHeight="720"/>
+	<SubTexture name="ezgif-frame-0120000" x="2988" y="1448" width="1494" height="724" frameX="2" frameY="2" frameWidth="1490" frameHeight="720"/>
+	<SubTexture name="ezgif-frame-0130000" x="2988" y="2172" width="1494" height="724" frameX="2" frameY="2" frameWidth="1490" frameHeight="720"/>
+</TextureAtlas>

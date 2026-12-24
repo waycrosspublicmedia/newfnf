@@ -1,0 +1,20 @@
+sep=;
+ID;ES;EN;
+press_switch;Intercambia de Personaje;Switch Character
+press_notes;Presiona las notas;Hit the Notes
+press_basic;Golpea al Enemigo;Punch the Enemy
+block_enemy;Bloquea los Golpes;Block the Enemy Hits
+pblock_enemy;Bloquea con más Precisión;Block with More Precision
+press_sec;Presiona el Movimiento Secundario;Press the Secondary Action
+cancel;Cancela los Ataques con el Movimiento Especial;Cancel the Attacks with the Special Move
+mikucancel;Recarga con el Secundario y Cancela con el Especial;Recharge with the Secondary and Cancel with the Special
+switchblock;Intercambia justo en el Golpe;Switch right at the hit
+meiball;Golpea la Pelota;Hit the Ball
+meiparry;Golpea la Pelota justo cuando te lancen un golpe;Hit the ball just as they throw you a punch
+meimodes;Cambia entre modos;Switch Modes
+miku;Recarga y Realiza el Movimiento Especial Básico;Recharge and Perform the Basic Special Move
+basic;Puño;Fist;
+sec;Diamante;Diamond;
+special;Destello;Sparkle;
+block;Escudo;Shield;
+switch;Flechas;Arrows;

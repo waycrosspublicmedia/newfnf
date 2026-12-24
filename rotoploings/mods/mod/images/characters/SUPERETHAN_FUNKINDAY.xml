@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="SUPERETHAN_FUNKINDAY.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="right0000" x="1413" y="610" width="246" height="608" frameX="-331" frameY="-142" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="right0001" x="1664" y="0" width="238" height="612" frameX="-328" frameY="-138" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="up0000" x="0" y="0" width="290" height="643" frameX="-286" frameY="-105" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="up0001" x="290" y="0" width="292" height="634" frameX="-288" frameY="-114" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="left0000" x="1147" y="0" width="266" height="606" frameX="-264" frameY="-140" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="left0001" x="0" y="643" width="265" height="606" frameX="-275" frameY="-139" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="down0000" x="582" y="0" width="285" height="584" frameX="-267" frameY="-161" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="down0001" x="867" y="0" width="280" height="592" frameX="-269" frameY="-153" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="idle0000" x="522" y="643" width="258" height="600" frameX="-275" frameY="-148" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="idle0001" x="265" y="643" width="257" height="606" frameX="-274" frameY="-141" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="idle0002" x="1413" y="0" width="251" height="610" frameX="-280" frameY="-137" frameWidth="768" frameHeight="768"/>
+</TextureAtlas>
