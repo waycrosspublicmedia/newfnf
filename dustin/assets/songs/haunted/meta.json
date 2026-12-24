@@ -1,0 +1,31 @@
+{
+	"customValues": {
+		"customName": "hAunted",
+		"titleCardSubtext": "* by Skie",
+		"credits": {
+			"CHART": "FROSTIC",
+			"BACKGROUND": "JFLOID",
+			"SPRITES": "YEEZUS (HORRORSPINN), MERRITZ, MEIART",
+			"SONG": "SKIE"
+		},
+		"gameover": {
+			"isMonster": false,
+			"quote": "THIS IS NONESENSE, JUST RESET HUMAN.",
+			"song": "haunted",
+			"sound": "paps"
+		},
+		"stats": "* PAPYRUS - 65 ATK 42 DEF\n* He doesn't act like himself anymore.\n* His eyes make you shiver."
+	},
+	"color": "#FFFFFF",
+	"opponentModeAllowed": true,
+	"icon": "Icon",
+	"difficulties": [
+		"hard"
+	],
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"displayName": "Haunted",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 120
+}
