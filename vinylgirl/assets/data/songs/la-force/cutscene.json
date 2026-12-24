@@ -1,0 +1,9 @@
+{
+  "startCutscene": {
+    "name": "FadeInIntro",
+    "args": [16, true, true],
+    "storyOnly": false,
+    "playOnce": false
+  },
+  "endCutscene": null
+}

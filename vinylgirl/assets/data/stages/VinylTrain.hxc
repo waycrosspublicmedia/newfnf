@@ -1,0 +1,370 @@
+import flixel.FlxG;
+import flixel.tweens.FlxEase;
+import flixel.addons.display.FlxBackdrop;
+import flixel.FlxSprite;
+import flixel.math.FlxPoint;
+import flixel.math.FlxMath;
+import flixel.FlxObject;
+import shaders.RuntimeShader;
+import openfl.filters.ShaderFilter;
+import shaders.TextureMixShader;
+import events.Events;
+import StringTools;
+
+class VinylTrain extends BaseStage
+{
+
+	var sunsetShader:RuntimeShader;
+	var skyShader:TextureMixShader = new TextureMixShader(Paths.image("luv/skyGradient_Sunset"));
+	var mountainsShader:TextureMixShader = new TextureMixShader(Paths.image("luv/mountains_Sunset"));
+	var cityBackShader:TextureMixShader = new TextureMixShader(Paths.image("luv/buildingsFar_Sunset"));
+	var cityFrontShader:TextureMixShader = new TextureMixShader(Paths.image("luv/buildingsClose_Sunset"));
+
+	var train:FlxSprite;
+	var trainOutside:FlxSprite;
+	var trainBounceTimer:Float = 0;
+	var trainBounceDirection:Bool = false;
+	
+	var sun:FlxSprite;
+	var sunInside:FlxSprite;
+
+	var strumIndicator:FlxSprite;
+
+	var vgPanel:Character;
+	var s8Panel:Character;
+
+	var insideGroup:Array<Dyanmic> = [];
+	var outsideGroup:Array<Dyanmic> = [];
+
+	var parallaxSpeed:Float = -600;
+
+	var INTRO_PANEL_SCALE:Float = 0.7;
+	var introPanel:FlxSprite;
+
+	var tweenedVariables = {
+		sunsetAmount: 0
+	}
+
+	public function new(){
+		super();
+
+		name = "vinylTrain";
+		startingZoom = 1;
+
+		//Inside Train Stuff
+
+		var sky = new FlxSprite().loadGraphic(Paths.image("luv/skyGradient"));
+		sky.antialiasing = true;
+		sky.scale.set(2050, 1);
+		sky.updateHitbox();
+		sky.shader = skyShader.shader;
+		addToBackground(sky);
+
+		sunInside = new FlxSprite(0, -150).loadGraphic(Paths.image("luv/sun"));
+		sunInside.antialiasing = true;
+		sunInside.scrollFactor.set(0.1, 0.1);
+		sunInside.alpha =  0.8;
+		sunInside.blend = BlendMode.ADD;
+		addToBackground(sunInside);
+
+		var mountains = new FlxBackdrop(Paths.image("luv/mountains"), ScriptingUtil.axisX);
+		mountains.y = 260;
+		mountains.velocity.x = parallaxSpeed/6;
+		mountains.scrollFactor.y = 0.55;
+		mountains.antialiasing = true;
+		mountains.scale.set(1, 0.5);
+		mountains.updateHitbox();
+		mountains.shader = mountainsShader.shader;
+		addToBackground(mountains);
+
+		var cityBack = new FlxBackdrop(Paths.image("luv/buildingsFar"), ScriptingUtil.axisX);
+		cityBack.y = 110;
+		cityBack.velocity.x = parallaxSpeed/2;
+		cityBack.scrollFactor.y = 0.7;
+		cityBack.antialiasing = true;
+		cityBack.shader = cityBackShader.shader;
+		addToBackground(cityBack);
+
+		var cityFront = new FlxBackdrop(Paths.image("luv/buildingsClose"), ScriptingUtil.axisX);
+		cityFront.y = 280;
+		cityFront.velocity.x = parallaxSpeed;
+		cityFront.scrollFactor.y = 0.85;
+		cityFront.antialiasing = true;
+		cityFront.shader = cityFrontShader.shader;
+		addToBackground(cityFront);
+
+		train = new FlxSprite().loadGraphic(Paths.image("luv/train"));
+		train.antialiasing = true;
+		addToBackground(train);
+
+		insideGroup.push(sky);
+		insideGroup.push(sunInside);
+		insideGroup.push(mountains);
+		insideGroup.push(cityBack);
+		insideGroup.push(cityFront);
+		insideGroup.push(train);
+
+		//Outside Train Stuff
+
+		s8Panel = new Character(0, 0, "Stereo8TrainPanel");
+		ScriptingUtil.screenCenter(s8Panel);
+		s8Panel.x += 315;
+		s8Panel.scrollFactor.set();
+		s8Panel.alpha = 0;
+		dad.attachCharacter(s8Panel, [withPlayAnim]);
+		addToOverlay(s8Panel);
+
+		vgPanel = new Character(0, 0, "VinylGirlTrainPanel", true);
+		ScriptingUtil.screenCenter(vgPanel);
+		vgPanel.x -= 315;
+		vgPanel.scrollFactor.set();
+		vgPanel.alpha = 0;
+		boyfriend.attachCharacter(vgPanel, [withPlayAnim]);
+		addToOverlay(vgPanel);
+
+		var sky = new FlxSprite().loadGraphic(Paths.image("luv/skyGradient"));
+		sky.antialiasing = true;
+		sky.scrollFactor.set();
+		sky.scale.set(2000, 0.7);
+		sky.updateHitbox();
+		ScriptingUtil.screenCenter(sky);
+		sky.shader = skyShader.shader;
+		addToBackground(sky);
+		
+		sun = new FlxSprite().loadGraphic(Paths.image("luv/sun"));
+		ScriptingUtil.screenCenter(sun);
+		sun.y -= sunMoveAmount;
+		sun.antialiasing = true;
+		sun.alpha =  0.8;
+		sun.blend = BlendMode.ADD;
+		addToBackground(sun);
+
+		var mountains = new FlxBackdrop(Paths.image("luv/mountains"), ScriptingUtil.axisX);
+		mountains.y = 0;
+		mountains.velocity.x = parallaxSpeed/6;
+		mountains.antialiasing = true;
+		mountains.scale.set(1, 1);
+		mountains.updateHitbox();
+		mountains.shader = mountainsShader.shader;
+		addToBackground(mountains);
+
+		var cityBack = new FlxBackdrop(Paths.image("luv/buildingsFar"), ScriptingUtil.axisX);
+		cityBack.y = 135;
+		cityBack.velocity.x = parallaxSpeed/2;
+		cityBack.antialiasing = true;
+		cityBack.scale.set(0.6, 0.62);
+		cityBack.updateHitbox();
+		cityBack.shader = cityBackShader.shader;
+		addToBackground(cityBack);
+
+		var cityFront = new FlxBackdrop(Paths.image("luv/buildingsClose"), ScriptingUtil.axisX);
+		cityFront.y = 280;
+		cityFront.velocity.x = parallaxSpeed;
+		cityFront.antialiasing = true;
+		cityFront.scale.set(0.6, 0.62);
+		cityFront.updateHitbox();
+		cityFront.shader = cityFrontShader.shader;
+		addToBackground(cityFront);
+
+		var railroad = new FlxBackdrop(Paths.image("luv/railroad"), ScriptingUtil.axisX);
+		ScriptingUtil.screenCenter(railroad);
+		railroad.y += 50;
+		railroad.velocity.x = parallaxSpeed * 2;
+		railroad.antialiasing = true;
+		addToBackground(railroad);
+
+		trainOutside = new FlxSprite().loadGraphic(Paths.image("luv/trainOutside"));
+		ScriptingUtil.screenCenter(trainOutside);
+		trainOutside.y += 50;
+		trainOutside.antialiasing = true;
+		addToBackground(trainOutside);
+
+		outsideGroup.push(s8Panel);
+		outsideGroup.push(vgPanel);
+		outsideGroup.push(sky);
+		outsideGroup.push(sun);
+		outsideGroup.push(mountains);
+		outsideGroup.push(cityBack);
+		outsideGroup.push(cityFront);
+		outsideGroup.push(railroad);
+		outsideGroup.push(trainOutside);
+
+
+		// Intro
+
+		introPanel = new FlxSprite(0, 0).loadGraphic(Paths.image("luv/introPanels"), true, 884, 852);
+		introPanel.antialiasing = true;
+		introPanel.scale.set(0.6, 0.6);
+		introPanel.alpha = 0;
+		ScriptingUtil.screenCenter(introPanel);
+		for(i in 0...6){
+			introPanel.animation.add(""+i, [i], 0, false);
+		}
+		addToOverlay(introPanel);
+
+		strumIndicator = new FlxSprite(150, 0);
+		strumIndicator.frames = Paths.getSparrowAtlas("luv/playerStrumlineIndicator");
+		strumIndicator.antialiasing = true;
+		strumIndicator.visible = !Config.centeredNotes;
+		if(!Config.downscroll){ //Upscroll
+			strumIndicator.y = 160;
+			strumIndicator.animation.addByPrefix("anim", "up", 24, true);
+		}
+		else{ //Downscroll
+			strumIndicator.y = 490;
+			strumIndicator.animation.addByPrefix("anim", "down", 24, true);
+		}
+		strumIndicator.animation.play("anim");
+		addToHud(strumIndicator);
+
+		//
+
+		gf.visible = false;
+
+		useStartPoints = false;
+
+		boyfriend.setPosition(880, 520);
+		dad.setPosition(1384, 354);
+
+		insideGroup.push(boyfriend);
+		insideGroup.push(dad);
+
+		cameraMovementEnabled = false;
+		useStaticStageCameras = true;
+		staticBfCamera.set(1161, 710);
+		staticDadCamera.set(1412, 613);
+
+		sunsetShader = new RuntimeShader(Paths.shader("sunsetShader"));
+		sunsetShader.setFloat("mixAmount", 0);
+
+		boyfriend.applyShader(sunsetShader);
+		dad.applyShader(sunsetShader);
+		vgPanel.applyShader(sunsetShader);
+		s8Panel.applyShader(sunsetShader);
+		train.shader = sunsetShader;
+
+		showOutside();
+
+		addEvent("vinylTrain-outside", outsideTransition);
+		addEvent("vinylTrain-inside", insideTransition);
+		addEvent("vinylTrain-sunset", playSunsetTween);
+		addEvent("vinylTrain-panelIn", panelTweenIn);
+		addEvent("vinylTrain-panelOut", panelTweenOut);
+
+		addEvent("vinylTrain-introPanelFadeIn", introFadeIn);
+		addEvent("vinylTrain-introPanelFadeOut", introFadeOut);
+		addEvent("vinylTrain-introPanelFrame", introSetFrame);
+
+		addEvent("vinylTrain-fadeInHud", fadeInHud);
+		addEvent("vinylTrain-fadeOutStrumGuide", fadeOutStrumGuide);
+	}
+
+	public override function update(elapsed:Float):Void{
+		if(trainBounceTimer >= 1/12){
+			train.y += 1.5 * (trainBounceDirection ? -1 : 1);
+			trainOutside.y += 1.5 * (trainBounceDirection ? -1 : 1);
+			boyfriend.y += 1.5 * (trainBounceDirection ? -1 : 1);
+			dad.y += 1.5 * (trainBounceDirection ? -1 : 1);
+			trainBounceTimer = 0;
+			trainBounceDirection = !trainBounceDirection;
+		}
+		else{
+			trainBounceTimer += elapsed;
+		}
+
+		sunsetShader.setFloat("mixAmount", tweenedVariables.sunsetAmount);
+		skyShader.mix = tweenedVariables.sunsetAmount;
+		mountainsShader.mix = tweenedVariables.sunsetAmount;
+		cityBackShader.mix = tweenedVariables.sunsetAmount;
+		cityFrontShader.mix = tweenedVariables.sunsetAmount;
+
+		super.update(elapsed);
+	}
+
+	function showInside():Void{
+		for(o in insideGroup)	{ o.visible = true; }
+		for(o in outsideGroup)	{ o.visible = false; }
+	}
+
+	function showOutside():Void{
+		for(o in insideGroup)	{ o.visible = false; }
+		for(o in outsideGroup)	{ o.visible = true; }
+	}
+
+	var sunMoveAmount:Float = 360;
+
+	function outsideTransition(tag:String):Void{
+		var args = Events.getArgs(tag, ["true"]);
+		showOutside();
+		playstate.camMove(640, 540, 0, null, "center");
+		playstate.camChangeZoom(4, 0, null, null);
+		
+		if(Events.parseBool(args[0])){
+			playstate.camMove(640, 360, 3, FlxEase.quartOut, "center");
+			playstate.camChangeZoom(1, 1.9, FlxEase.expoOut, null);
+		}
+		else{
+			playstate.camMove(640, 360, 0);
+			playstate.camChangeZoom(1, 0);
+		}
+	}
+
+	function playSunsetTween(tag:String):Void{
+		tween.cancelTweensOf(tweenedVariables);
+		tween.tween(tweenedVariables, {sunsetAmount: 1}, Events.eventConvertTime("32b"));
+		tween.tween(sun, {y: sun.y + sunMoveAmount}, Events.eventConvertTime("32b"));
+		tween.tween(sunInside, {y: sunInside.y + (sunMoveAmount * 0.75)}, Events.eventConvertTime("32b"));
+		tween.color(sun, Events.eventConvertTime("32b"), 0xFFFFFFFF, 0xFFFFD855);
+		tween.color(sunInside, Events.eventConvertTime("32b"), 0xFFFFFFFF, 0xFFFFD855);
+	}
+
+	function insideTransition(tag:String):Void{
+		var args = Events.getArgs(tag, ["0", "0", "0.6"]);
+		showInside();
+		playstate.camChangeZoom(startingZoom * Std.parseFloat(args[2]), 0, null, null);
+		playstate.camChangeZoom(startingZoom, 1.9, FlxEase.expoOut, null);
+		var pos:FlxPoint = new FlxPoint(FlxMath.lerp(playstate.getOpponentFocusPosition().x, playstate.getBfFocusPostion().x, 0.5), FlxMath.lerp(playstate.getOpponentFocusPosition().y, playstate.getBfFocusPostion().y, 0.5));
+		playstate.camMove(pos.x + Std.parseFloat(args[0]), pos.y + Std.parseFloat(args[1]), 0, null, "center");
+	}
+
+	var panelMoveAmount:Float = 50;
+
+	function panelTweenIn(tag:String):Void{
+		vgPanel.x -= panelMoveAmount;
+		s8Panel.x += panelMoveAmount;
+		tween.tween(vgPanel, {x: vgPanel.x + panelMoveAmount, alpha: 1}, Events.eventConvertTime("2b"), {ease: FlxEase.quintOut});
+		tween.tween(s8Panel, {x: s8Panel.x - panelMoveAmount, alpha: 1}, Events.eventConvertTime("2b"), {ease: FlxEase.quintOut});
+	}
+
+	function panelTweenOut(tag:String):Void{
+		tween.tween(vgPanel, {x: vgPanel.x - panelMoveAmount, alpha: 0}, Events.eventConvertTime("1b"), {ease: FlxEase.quartOut});
+		tween.tween(s8Panel, {x: s8Panel.x + panelMoveAmount, alpha: 0}, Events.eventConvertTime("1b"), {ease: FlxEase.quartOut});
+	}
+
+	function introFadeIn(tag:String):Void{
+		tween.tween(introPanel, {alpha: 1}, Events.eventConvertTime("2b"), {ease: FlxEase.quintOut});
+	}
+
+	function introFadeOut(tag:String):Void{
+		tween.tween(introPanel, {alpha: 0}, Events.eventConvertTime("1b"), {ease: FlxEase.quartOut});
+	}
+
+	function introSetFrame(tag:String):Void{
+		var args = Events.getArgs(tag, ["0"]);
+		introPanel.animation.play(args[0], true);
+		tween.cancelTweensOf(introPanel.scale);
+		introPanel.scale.set(INTRO_PANEL_SCALE * 1.02, INTRO_PANEL_SCALE * 1.02);
+		tween.tween(introPanel.scale, {x: INTRO_PANEL_SCALE, y: INTRO_PANEL_SCALE}, Events.eventConvertTime("2b"), {ease: FlxEase.quintOut});
+	}
+
+	function fadeInHud(tag:String):Void{
+		tween.cancelTweensOf(playstate.hudShader);
+		playstate.hudShader.alpha = 0;
+		tween.tween(playstate.hudShader, {alpha: 1}, 0.4);
+	}
+	
+	function fadeOutStrumGuide(tag:String):Void{
+		tween.tween(strumIndicator, {alpha: 0}, 0.2);
+	}
+
+}

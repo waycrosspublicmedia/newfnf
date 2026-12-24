@@ -1,0 +1,25 @@
+class VinylGirlDead extends CharacterInfoBase
+{
+
+	public function new(){
+		super();
+
+		includeInCharacterList = false;
+
+		info.name = "vinylGirl";
+		info.spritePath = "vgDead";
+		info.frameLoadType = setSparrow();
+		info.deathOffset.set(-50, -20);
+
+		addExtraData("deathSound", "gameOver/vgDeadSfx");
+		addExtraData("deathSong", "gameOver/gameOver-vg");
+		addExtraData("deathSongEnd", "gameOver/gameOverEnd-vg");
+
+		addByPrefix("firstDeath", offset(-50, 20), "Start", 24, loop(false, 0), false, false);
+		addByPrefix("deathLoop", offset(-97, 38), "Loop", 24, loop(true, 0), false, false);
+		addByPrefix("deathConfirm", offset(-142, 8), "Retry", 24, loop(false, 0), false, false);
+		
+		addExtraData("scale", 0.9);
+	}
+
+}

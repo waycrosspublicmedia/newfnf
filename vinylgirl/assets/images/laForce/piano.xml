@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="LaForce_Piano.png">
+	<!-- Created with Adobe Animate version 22.0.0.93 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Piano instance 10000" x="1" y="1" width="237" height="577" frameX="-9" frameY="-8" frameWidth="255" frameHeight="585"/>
+	<SubTexture name="Piano instance 10001" x="1" y="1" width="237" height="577" frameX="-9" frameY="-8" frameWidth="255" frameHeight="585"/>
+	<SubTexture name="Piano instance 10002" x="1" y="1" width="237" height="577" frameX="-9" frameY="-8" frameWidth="255" frameHeight="585"/>
+	<SubTexture name="Piano instance 10003" x="240" y="1" width="237" height="576" frameX="-8" frameY="-9" frameWidth="255" frameHeight="585"/>
+	<SubTexture name="Piano instance 10004" x="240" y="1" width="237" height="576" frameX="-8" frameY="-9" frameWidth="255" frameHeight="585"/>
+	<SubTexture name="Piano instance 10005" x="240" y="1" width="237" height="576" frameX="-8" frameY="-9" frameWidth="255" frameHeight="585"/>
+	<SubTexture name="Piano instance 10006" x="479" y="1" width="243" height="577" frameX="0" frameY="-8" frameWidth="255" frameHeight="585"/>
+	<SubTexture name="Piano instance 10007" x="479" y="1" width="243" height="577" frameX="0" frameY="-8" frameWidth="255" frameHeight="585"/>
+	<SubTexture name="Piano instance 10008" x="479" y="1" width="243" height="577" frameX="0" frameY="-8" frameWidth="255" frameHeight="585"/>
+	<SubTexture name="Piano instance 10009" x="724" y="1" width="253" height="585" frameX="0" frameY="0" frameWidth="255" frameHeight="585"/>
+	<SubTexture name="Piano instance 10010" x="724" y="1" width="253" height="585" frameX="0" frameY="0" frameWidth="255" frameHeight="585"/>
+	<SubTexture name="Piano instance 10011" x="724" y="1" width="253" height="585" frameX="0" frameY="0" frameWidth="255" frameHeight="585"/>
+	<SubTexture name="Piano instance 10012" x="979" y="1" width="254" height="584" frameX="-1" frameY="-1" frameWidth="255" frameHeight="585"/>
+	<SubTexture name="Piano instance 10013" x="979" y="1" width="254" height="584" frameX="-1" frameY="-1" frameWidth="255" frameHeight="585"/>
+	<SubTexture name="Piano instance 10014" x="979" y="1" width="254" height="584" frameX="-1" frameY="-1" frameWidth="255" frameHeight="585"/>
+	<SubTexture name="Piano instance 10015" x="1235" y="1" width="246" height="579" frameX="-1" frameY="-6" frameWidth="255" frameHeight="585"/>
+	<SubTexture name="Piano instance 10016" x="1235" y="1" width="246" height="579" frameX="-1" frameY="-6" frameWidth="255" frameHeight="585"/>
+	<SubTexture name="Piano instance 10017" x="1235" y="1" width="246" height="579" frameX="-1" frameY="-6" frameWidth="255" frameHeight="585"/>
+	<SubTexture name="Piano instance 10018" x="1483" y="1" width="236" height="575" frameX="-7" frameY="-10" frameWidth="255" frameHeight="585"/>
+	<SubTexture name="Piano instance 10019" x="1483" y="1" width="236" height="575" frameX="-7" frameY="-10" frameWidth="255" frameHeight="585"/>
+	<SubTexture name="Piano instance 10020" x="1483" y="1" width="236" height="575" frameX="-7" frameY="-10" frameWidth="255" frameHeight="585"/>
+	<SubTexture name="Piano instance 10021" x="1721" y="1" width="236" height="577" frameX="-9" frameY="-8" frameWidth="255" frameHeight="585"/>
+	<SubTexture name="Piano instance 10022" x="1721" y="1" width="236" height="577" frameX="-9" frameY="-8" frameWidth="255" frameHeight="585"/>
+	<SubTexture name="Piano instance 10023" x="1721" y="1" width="236" height="577" frameX="-9" frameY="-8" frameWidth="255" frameHeight="585"/>
+</TextureAtlas>

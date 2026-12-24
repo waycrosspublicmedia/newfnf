@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="LaForce_MezzoHeart.png">
+	<!-- Created with Adobe Animate version 22.0.0.93 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Heart instance 10000" x="1" y="1" width="60" height="56" frameX="0" frameY="-3" frameWidth="60" frameHeight="61"/>
+	<SubTexture name="Heart instance 10001" x="1" y="1" width="60" height="56" frameX="0" frameY="-3" frameWidth="60" frameHeight="61"/>
+	<SubTexture name="Heart instance 10002" x="1" y="1" width="60" height="56" frameX="0" frameY="-3" frameWidth="60" frameHeight="61"/>
+	<SubTexture name="Heart instance 10003" x="63" y="1" width="40" height="56" frameX="-8" frameY="-2" frameWidth="60" frameHeight="61"/>
+	<SubTexture name="Heart instance 10004" x="63" y="1" width="40" height="56" frameX="-8" frameY="-2" frameWidth="60" frameHeight="61"/>
+	<SubTexture name="Heart instance 10005" x="63" y="1" width="40" height="56" frameX="-8" frameY="-2" frameWidth="60" frameHeight="61"/>
+	<SubTexture name="Heart instance 10006" x="105" y="1" width="36" height="59" frameX="-13" frameY="-1" frameWidth="60" frameHeight="61"/>
+	<SubTexture name="Heart instance 10007" x="105" y="1" width="36" height="59" frameX="-13" frameY="-1" frameWidth="60" frameHeight="61"/>
+	<SubTexture name="Heart instance 10008" x="105" y="1" width="36" height="59" frameX="-13" frameY="-1" frameWidth="60" frameHeight="61"/>
+	<SubTexture name="Heart instance 10009" x="143" y="1" width="37" height="60" frameX="-11" frameY="0" frameWidth="60" frameHeight="61"/>
+	<SubTexture name="Heart instance 10010" x="143" y="1" width="37" height="60" frameX="-11" frameY="0" frameWidth="60" frameHeight="61"/>
+	<SubTexture name="Heart instance 10011" x="143" y="1" width="37" height="60" frameX="-11" frameY="0" frameWidth="60" frameHeight="61"/>
+	<SubTexture name="Heart instance 10012" x="182" y="1" width="40" height="61" frameX="-9" frameY="0" frameWidth="60" frameHeight="61"/>
+	<SubTexture name="Heart instance 10013" x="182" y="1" width="40" height="61" frameX="-9" frameY="0" frameWidth="60" frameHeight="61"/>
+	<SubTexture name="Heart instance 10014" x="182" y="1" width="40" height="61" frameX="-9" frameY="0" frameWidth="60" frameHeight="61"/>
+	<SubTexture name="Heart instance 10015" x="1" y="64" width="52" height="58" frameX="-2" frameY="-2" frameWidth="60" frameHeight="61"/>
+	<SubTexture name="Heart instance 10016" x="1" y="64" width="52" height="58" frameX="-2" frameY="-2" frameWidth="60" frameHeight="61"/>
+	<SubTexture name="Heart instance 10017" x="1" y="64" width="52" height="58" frameX="-2" frameY="-2" frameWidth="60" frameHeight="61"/>
+</TextureAtlas>

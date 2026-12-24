@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="LaForce_Kai.png">
+	<!-- Created with Adobe Animate version 22.0.0.93 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Kai instance 10000" x="1" y="1" width="341" height="450" frameX="0" frameY="-2" frameWidth="341" frameHeight="452"/>
+	<SubTexture name="Kai instance 10001" x="1" y="1" width="341" height="450" frameX="0" frameY="-2" frameWidth="341" frameHeight="452"/>
+	<SubTexture name="Kai instance 10002" x="1" y="1" width="341" height="450" frameX="0" frameY="-2" frameWidth="341" frameHeight="452"/>
+	<SubTexture name="Kai instance 10003" x="344" y="1" width="311" height="451" frameX="0" frameY="-1" frameWidth="341" frameHeight="452"/>
+	<SubTexture name="Kai instance 10004" x="344" y="1" width="311" height="451" frameX="0" frameY="-1" frameWidth="341" frameHeight="452"/>
+	<SubTexture name="Kai instance 10005" x="344" y="1" width="311" height="451" frameX="0" frameY="-1" frameWidth="341" frameHeight="452"/>
+	<SubTexture name="Kai instance 10006" x="657" y="1" width="316" height="452" frameX="0" frameY="0" frameWidth="341" frameHeight="452"/>
+	<SubTexture name="Kai instance 10007" x="657" y="1" width="316" height="452" frameX="0" frameY="0" frameWidth="341" frameHeight="452"/>
+	<SubTexture name="Kai instance 10008" x="657" y="1" width="316" height="452" frameX="0" frameY="0" frameWidth="341" frameHeight="452"/>
+	<SubTexture name="Kai instance 10009" x="657" y="1" width="316" height="452" frameX="0" frameY="0" frameWidth="341" frameHeight="452"/>
+	<SubTexture name="Kai instance 10010" x="1" y="455" width="337" height="452" frameX="0" frameY="0" frameWidth="341" frameHeight="452"/>
+	<SubTexture name="Kai instance 10011" x="1" y="455" width="337" height="452" frameX="0" frameY="0" frameWidth="341" frameHeight="452"/>
+	<SubTexture name="Kai instance 10012" x="1" y="455" width="337" height="452" frameX="0" frameY="0" frameWidth="341" frameHeight="452"/>
+	<SubTexture name="Kai instance 10013" x="1" y="455" width="337" height="452" frameX="0" frameY="0" frameWidth="341" frameHeight="452"/>
+	<SubTexture name="Kai instance 10014" x="340" y="455" width="340" height="452" frameX="0" frameY="0" frameWidth="341" frameHeight="452"/>
+	<SubTexture name="Kai instance 10015" x="340" y="455" width="340" height="452" frameX="0" frameY="0" frameWidth="341" frameHeight="452"/>
+	<SubTexture name="Kai instance 10016" x="340" y="455" width="340" height="452" frameX="0" frameY="0" frameWidth="341" frameHeight="452"/>
+	<SubTexture name="Kai instance 10017" x="682" y="455" width="335" height="452" frameX="0" frameY="0" frameWidth="341" frameHeight="452"/>
+	<SubTexture name="Kai instance 10018" x="682" y="455" width="335" height="452" frameX="0" frameY="0" frameWidth="341" frameHeight="452"/>
+	<SubTexture name="Kai instance 10019" x="682" y="455" width="335" height="452" frameX="0" frameY="0" frameWidth="341" frameHeight="452"/>
+</TextureAtlas>

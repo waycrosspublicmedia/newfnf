@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 DEV https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="vgResultsWinPushedIn.png" width="4550" height="4562" spritePadding="2" borderPadding="1">
+	<SubTexture name="FinalAnim0000" x="1189" y="4062" width="660" height="482" rotated="true" frameX="-613" frameY="-195" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0001" x="1189" y="4062" width="660" height="482" rotated="true" frameX="-613" frameY="-195" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0002" x="2018" y="3283" width="673" height="671" frameX="-463" frameY="-195" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0003" x="2018" y="3283" width="673" height="671" frameX="-463" frameY="-195" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0004" x="3247" y="1509" width="677" height="710" frameX="-457" frameY="-173" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0005" x="3247" y="1509" width="677" height="710" frameX="-457" frameY="-173" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0006" x="3247" y="1509" width="677" height="710" frameX="-457" frameY="-173" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0007" x="3172" y="807" width="735" height="700" frameX="-271" frameY="-176" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0008" x="3172" y="807" width="735" height="700" frameX="-271" frameY="-176" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0009" x="3247" y="2221" width="694" height="685" frameX="-157" frameY="-201" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0010" x="3247" y="2221" width="694" height="685" frameX="-157" frameY="-201" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0011" x="3909" y="612" width="520" height="744" frameX="-142" frameY="-231" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0012" x="3909" y="612" width="520" height="744" frameX="-142" frameY="-231" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0013" x="2647" y="1562" width="598" height="932" rotated="true" frameX="-82" frameY="-278" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0014" x="2647" y="1562" width="598" height="932" rotated="true" frameX="-82" frameY="-278" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0015" x="2647" y="1562" width="598" height="932" rotated="true" frameX="-82" frameY="-278" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0016" x="692" y="1988" width="1044" height="590" frameX="-25" frameY="-288" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0017" x="692" y="1988" width="1044" height="590" frameX="-25" frameY="-288" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0018" x="692" y="1988" width="1044" height="590" frameX="-25" frameY="-288" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0019" x="1" y="1" width="1202" height="594" frameX="0" frameY="-289" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0020" x="1" y="1" width="1202" height="594" frameX="0" frameY="-289" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0021" x="1" y="1" width="1202" height="594" frameX="0" frameY="-289" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0022" x="1670" y="968" width="617" height="1018" rotated="true" frameX="-74" frameY="-284" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0023" x="1670" y="968" width="617" height="1018" rotated="true" frameX="-74" frameY="-284" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0024" x="2647" y="2496" width="595" height="785" rotated="true" frameX="-144" frameY="-276" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0025" x="2647" y="2496" width="595" height="785" rotated="true" frameX="-144" frameY="-276" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0026" x="2647" y="2496" width="595" height="785" rotated="true" frameX="-144" frameY="-276" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0027" x="3219" y="1" width="627" height="804" rotated="true" frameX="-139" frameY="-265" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0028" x="3219" y="1" width="627" height="804" rotated="true" frameX="-139" frameY="-265" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0029" x="3219" y="1" width="627" height="804" rotated="true" frameX="-139" frameY="-265" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0030" x="3848" y="1" width="701" height="609" frameX="-253" frameY="-254" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0031" x="3848" y="1" width="701" height="609" frameX="-253" frameY="-254" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0032" x="3848" y="1" width="701" height="609" frameX="-253" frameY="-254" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0033" x="3932" y="2908" width="433" height="622" frameX="-340" frameY="-256" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0034" x="3932" y="2908" width="433" height="622" frameX="-340" frameY="-256" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0035" x="3943" y="2026" width="386" height="615" frameX="-392" frameY="-253" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0036" x="3943" y="2026" width="386" height="615" frameX="-392" frameY="-253" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0037" x="3943" y="2026" width="386" height="615" frameX="-392" frameY="-253" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0038" x="2693" y="3283" width="418" height="819" frameX="-387" frameY="-48" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0039" x="2693" y="3283" width="418" height="819" frameX="-387" frameY="-48" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0040" x="2693" y="3283" width="418" height="819" frameX="-387" frameY="-48" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0041" x="1415" y="2664" width="601" height="755" frameX="-344" frameY="-121" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0042" x="1415" y="2664" width="601" height="755" frameX="-344" frameY="-121" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0043" x="660" y="2580" width="753" height="645" frameX="-347" frameY="-233" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0044" x="660" y="2580" width="753" height="645" frameX="-347" frameY="-233" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0045" x="660" y="2580" width="753" height="645" frameX="-347" frameY="-233" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0046" x="660" y="2580" width="753" height="645" frameX="-347" frameY="-233" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0047" x="660" y="2580" width="753" height="645" frameX="-347" frameY="-233" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0048" x="2577" y="1" width="640" height="804" rotated="true" frameX="-266" frameY="-233" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0049" x="2577" y="1" width="640" height="804" rotated="true" frameX="-266" frameY="-233" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0050" x="1" y="2385" width="657" height="822" rotated="true" frameX="-255" frameY="-231" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0051" x="1" y="2385" width="657" height="822" rotated="true" frameX="-255" frameY="-231" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0052" x="1" y="2385" width="657" height="822" rotated="true" frameX="-255" frameY="-231" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0053" x="1" y="3227" width="661" height="681" frameX="-308" frameY="-186" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0054" x="1" y="3227" width="661" height="681" frameX="-308" frameY="-186" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0055" x="1" y="3227" width="661" height="681" frameX="-308" frameY="-186" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0056" x="664" y="3227" width="663" height="663" frameX="-333" frameY="-197" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0057" x="664" y="3227" width="663" height="663" frameX="-333" frameY="-197" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0058" x="664" y="3227" width="663" height="663" frameX="-333" frameY="-197" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0059" x="2289" y="909" width="881" height="651" frameX="-224" frameY="-217" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0060" x="2289" y="909" width="881" height="651" frameX="-224" frameY="-217" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0061" x="1891" y="1" width="684" height="906" rotated="true" frameX="-234" frameY="-178" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0062" x="1891" y="1" width="684" height="906" rotated="true" frameX="-234" frameY="-178" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0063" x="1891" y="1" width="684" height="906" rotated="true" frameX="-234" frameY="-178" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0064" x="761" y="968" width="907" height="700" frameX="-233" frameY="-179" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0065" x="761" y="968" width="907" height="700" frameX="-233" frameY="-179" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0066" x="761" y="968" width="907" height="700" frameX="-233" frameY="-179" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0067" x="1738" y="1988" width="907" height="674" frameX="-232" frameY="-178" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0068" x="1738" y="1988" width="907" height="674" frameX="-232" frameY="-178" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0069" x="1738" y="1988" width="907" height="674" frameX="-232" frameY="-178" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0070" x="1738" y="1988" width="907" height="674" frameX="-232" frameY="-178" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0071" x="1738" y="1988" width="907" height="674" frameX="-232" frameY="-178" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0072" x="1738" y="1988" width="907" height="674" frameX="-232" frameY="-178" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0073" x="1" y="1464" width="689" height="919" rotated="true" frameX="-228" frameY="-177" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0074" x="1" y="1464" width="689" height="919" rotated="true" frameX="-228" frameY="-177" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0075" x="1205" y="1" width="684" height="965" rotated="true" frameX="-153" frameY="-182" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0076" x="1205" y="1" width="684" height="965" rotated="true" frameX="-153" frameY="-182" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0077" x="1205" y="1" width="684" height="965" rotated="true" frameX="-153" frameY="-182" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0078" x="1" y="597" width="758" height="865" frameX="-138" frameY="0" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0079" x="1" y="597" width="758" height="865" frameX="-138" frameY="0" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0080" x="1" y="597" width="758" height="865" frameX="-138" frameY="0" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0081" x="3213" y="4041" width="649" height="460" rotated="true" frameX="-431" frameY="-209" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0082" x="3213" y="4041" width="649" height="460" rotated="true" frameX="-431" frameY="-209" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0083" x="3213" y="4041" width="649" height="460" rotated="true" frameX="-431" frameY="-209" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0084" x="3864" y="4020" width="640" height="457" rotated="true" frameX="-438" frameY="-221" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0085" x="3864" y="4020" width="640" height="457" rotated="true" frameX="-438" frameY="-221" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0086" x="3113" y="3579" width="650" height="460" rotated="true" frameX="-438" frameY="-215" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0087" x="3113" y="3579" width="650" height="460" rotated="true" frameX="-438" frameY="-215" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0088" x="2525" y="4104" width="686" height="445" rotated="true" frameX="-449" frameY="-179" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0089" x="2525" y="4104" width="686" height="445" rotated="true" frameX="-449" frameY="-179" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0090" x="2525" y="4104" width="686" height="445" rotated="true" frameX="-449" frameY="-179" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0091" x="2525" y="4104" width="686" height="445" rotated="true" frameX="-449" frameY="-179" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0092" x="2525" y="4104" width="686" height="445" rotated="true" frameX="-449" frameY="-179" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0093" x="2525" y="4104" width="686" height="445" rotated="true" frameX="-449" frameY="-179" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0094" x="2525" y="4104" width="686" height="445" rotated="true" frameX="-449" frameY="-179" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0095" x="2525" y="4104" width="686" height="445" rotated="true" frameX="-449" frameY="-179" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0096" x="2525" y="4104" width="686" height="445" rotated="true" frameX="-449" frameY="-179" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0097" x="2525" y="4104" width="686" height="445" rotated="true" frameX="-449" frameY="-179" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0098" x="2525" y="4104" width="686" height="445" rotated="true" frameX="-449" frameY="-179" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0099" x="2525" y="4104" width="686" height="445" rotated="true" frameX="-449" frameY="-179" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0100" x="2525" y="4104" width="686" height="445" rotated="true" frameX="-449" frameY="-179" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0101" x="3765" y="3579" width="679" height="439" rotated="true" frameX="-465" frameY="-181" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0102" x="3765" y="3579" width="679" height="439" rotated="true" frameX="-465" frameY="-181" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0103" x="3765" y="3579" width="679" height="439" rotated="true" frameX="-465" frameY="-181" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0104" x="1" y="3910" width="511" height="651" frameX="-481" frameY="-214" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0105" x="1" y="3910" width="511" height="651" frameX="-481" frameY="-214" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0106" x="1" y="3910" width="511" height="651" frameX="-481" frameY="-214" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0107" x="1884" y="3956" width="639" height="513" rotated="true" frameX="-575" frameY="-239" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0108" x="1884" y="3956" width="639" height="513" rotated="true" frameX="-575" frameY="-239" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0109" x="1884" y="3956" width="639" height="513" rotated="true" frameX="-575" frameY="-239" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0110" x="2018" y="2664" width="626" height="506" rotated="true" frameX="-613" frameY="-238" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0111" x="2018" y="2664" width="626" height="506" rotated="true" frameX="-613" frameY="-238" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0112" x="1329" y="3421" width="553" height="639" frameX="-601" frameY="-225" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0113" x="1329" y="3421" width="553" height="639" frameX="-601" frameY="-225" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0114" x="1329" y="3421" width="553" height="639" frameX="-601" frameY="-225" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0115" x="1329" y="3421" width="553" height="639" frameX="-601" frameY="-225" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0116" x="3244" y="2908" width="686" height="669" frameX="-502" frameY="-212" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0117" x="3244" y="2908" width="686" height="669" frameX="-502" frameY="-212" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0118" x="3926" y="1358" width="575" height="666" frameX="-575" frameY="-201" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0119" x="664" y="3892" width="523" height="667" frameX="-585" frameY="-200" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0120" x="664" y="3892" width="523" height="667" frameX="-585" frameY="-200" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0121" x="1189" y="4062" width="660" height="482" rotated="true" frameX="-613" frameY="-195" frameWidth="1202" frameHeight="865"/>
+	<SubTexture name="FinalAnim0122" x="1189" y="4062" width="660" height="482" rotated="true" frameX="-613" frameY="-195" frameWidth="1202" frameHeight="865"/>
+</TextureAtlas>

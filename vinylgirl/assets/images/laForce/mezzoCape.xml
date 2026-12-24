@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="LaForce_MezzoCape.png">
+	<!-- Created with Adobe Animate version 22.0.0.93 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Cape instance 10000" x="1" y="1" width="350" height="222" frameX="0" frameY="-4" frameWidth="359" frameHeight="226"/>
+	<SubTexture name="Cape instance 10001" x="1" y="1" width="350" height="222" frameX="0" frameY="-4" frameWidth="359" frameHeight="226"/>
+	<SubTexture name="Cape instance 10002" x="1" y="1" width="350" height="222" frameX="0" frameY="-4" frameWidth="359" frameHeight="226"/>
+	<SubTexture name="Cape instance 10003" x="353" y="1" width="358" height="206" frameX="-1" frameY="-17" frameWidth="359" frameHeight="226"/>
+	<SubTexture name="Cape instance 10004" x="353" y="1" width="358" height="206" frameX="-1" frameY="-17" frameWidth="359" frameHeight="226"/>
+	<SubTexture name="Cape instance 10005" x="353" y="1" width="358" height="206" frameX="-1" frameY="-17" frameWidth="359" frameHeight="226"/>
+	<SubTexture name="Cape instance 10006" x="1" y="225" width="339" height="210" frameX="-8" frameY="-10" frameWidth="359" frameHeight="226"/>
+	<SubTexture name="Cape instance 10007" x="1" y="225" width="339" height="210" frameX="-8" frameY="-10" frameWidth="359" frameHeight="226"/>
+	<SubTexture name="Cape instance 10008" x="1" y="225" width="339" height="210" frameX="-8" frameY="-10" frameWidth="359" frameHeight="226"/>
+	<SubTexture name="Cape instance 10009" x="342" y="225" width="337" height="214" frameX="-13" frameY="0" frameWidth="359" frameHeight="226"/>
+	<SubTexture name="Cape instance 10010" x="342" y="225" width="337" height="214" frameX="-13" frameY="0" frameWidth="359" frameHeight="226"/>
+	<SubTexture name="Cape instance 10011" x="342" y="225" width="337" height="214" frameX="-13" frameY="0" frameWidth="359" frameHeight="226"/>
+	<SubTexture name="Cape instance 10012" x="681" y="225" width="317" height="202" frameX="-20" frameY="-11" frameWidth="359" frameHeight="226"/>
+	<SubTexture name="Cape instance 10013" x="681" y="225" width="317" height="202" frameX="-20" frameY="-11" frameWidth="359" frameHeight="226"/>
+	<SubTexture name="Cape instance 10014" x="681" y="225" width="317" height="202" frameX="-20" frameY="-11" frameWidth="359" frameHeight="226"/>
+</TextureAtlas>

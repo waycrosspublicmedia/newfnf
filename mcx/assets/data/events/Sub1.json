@@ -1,0 +1,24 @@
+{
+    "params": [
+        {
+            "name": "Text",
+            "type": "String",
+            "defaultValue": null
+        },
+	{
+            "name": "Color",
+            "type": "ColorWheel",
+            "defaultValue": "#FFFFFF"
+        },
+	{
+            "name": "X Position",
+            "type": "String",
+            "defaultValue": null
+        },
+	{
+            "name": "Y Position",
+            "type": "String",
+            "defaultValue": null
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+class Beat extends CharacterInfoBase
+{
+
+	public function new(){
+		super();
+
+		info.name = "beat";
+		info.spritePath = "beat/beat";
+		info.frameLoadType = setSparrow();
+		
+		info.iconName = "beat";
+		info.focusOffset.set(300, -110);
+		info.healthColor = 0xFFA3C3D5;
+
+		addByPrefix("idle", offset(0, 0), "Idle", 24, loop(false), false, false);
+		addByPrefix("singUP", offset(-30, -15), "Sing Up", 24, loop(false), false, false);
+		addByPrefix("singRIGHT", offset(-30, -15), "Sing Right", 24, loop(false), false, false);
+		addByPrefix("singDOWN", offset(-30, -15), "Sing Down", 24, loop(false), false, false);
+		addByPrefix("singLEFT", offset(-30, -15), "Sing Left", 24, loop(false), false, false);
+	}
+
+}

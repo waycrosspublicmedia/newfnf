@@ -1,0 +1,66 @@
+import flixel.tweens.FlxEase;
+import flixel.tweens.FlxTween;
+import flixel.FlxSprite;
+import flixel.FlxG;
+
+class VinylGirlSkinSelector extends Script
+{
+
+	var excludedCharacters:Array<String> = ["VinylGirlTrain", "VinylGirlTrainPanel", "VinylGirlLaForce", "VinylGirlDead"];
+	var randomList:Array<String> = ["VinylGirl", "VinylGirlWeek1", "VinylGirlWeek2", "VinylGirlWeek3", "VinylGirlWeek4", "VinylGirlWeek7", "VinylGirlWeekend1"];
+
+	override public function create(){
+
+		if(ScriptingUtil.startsWith(boyfriend.charClass, "VinylGirl") && !ScriptingUtil.endsWith(boyfriend.charClass, "Dark") && !excludedCharacters.contains(boyfriend.charClass)){
+			switch(ModConfig.get("mod.rozebud.vinylGirlEp", "Vinyl Girl Skin")){
+				case "Stock":
+					if(boyfriend.charClass != "VinylGirl"){ playstate.executeEvent("changeCharacter;bf;VinylGirl"); }
+				case "Rockstar":
+					if(boyfriend.charClass != "VinylGirlWeek1"){ playstate.executeEvent("changeCharacter;bf;VinylGirlWeek1"); }
+				case "Thrilling":
+					if(boyfriend.charClass != "VinylGirlWeek2"){ playstate.executeEvent("changeCharacter;bf;VinylGirlWeek2"); }
+				case "Streetwear":
+					if(boyfriend.charClass != "VinylGirlWeek3"){ playstate.executeEvent("changeCharacter;bf;VinylGirlWeek3"); }
+				case "Popstar":
+					if(boyfriend.charClass != "VinylGirlWeek4"){ playstate.executeEvent("changeCharacter;bf;VinylGirlWeek4"); }
+				case "Combat Bot":
+					if(boyfriend.charClass != "VinylGirlWeek7"){ playstate.executeEvent("changeCharacter;bf;VinylGirlWeek7"); }
+				case "Raincoat":
+					if(boyfriend.charClass != "VinylGirlWeekend1"){ playstate.executeEvent("changeCharacter;bf;VinylGirlWeekend1"); }
+				case "Random":
+					var selectedSkin:Int = FlxG.random.int(0, randomList.length-1);
+					if(boyfriend.charClass != randomList[selectedSkin]){ playstate.executeEvent("changeCharacter;bf;" + randomList[selectedSkin]); }
+				default:
+					trace("Using song specific skin.");
+			}
+		}
+		else if(ScriptingUtil.startsWith(boyfriend.charClass, "VinylGirl") && ScriptingUtil.endsWith(boyfriend.charClass, "Dark") && !excludedCharacters.contains(boyfriend.charClass)){
+			switch(ModConfig.get("mod.rozebud.vinylGirlEp", "Vinyl Girl Skin")){
+				case "Stock":
+					if(boyfriend.charClass != "VinylGirlDark"){ playstate.executeEvent("changeCharacter;bf;VinylGirlDark"); }
+				case "Rockstar":
+					if(boyfriend.charClass != "VinylGirlWeek1Dark"){ playstate.executeEvent("changeCharacter;bf;VinylGirlWeek1Dark"); }
+				case "Thrilling":
+					if(boyfriend.charClass != "VinylGirlWeek2Dark"){ playstate.executeEvent("changeCharacter;bf;VinylGirlWeek2Dark"); }
+				case "Streetwear":
+					if(boyfriend.charClass != "VinylGirlWeek3Dark"){ playstate.executeEvent("changeCharacter;bf;VinylGirlWeek3Dark"); }
+				case "Popstar":
+					if(boyfriend.charClass != "VinylGirlWeek4Dark"){ playstate.executeEvent("changeCharacter;bf;VinylGirlWeek4Dark"); }
+				case "Combat Bot":
+					if(boyfriend.charClass != "VinylGirlWeek7Dark"){ playstate.executeEvent("changeCharacter;bf;VinylGirlWeek7Dark"); }
+				case "Raincoat":
+					if(boyfriend.charClass != "VinylGirlWeekend1Dark"){ playstate.executeEvent("changeCharacter;bf;VinylGirlWeekend1Dark"); }
+				case "Random":
+					var selectedSkin:Int = FlxG.random.int(0, randomList.length-1);
+					if(boyfriend.charClass != randomList[selectedSkin] + "Dark"){ playstate.executeEvent("changeCharacter;bf;" + randomList[selectedSkin] + "Dark"); }
+				default:
+					trace("Using song specific skin.");
+			}
+		}
+		else{
+			trace("Player character is not a reskinable Vinyl Girl.");
+		}
+		
+	}
+
+}

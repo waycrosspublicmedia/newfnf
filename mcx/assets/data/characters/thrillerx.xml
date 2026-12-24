@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="0" y="0" camx="200" camy="450" sprite="thriller_x" scale="0.5" icon="mcxthrill" color="#0043C0">
+	<anim name="idle" anim="thriller x idle0" x="0" y="0" fps="12" loop="false"/>
+	<anim name="singLEFT" anim="thriller x left0" x="0" y="0" fps="12" loop="false"/>
+	<anim name="singDOWN" anim="thriller x down0" x="0" y="0" fps="12" loop="false"/>
+	<anim name="singUP" anim="thriller x up0" x="0" y="0" fps="12" loop="false"/>
+	<anim name="singRIGHT" anim="thriller x right0" x="-4" y="-3" fps="12" loop="false"/>
+</character>

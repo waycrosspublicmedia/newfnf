@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="keytar" icon="sprite-icon">
+	<anim name="idle" anim="keytar idle0" x="0" y="0" fps="12" loop="true"/>
+	<anim name="singRIGHT" anim="keytar right0" x="-8" y="-15" fps="12" loop="false"/>
+	<anim name="singLEFT" anim="keytar left0" x="-5" y="10" fps="12" loop="false"/>
+	<anim name="singUP" anim="keytar up0" x="0" y="5" fps="12" loop="false"/>
+	<anim name="singDOWN" anim="keytar down0" x="5" y="-10" fps="12" loop="false"/>
+</character>

@@ -1,0 +1,28 @@
+class VinylGirlLaForce extends CharacterInfoBase
+{
+
+	public function new(){
+		super();
+
+		info.name = "vinylGirl-laForce";
+		info.spritePath = "laForce/vg";
+		info.frameLoadType = setSparrow();
+		
+		info.iconName = "vg";
+		info.facesLeft = true;
+		info.deathCharacter = "VinylGirlDead";
+		info.resultsCharacter = "VinylGirlResults";
+		info.healthColor = 0xFFD22F56;
+
+		addByPrefix("idle", offset(0, 0), "Idle", 24, loop(true, 0), false, false);
+		addByPrefix("singUP", offset(-21, 37), "Sing Up", 24, loop(true, -6), false, false);
+		addByPrefix("singRIGHT", offset(-43, 4), "Sing Right", 24, loop(true, -6), false, false);
+		addByPrefix("singDOWN", offset(-6, -23), "Sing Down", 24, loop(true, -6), false, false);
+		addByPrefix("singLEFT", offset(55, 8), "Sing Left", 24, loop(true, -6), false, false);
+		addByPrefix("singUPmiss", offset(-21, 38), "Miss Up", 24, loop(true, -6), false, false);
+		addByPrefix("singRIGHTmiss", offset(-42, 7), "Miss Right", 24, loop(true, -6), false, false);
+		addByPrefix("singDOWNmiss", offset(-6, -20), "Miss Down", 24, loop(true, -6), false, false);
+		addByPrefix("singLEFTmiss", offset(55, 8), "Miss Left", 24, loop(true, -6), false, false);
+	}
+
+}

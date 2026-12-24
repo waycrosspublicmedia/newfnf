@@ -1,0 +1,15 @@
+{
+	"graphic": "menu/main/vgGallery",
+	"action":
+	{
+		"type": "customState",
+		"state": "VinylGirlGalleryState"
+	},
+	"transition":
+	{
+		"instant": false,
+		"sound": "confirmMenu",
+		"stopMusic": true
+	},
+	"sort": 201
+}

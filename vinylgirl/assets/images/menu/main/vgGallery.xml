@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="vgCharactersButton.png">
+	<!-- Created with Adobe Animate version 22.0.0.93 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="idle0000" x="1" y="1" width="579" height="113" frameX="0" frameY="-1" frameWidth="579" frameHeight="114"/>
+	<SubTexture name="idle0001" x="1" y="1" width="579" height="113" frameX="0" frameY="-1" frameWidth="579" frameHeight="114"/>
+	<SubTexture name="idle0002" x="1" y="1" width="579" height="113" frameX="0" frameY="-1" frameWidth="579" frameHeight="114"/>
+	<SubTexture name="idle0003" x="1" y="116" width="577" height="114" frameX="-1" frameY="0" frameWidth="579" frameHeight="114"/>
+	<SubTexture name="idle0004" x="1" y="116" width="577" height="114" frameX="-1" frameY="0" frameWidth="579" frameHeight="114"/>
+	<SubTexture name="idle0005" x="1" y="116" width="577" height="114" frameX="-1" frameY="0" frameWidth="579" frameHeight="114"/>
+	<SubTexture name="idle0006" x="1" y="232" width="577" height="113" frameX="-1" frameY="-1" frameWidth="579" frameHeight="114"/>
+	<SubTexture name="idle0007" x="1" y="232" width="577" height="113" frameX="-1" frameY="-1" frameWidth="579" frameHeight="114"/>
+	<SubTexture name="idle0008" x="1" y="232" width="577" height="113" frameX="-1" frameY="-1" frameWidth="579" frameHeight="114"/>
+	<SubTexture name="selected0000" x="1" y="347" width="711" height="149"/>
+	<SubTexture name="selected0001" x="1" y="498" width="711" height="149"/>
+	<SubTexture name="selected0002" x="1" y="649" width="710" height="149" frameX="0" frameY="0" frameWidth="711" frameHeight="149"/>
+</TextureAtlas>

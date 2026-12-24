@@ -1,0 +1,16 @@
+{
+	"beatsPerMeasure": 4,
+	"opponentModeAllowed": true,
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"bpm": 112,
+	"difficulties": [
+		"hard"
+	],
+	"needsVoices": true,
+	"parsedColor": -16759872,
+	"displayName": "Come Out To Play (MC-X Mix)",
+	"icon": "mcx",
+	"name": "Come Out To Play MCX",
+	"color": "#0043C0"
+}

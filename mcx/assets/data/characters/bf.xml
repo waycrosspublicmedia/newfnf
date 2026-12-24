@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="MobianBF" flipX="true" isPlayer="true" icon="bf" scale="0.4" color="#9FDDE3">
+	<anim name="idle" anim="MobianBF idle0" x="0" y="0" fps="12" loop="false"/>
+	<anim name="singLEFT" anim="MobianBF left0" x="-3" y="-2" fps="12" loop="false"/>
+	<anim name="singDOWN" anim="MobianBF down0" x="1" y="2" fps="12" loop="false"/>
+	<anim name="singUP" anim="MobianBF up0" x="-3" y="1" fps="12" loop="false"/>
+	<anim name="singRIGHT" anim="MobianBF right0" x="3" y="0" fps="12" loop="false"/>
+	<anim name="singDOWNmiss" anim="MobianBF miss down0" x="2" y="-1" fps="12" loop="false"/>
+	<anim name="singLEFTmiss" anim="MobianBF miss left0" x="-1" y="0" fps="12" loop="false"/>
+	<anim name="singRIGHTmiss" anim="MobianBF miss right0" x="1" y="0" fps="12" loop="false"/>
+	<anim name="singUPmiss" anim="MobianBF miss up0" x="-3" y="2" fps="12" loop="false"/>
+</character>

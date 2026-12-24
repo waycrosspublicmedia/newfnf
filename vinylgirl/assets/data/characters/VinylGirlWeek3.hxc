@@ -1,0 +1,38 @@
+class VinylGirlWeek3 extends CharacterInfoBase
+{
+
+	public function new(){
+		super();
+
+		info.name = "vinylGirl";
+		info.spritePath = "week3/vgPhilly";
+		info.frameLoadType = setSparrow();
+		
+		info.iconName = "vg";
+		info.focusOffset.set(100, -60);
+		info.deathCharacter = "VinylGirlDead";
+		info.resultsCharacter = "VinylGirlResults";
+		info.healthColor = 0xFFD22F56;
+
+		addByPrefix("idleLeft", offset(0, 0), "Idle Left", 24, loop(true, -4), false, false);
+		addByPrefix("idleRight", offset(0, 0), "Idle Right", 24, loop(true, -4), false, false);
+
+		addByPrefix("singUP", offset(18, 23), "Sing Up", 24, loop(true, -4), false, false);
+		addByPrefix("singRIGHT", offset(-114, -21), "Sing Right", 24, loop(true, -4), false, false);
+		addByPrefix("singDOWN", offset(-19, -68), "Sing Down", 24, loop(true, -4), false, false);
+		addByPrefix("singLEFT", offset(112, -1), "Sing Left", 24, loop(true, -4), false, false);
+
+		addByPrefix("singUPmiss", offset(17, 22), "Miss Up", 24, loop(true, -4), false, false);
+		addByPrefix("singRIGHTmiss", offset(-109, -16), "Miss Right", 24, loop(true, -4), false, false);
+		addByPrefix("singDOWNmiss", offset(-16, -73), "Miss Down", 24, loop(true, -4), false, false);
+		addByPrefix("singLEFTmiss", offset(110, 5), "Miss Left", 24, loop(true, -4), false, false);
+		
+		addByPrefix("scared", offset(-14, -44), "Scared", 24, loop(true, 0), false, false);
+
+		info.idleSequence = ["idleLeft", "idleRight"];
+
+		addExtraData("scale", 0.9);
+
+	}
+
+}

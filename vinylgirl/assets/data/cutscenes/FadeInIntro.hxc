@@ -1,0 +1,45 @@
+import transition.data.InstantTransition;
+import flixel.FlxSprite;
+import flixel.FlxG;
+import flixel.tweens.FlxEase;
+
+class FadeInIntro extends ScriptedCutscene
+{
+
+	var blackScreen:FlxSprite;
+	var fadeBeats:Float = 24;
+	var hudHidden:Bool = false;
+	var inOverlay:Bool = false;
+
+	public function new(args:Array<Dynamic>){
+		super(args);
+
+		fadeBeats = args[0];
+		hudHidden = args[1];
+		inOverlay = args[2];
+
+		playstate.customTransIn = new InstantTransition();
+		playstate.stage.instantStart = true;
+
+		blackScreen = new FlxSprite(0, 0).makeGraphic(1, 1, 0xFF000000);
+		blackScreen.scale.set(FlxG.width * 2, FlxG.height * 2);
+		blackScreen.updateHitbox();
+
+		addEvent(0, fadeIn);
+	}
+
+	function fadeIn(){
+		if(inOverlay){ addToOverlayLayer(blackScreen); }
+		else{ addToHudLayer(blackScreen); }
+		ScriptingUtil.screenCenter(blackScreen);
+		tween.tween(blackScreen, {alpha: 0}, (Conductor.crochet/1000) * fadeBeats);
+
+		if(hudHidden){
+			tween.cancelTweensOf(playstate.hudShader);
+			playstate.hudShader.alpha = 0;
+		}
+
+		next(false);
+	}
+
+}

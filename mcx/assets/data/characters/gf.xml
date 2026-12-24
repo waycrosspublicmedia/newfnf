@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-character>
+<character x="100" y="275" sprite="MobianGF" scale="0.4" icon="gf" color="#A5004D" isGF="true">
+	<anim name="danceLeft" anim="MobianGF happy danceleft0" x="0" y="0" fps="12" loop="false"/>
+	<anim name="danceRight" anim="MobianGF happy danceright0" x="0" y="0" fps="12" loop="false"/>
+	<anim name="danceLeft-Alt" anim="MobianGF mad danceleft0" x="0" y="0" fps="12" loop="false"/>
+	<anim name="danceRight-Alt" anim="MobianGF mad danceright0" x="0" y="0" fps="12" loop="false"/>
+	<anim name="Switchy" anim="MobianGF happytomad0" x="0" y="0" fps="12" loop="false" indices="0..5,5,5"/>
+	<anim name="Switchy-Alt" anim="MobianGF madtohappy0" x="0" y="0" fps="12" loop="false" indices="0..5,5,5"/>
+</character>

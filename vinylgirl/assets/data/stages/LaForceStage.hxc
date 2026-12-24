@@ -1,0 +1,104 @@
+import flixel.FlxG;
+import flixel.tweens.FlxEase;
+import flixel.FlxSprite;
+import flixel.math.FlxPoint;
+import flixel.FlxObject;
+import shaders.RuntimeShader;
+import StringTools;
+
+class LaForceStage extends BaseStage
+{
+
+	var kai:FlxSprite;
+	var piano:FlxSprite;
+
+	var rubbleScrollFactor:FlxPoint = new FlxPoint(0.7, 0.7);
+	var posOffset:FlxPoint = new FlxPoint(-100, 0);
+
+	var skyShader:RuntimeShader;
+	var skyShaderUpdateInterval:Float = 3/24;
+	var skyShaderUpdateTimer:Float = 0;
+	var skyShaderUpdateTotal:Float = 0;
+
+	public function new(){
+		super();
+
+		name = "laForce";
+		startingZoom = 0.8;
+
+		skyShader = new RuntimeShader(Paths.shader("laForceSkyShader"));
+		skyShader.setFloat("totalElapsed", 0);
+
+		var sky = new FlxSprite(-250, -100).loadGraphic(Paths.image("laForce/sky"));
+		sky.antialiasing = true;
+		sky.scrollFactor.set(0.2, 0.2);
+		sky.shader = skyShader;
+		addToBackground(sky);
+
+		kai = new FlxSprite(550 + posOffset.x, 400 + posOffset.y);
+		kai.frames = Paths.getSparrowAtlas("laForce/kai");
+		kai.antialiasing = true;
+		kai.scrollFactor.set(rubbleScrollFactor.x - 0.05, rubbleScrollFactor.y - 0.05);
+		kai.animation.addByPrefix("idle", "", 24, true);
+		kai.animation.play("idle");
+		addToBackground(kai);
+
+		piano = new FlxSprite(1050 + posOffset.x, 275 + posOffset.y);
+		piano.frames = Paths.getSparrowAtlas("laForce/piano");
+		piano.antialiasing = true;
+		piano.scrollFactor.set(rubbleScrollFactor.x - 0.05, rubbleScrollFactor.y - 0.05);
+		piano.animation.addByIndices("idle0", "Piano instance 1", [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], "", 24, false);
+		piano.animation.addByIndices("idle1", "Piano instance 1", [12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23], "", 24, false);
+		piano.animation.play("idle1");
+		addToBackground(piano);
+
+		var rubble = new FlxSprite(300 + posOffset.x, 525 + posOffset.y).loadGraphic(Paths.image("laForce/rubble"));
+		rubble.antialiasing = true;
+		rubble.scrollFactor.set(rubbleScrollFactor.x, rubbleScrollFactor.y);
+		addToMiddle(rubble);
+
+		gf.visible = false;
+
+		dadStart.set(910 + posOffset.x, 650 + posOffset.y);
+		bfStart.set(1500, 1100);
+
+		dad.scrollFactor.set(rubbleScrollFactor.x, rubbleScrollFactor.y);
+
+		useStaticStageCameras = true;
+		staticBfCamera.set(1200, 590);
+		staticDadCamera.set(1125, 540);
+
+		addEvent("laForce-fadeInHud", fadeInHud);
+		addEvent("laForce-fadeOutHud", fadeOutHud);
+	}
+
+	public function update(elapsed:Float){
+		skyShaderUpdateTimer += elapsed;
+		if(skyShaderUpdateTimer >= skyShaderUpdateInterval){
+			skyShaderUpdateTimer = 0;
+			skyShaderUpdateTotal += skyShaderUpdateInterval;
+			skyShader.setFloat("totalElapsed", skyShaderUpdateTotal);
+		}
+	}
+
+	public function countdownBeat(beat:Int){
+		piano.animation.play("idle" + (beat%2), true);
+	}
+
+	public function beat(beat:Int){
+		piano.animation.play("idle" + (beat%2), true);
+	}
+
+	function fadeInHud(tag:String):Void{
+		tween.cancelTweensOf(playstate.hudShader);
+		playstate.hudShader.alpha = 0;
+		tween.tween(playstate.hudShader, {alpha: 1}, 0.3);
+	}
+
+	function fadeOutHud(tag:String):Void{
+		tween.cancelTweensOf(playstate.hudShader);
+		playstate.hudShader.alpha = 1;
+		tween.tween(playstate.hudShader, {alpha: 0}, 0.3);
+	}
+
+}

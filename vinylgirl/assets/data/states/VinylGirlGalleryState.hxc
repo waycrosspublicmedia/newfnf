@@ -1,0 +1,163 @@
+import flixel.FlxG;
+import flixel.FlxSprite;
+import flixel.math.FlxMath;
+import flixel.tweens.FlxEase;
+import flixel.tweens.FlxTween;
+import extensions.flixel.FlxTextExt;
+import extensions.flixel.FlxUIStateExt;
+import flixel.text.FlxTextBorderStyle;
+import flixel.addons.display.FlxBackdrop;
+import flixel.addons.display.FlxGridOverlay;
+
+class VinylGirlGalleryState extends ScriptedState
+{
+	var CHECKERBOARD_SCROLL_SPEED:Float = 20;
+
+	var bgLayer:FlxSprite;
+	var box:FlxSprite;
+	var boxBack:FlxSprite;
+
+	var text:FlxSprite;
+	var art:FlxSprite;
+	var name:FlxSprite;
+
+	var curSelected:Int = 0;
+
+	var characters:Array<String> = ["vg", "s8", "beat", "mezzo", "piano", "kai", "daiko"];
+	var colors:Array<Int> = [0xFFD72F4A, 0xFFBBBEE4, 0xFFA3C3D5, 0xFF5D3B69, 0xFF9CC6BC, 0xFF65C273, 0xFF8AC9D8];
+
+	//All graphics are at 2x resolution so they are super high quality even when in full screen.
+	//That's why everything sets the origin and scale.
+
+	function create(){
+		Config.setFramerate(144);
+
+		preloadGraphics();
+
+		FlxG.sound.playMusic(Paths.music("pause/flowstate"), 0.8);
+
+		bgLayer = new FlxSprite().makeGraphic(1280, 720, 0xFFFFFFFF);
+        bgLayer.color = colors[0];
+
+        var checkerboard = new FlxBackdrop(FlxGridOverlay.createGrid(150, 150, 300, 300, true, 0xFF2D2D2D, 0xFF07070F));
+        checkerboard.angle = 45;
+        checkerboard.antialiasing = true;
+        checkerboard.velocity.set(-CHECKERBOARD_SCROLL_SPEED, CHECKERBOARD_SCROLL_SPEED * 0.7);
+        checkerboard.blend = BlendMode.ADD;
+		
+		box = new FlxSprite().loadGraphic(Paths.image("vgGallery/box"));
+		box.antialiasing = true;
+		box.origin.set(0, 0);
+		box.scale.set(0.5, 0.5);
+
+		boxBack = new FlxSprite().loadGraphic(Paths.image("vgGallery/boxBack"));
+		boxBack.antialiasing = true;
+		boxBack.color = colors[0];
+		boxBack.origin.set(0, 0);
+		boxBack.scale.set(0.5, 0.5);
+
+		art = new FlxSprite();
+		name = new FlxSprite();
+		text = new FlxSprite();
+
+		add(bgLayer);
+		add(checkerboard);
+		add(boxBack);
+
+		add(art);
+		
+		add(box);
+		
+		add(name);
+		add(text);
+
+		changeSelected(0, false);
+
+		super.create();
+	}
+
+	var leaving:Bool = false;
+
+	public function update(elapsed:Float){
+
+		if(!leaving){
+			if (Binds.justPressed("menuLeft")){
+				changeSelected(-1, true);
+				FlxG.sound.play(Paths.sound("scrollMenu"));
+			}
+			if (Binds.justPressed("menuRight")){
+				changeSelected(1, true);
+				FlxG.sound.play(Paths.sound("scrollMenu"));
+			}
+	
+			if ((Binds.justPressed("menuBack"))){
+				FlxG.sound.play(Paths.sound("cancelMenu"));
+				FlxG.sound.music.stop();
+				leaving = true;
+				switchState(new MainMenuState());
+			}
+		}
+
+		super.update(elapsed);
+	}
+
+	function preloadGraphics():Void{
+		for(character in characters){
+			Paths.image("vgGallery/characters/" + character + "/art");
+			Paths.image("vgGallery/characters/" + character + "/name");
+			Paths.image("vgGallery/characters/" + character + "/text");
+		}
+	}
+
+	function changeSelected(change:Int = 0, animate:Bool = true):Void{
+		curSelected += change;
+		if(curSelected < 0){ curSelected = characters.length-1; }
+		if(curSelected >= characters.length){ curSelected = 0; }
+
+		FlxTween.cancelTweensOf(art);
+		FlxTween.cancelTweensOf(name);
+		FlxTween.cancelTweensOf(text);
+		FlxTween.cancelTweensOf(bgLayer);
+		FlxTween.cancelTweensOf(boxBack);
+
+		art.loadGraphic(Paths.image("vgGallery/characters/" + characters[curSelected] + "/art"));
+		art.antialiasing = true;
+		art.origin.set(0, 0);
+		art.scale.set(0.5, 0.5);
+		art.setPosition(1280 - art.width/2, 0);
+		
+		name.loadGraphic(Paths.image("vgGallery/characters/" + characters[curSelected] + "/name"));
+		name.antialiasing = true;
+		name.origin.set(0, 0);
+		name.scale.set(0.5, 0.5);
+
+		text.loadGraphic(Paths.image("vgGallery/characters/" + characters[curSelected] + "/text"));
+		text.antialiasing = true;
+		text.origin.set(0, 0);
+		text.scale.set(0.5, 0.5);
+
+		if(animate){
+			art.setPosition(art.x + (40 * change), 0);
+			FlxTween.tween(art, {x: art.x - (40 * change), y: 0}, 0.7, {ease: FlxEase.expoOut});
+
+			name.setPosition(-15 * change, 2 * change);
+			FlxTween.tween(name, {x: 0, y: 0}, 0.7, {ease: FlxEase.expoOut});
+
+			text.alpha = 0;
+			FlxTween.tween(text, {alpha: 1}, 0.5, {ease: FlxEase.quadOut});
+
+			FlxTween.color(bgLayer, 0.7, bgLayer.color, colors[curSelected], {ease: FlxEase.expoOut});
+
+			FlxTween.color(boxBack, 0.7, boxBack.color, colors[curSelected], {ease: FlxEase.expoOut});
+		}
+		else{
+			name.setPosition(0, 0);
+			text.alpha = 1;
+			bgLayer.color = colors[curSelected];
+			boxBack.color = colors[curSelected];
+		}
+
+		
+	}
+
+}
