@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="buttons.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="optionsSelected0000" x="1293" y="520" width="503" height="174" frameX="2" frameY="2" frameWidth="499" frameHeight="170"/>
+	<SubTexture name="optionsIdle0000" x="0" y="750" width="491" height="162" frameX="2" frameY="2" frameWidth="487" frameHeight="158"/>
+	<SubTexture name="freeplaySelected0000" x="0" y="520" width="654" height="230" frameX="2" frameY="2" frameWidth="650" frameHeight="226"/>
+	<SubTexture name="freeplayIdle0000" x="654" y="520" width="639" height="214" frameX="2" frameY="2" frameWidth="635" frameHeight="210"/>
+	<SubTexture name="creditsSelected0000" x="491" y="750" width="492" height="144" frameX="2" frameY="2" frameWidth="488" frameHeight="140"/>
+	<SubTexture name="creditsIdle0000" x="983" y="750" width="480" height="132" frameX="2" frameY="2" frameWidth="476" frameHeight="128"/>
+	<SubTexture name="storyIdle0000" x="951" y="0" width="901" height="471" frameX="2" frameY="2" frameWidth="897" frameHeight="467"/>
+	<SubTexture name="storySelected0000" x="0" y="0" width="951" height="520" frameX="2" frameY="2" frameWidth="947" frameHeight="516"/>
+</TextureAtlas>

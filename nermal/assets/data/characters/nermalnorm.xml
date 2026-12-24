@@ -1,0 +1,14 @@
+<!DOCTYPE codename-engine-character>
+<character x="80" y="350" sprite="Nermal" camx="20" icon="nermal" color="#ACA19B" applyStageMatrix="true">
+	<anim name="idle" anim="Nermalv4Poses/Idle"/>
+	<anim name="singDOWN" anim="Nermalv4Poses/Down" x="-191" y="-167"/>
+	<anim name="singRIGHT" anim="Nermalv4Poses/Right" x="-127" y="-187"/>
+	<anim name="singLEFT" anim="Nermalv4Poses/Left" x="-13" y="-150"/>
+	<anim name="singUP" anim="Nermalv4Poses/Up" x="164" y="-123"/>
+	<anim name="idle-alt" anim="Nermalv4Poses/Idle-alt"/>
+	<anim name="singDOWN-alt" anim="Nermalv4Poses/Down-alt" x="-191" y="-167"/>
+	<anim name="singRIGHT-alt" anim="Nermalv4Poses/Right-alt" x="-127" y="-187"/>
+	<anim name="singLEFT-alt" anim="Nermalv4Poses/Left-alt" x="-13" y="-150"/>
+	<anim name="singUP-alt" anim="Nermalv4Poses/Up-alt" x="164" y="-123"/>
+	<anim name="prescratch" anim="Nermalv4Poses/prescratch"/>
+</character>

@@ -1,0 +1,14 @@
+{
+    "params": [
+        {
+            "name": "EVENT",
+            "type": "String",
+            "defaultValue": ""
+        },
+        {
+            "name": "extra param for whatever",
+            "type": "String",
+            "defaultValue": ""
+        }
+    ]
+}

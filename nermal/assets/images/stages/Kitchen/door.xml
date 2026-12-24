@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="door.png">
+	<!-- Created with Adobe Animate version 24.0.0.305 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="door0000" x="3" y="3" width="300" height="699" frameX="0" frameY="-8" frameWidth="547" frameHeight="711"/>
+	<SubTexture name="door0001" x="307" y="3" width="310" height="711" frameX="0" frameY="0" frameWidth="547" frameHeight="711"/>
+	<SubTexture name="door0002" x="3" y="718" width="547" height="699" frameX="0" frameY="-8" frameWidth="547" frameHeight="711"/>
+	<SubTexture name="door0003" x="3" y="718" width="547" height="699" frameX="0" frameY="-8" frameWidth="547" frameHeight="711"/>
+	<SubTexture name="door0004" x="554" y="718" width="541" height="699" frameX="0" frameY="-8" frameWidth="547" frameHeight="711"/>
+	<SubTexture name="door0005" x="554" y="718" width="541" height="699" frameX="0" frameY="-8" frameWidth="547" frameHeight="711"/>
+</TextureAtlas>

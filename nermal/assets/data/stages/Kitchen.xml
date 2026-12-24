@@ -1,0 +1,20 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/kitchen/" name="kitchen" zoom="0.9">
+	<sprite x="-1377" sprite="Sky" y="-228" type="none" scaley="1.15" name="Sky"/>
+	<sprite x="51" scroll="0.3" sprite="Clouds" y="-192" type="none" scale="1.2" name="clouds"/>
+	<sprite x="-102" sprite="Bushes" y="90" scale="1" scrollx="0.7" name="Bushes"/>
+	<sprite x="-226" sprite="outside" y="183" type="none" scalex="1.05" scaley="1.06" name="outside"/>
+	<sprite x="1092" sprite="Fence" y="209" type="none" scrollx="0.8" name="fence"/>
+	<sprite x="-753" sprite="Kitchen_right" y="-507" type="none" scalex="1.1" skewy="0.46" name="kitchen"/>
+	<sprite x="2155" sprite="potassets" y="300" type="none" name="potassets"/>
+	<sprite x="109.555555555556" sprite="door" y="-46.8888888888889" type="none" name="door"/>
+	<sprite x="-752" sprite="Kitchen_left" y="-507" type="none" scalex="1.1" skewy="0.46" name="kitchen_left"/>
+	<sprite x="108.444444444444" sprite="door_left" y="-35.5555555555555" type="none" name="door_left"/>
+	<sprite x="1260" sprite="shadow" y="740" alpha="0.5" name="bfshadow"/>
+	<girlfriend x="1718.89342392059" scroll="1" y="109.653129940597"/>
+	<boyfriend x="1360.97135425067" y="103.679340151675"/>
+	<dad x="303.428852740336" y="104.02344934193"/>
+	<sprite x="1050.87067874003" scroll="1.2" sprite="Table" y="690.097181752491" type="none" name="table"/>
+	<sprite x="1029.52380952447" sprite="lamp" y="-454.285714285929" type="none" name="lamp"/>
+	<sprite x="-743" sprite="BlendMode" y="-638" type="none" alpha="0.4" skewy="0.08" name="blendoverlay"/>
+</stage>

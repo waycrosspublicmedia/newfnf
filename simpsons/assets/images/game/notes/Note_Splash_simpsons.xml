@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Note_Splash_simpsons (1).png">
+	<!-- Created with Adobe Animate version 19.2.1.408 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="note impact 1  blue0000" x="832" y="1832" width="183" height="210" frameX="-22" frameY="-19" frameWidth="242" frameHeight="271"/>
+	<SubTexture name="note impact 1  blue0001" x="550" y="756" width="191" height="221" frameX="-19" frameY="-13" frameWidth="242" frameHeight="271"/>
+	<SubTexture name="note impact 1  blue0002" x="524" y="504" width="221" height="252" frameX="-9" frameY="0" frameWidth="242" frameHeight="271"/>
+	<SubTexture name="note impact 1  blue0003" x="275" y="1548" width="242" height="263" frameX="0" frameY="-8" frameWidth="242" frameHeight="271"/>
+	<SubTexture name="note impact 1 green0000" x="550" y="977" width="183" height="210" frameX="-22" frameY="-19" frameWidth="242" frameHeight="271"/>
+	<SubTexture name="note impact 1 green0001" x="275" y="1811" width="191" height="221" frameX="-19" frameY="-13" frameWidth="242" frameHeight="271"/>
+	<SubTexture name="note impact 1 green0002" x="303" y="568" width="221" height="252" frameX="-9" frameY="0" frameWidth="242" frameHeight="271"/>
+	<SubTexture name="note impact 1 green0003" x="275" y="1285" width="242" height="263" frameX="0" frameY="-8" frameWidth="242" frameHeight="271"/>
+	<SubTexture name="note impact 1 purple0000" x="733" y="977" width="183" height="210" frameX="-22" frameY="-19" frameWidth="242" frameHeight="271"/>
+	<SubTexture name="note impact 1 purple0001" x="743" y="0" width="191" height="221" frameX="-19" frameY="-13" frameWidth="242" frameHeight="271"/>
+	<SubTexture name="note impact 1 purple0002" x="522" y="0" width="221" height="252" frameX="-9" frameY="0" frameWidth="242" frameHeight="271"/>
+	<SubTexture name="note impact 1 purple0003" x="517" y="1285" width="242" height="263" frameX="0" frameY="-8" frameWidth="242" frameHeight="271"/>
+	<SubTexture name="note impact 1 red0000" x="741" y="756" width="183" height="210" frameX="-22" frameY="-19" frameWidth="242" frameHeight="271"/>
+	<SubTexture name="note impact 1 red0001" x="743" y="221" width="191" height="221" frameX="-19" frameY="-13" frameWidth="242" frameHeight="271"/>
+	<SubTexture name="note impact 1 red0002" x="522" y="252" width="221" height="252" frameX="-9" frameY="0" frameWidth="242" frameHeight="271"/>
+	<SubTexture name="note impact 1 red0003" x="517" y="1285" width="242" height="263" frameX="0" frameY="-8" frameWidth="242" frameHeight="271"/>
+	<SubTexture name="note impact 2 blue0000" x="745" y="442" width="183" height="210" frameX="-73" frameY="-58" frameWidth="303" frameHeight="329"/>
+	<SubTexture name="note impact 2 blue0001" x="517" y="1548" width="219" height="284" frameX="-50" frameY="-8" frameWidth="303" frameHeight="329"/>
+	<SubTexture name="note impact 2 blue0002" x="0" y="987" width="275" height="298" frameX="-17" frameY="-6" frameWidth="303" frameHeight="329"/>
+	<SubTexture name="note impact 2 blue0003" x="0" y="0" width="303" height="329"/>
+	<SubTexture name="note impact 2 green0000" x="759" y="1187" width="183" height="210" frameX="-73" frameY="-58" frameWidth="303" frameHeight="329"/>
+	<SubTexture name="note impact 2 green0001" x="736" y="1548" width="219" height="284" frameX="-50" frameY="-8" frameWidth="303" frameHeight="329"/>
+	<SubTexture name="note impact 2 green0002" x="0" y="1285" width="275" height="298" frameX="-17" frameY="-6" frameWidth="303" frameHeight="329"/>
+	<SubTexture name="note impact 2 green0003" x="0" y="329" width="303" height="329"/>
+	<SubTexture name="note impact 2 purple0000" x="466" y="1832" width="183" height="210" frameX="-73" frameY="-58" frameWidth="303" frameHeight="329"/>
+	<SubTexture name="note impact 2 purple0001" x="303" y="0" width="219" height="284" frameX="-50" frameY="-8" frameWidth="303" frameHeight="329"/>
+	<SubTexture name="note impact 2 purple0002" x="0" y="1583" width="275" height="298" frameX="-17" frameY="-6" frameWidth="303" frameHeight="329"/>
+	<SubTexture name="note impact 2 purple0003" x="0" y="658" width="303" height="329"/>
+	<SubTexture name="note impact 2 red0000" x="649" y="1832" width="183" height="210" frameX="-73" frameY="-58" frameWidth="303" frameHeight="329"/>
+	<SubTexture name="note impact 2 red0001" x="303" y="284" width="219" height="284" frameX="-50" frameY="-8" frameWidth="303" frameHeight="329"/>
+	<SubTexture name="note impact 2 red0002" x="275" y="987" width="275" height="298" frameX="-17" frameY="-6" frameWidth="303" frameHeight="329"/>
+	<SubTexture name="note impact 2 red0003" x="0" y="658" width="303" height="329"/>
+</TextureAtlas>

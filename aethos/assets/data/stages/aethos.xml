@@ -1,0 +1,79 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/aethos/" name="aethos" zoom="0.5" startCamPosX="1070" startCamPosY="-200">
+    <box name="sky" x="-700" y="-2000" width="7000" height="5000" color="0x00FF00"/>
+
+    <!--phase 1-->
+
+    <sprite name="bgback1"   x="441"  y="97"    sprite="phase1/bgback1"        scale="1.77" scroll="0.5"/>
+    <sprite name="bg1front"  x="1864" y="600"   sprite="phase1/bg1front"       scale="1.77"/>
+
+   	<sprite name="house"     x="540"  y="469"   sprite="phase1/house"          scale="1.77">
+        <anim name="cut"  anim="cut"  fps="24"/>
+        <anim name="idle" anim="idle" fps="24" loop="true"/>
+  	</sprite>
+
+    <sprite sprite="phase1/loganhead" x="1793" y="1017"  name="loganheadp1" scale="0.65"/>
+    <sprite sprite="phase1/loganheadIntro" x="1793" y="1017"  name="loganheadIntro" scale="0.65"/>
+
+    <!--phase 2-->
+
+    <sprite name="bgback2"  x="1538" y="550"   sprite="phase2/hillback" scroll="0.5" alpha="0.001"/>
+
+    <sprite name="beam"     x="900"  y="-1800" sprite="phase2/beam" scalex="0.34" scaley="0.6" scroll="0.4" alpha="0.001">
+        <anim name="beam"  anim="beam"  fps="24"/>
+  	</sprite>
+
+    <sprite name="bg2front" x="893"  y="1515"  sprite="phase2/hillfront"                                    alpha="0.01"/>
+    <sprite name="blooud" x="3200"  y="2010"  sprite="phase2/blood pool"                                    scalex="0.5" scaley="0" alpha="0.3">
+        <property name="blend" type="int" value="14"/>
+    </sprite>
+   	<sprite name="house2"   x="756"  y="965"   sprite="phase2/house"                                        alpha="0.001"/>
+
+    <sprite name="loganhead" x="2250" y="1250" sprite="phase2/loganhead/head" scale="0.65">
+        <anim name="idle" anim="idle" fps="24" loop="true"/>
+  	</sprite>
+
+    <sprite name="loganeyes" x="2250" y="1250" sprite="phase2/loganhead/eyes" scale="0.75" scrollx="0.98" alpha="1"/>
+
+    <sprite name="vignette1"                    sprite="phase2/vignette"                                     alpha="0.001"/>
+
+    <!--phase 3-->
+
+    <sprite name="finalshowdown" x="0"  y="0" sprite="phase3/finalshowdown" alpha="0.001">
+        <anim name="showdown" anim="showdown" fps="22"/>
+  	</sprite>
+
+    <sprite name="my" x="0" y="0" sprite="phase3/text/my" alpha="0.001"/>
+    <sprite name="finale" x="0" y="0" sprite="phase3/text/final" alpha="0.001"/>
+    <sprite name="show" x="0" y="0" sprite="phase3/text/show" alpha="0.001"/>
+    <sprite name="down" x="0" y="0" sprite="phase3/text/down" alpha="0.001"/>
+
+    <sprite name="vignette2"                    sprite="phase3/vignette"                                     alpha="0.001"/>
+
+    <!--phase 4-->
+
+   	<sprite name="painting" sprite="phase4/painting" alpha="0.001">
+        <anim name="breakdown" anim="breakdown" fps="24"/>
+        <anim name="idle" anim="idle" fps="24" loop="true"/>
+  	</sprite>
+
+
+    <sprite name="grad"  x="2000" y="-200"   sprite="phase4/gradient" alpha="0.001" scalex="2000"/>
+    <sprite name="grad2"  x="2000" y="2800"   sprite="phase4/gradient" alpha="0.001" scalex="2000" flipY="true" scaley="2"/>
+
+   	<sprite name="eightball" sprite="phase4/eightball" alpha="0.001" y="1500" x="550">
+        <anim name="idle" anim="Symbol 24 instance" fps="24" loop="true"/>
+  	</sprite>
+
+    <sprite name="vignette3"                    sprite="phase4/vignette"                                     alpha="0.001"/>
+    
+    <!--chars-->
+
+    <solid name="black" x="-6000" y="-6000" width="12000" height="12000" color="#000000" alpha="0"/>
+
+    <girlfriend x="4000" y="-2000" alpha="0.001"/>
+    <dad        x="2000" y="1200" camxoffset="-30" camyoffset="-70"/>
+	  <boyfriend  x="3050" y="1250" camxoffset="50"/>
+
+    <sprite name="question"  x="1538" y="550"   sprite="phase4/question" scroll="1" alpha="0"/>
+</stage>

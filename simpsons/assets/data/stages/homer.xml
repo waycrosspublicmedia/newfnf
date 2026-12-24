@@ -1,0 +1,14 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/homer/" zoom="0.45" startCamPosX="750" startCamPosY="50">
+	<sprite x="1833" y="-749" sprite="SideLiving" name="SideLiving"/>
+	<sprite x="-574" scrolly="0.9" y="-378" sprite="Kitchen" name="Kitchen" scrollx="0.9"/>
+	<sprite x="-1276" y="-938" sprite="BGWalls" name="BGWalls"/>
+	<sprite x="-68" y="-372" sprite="LivingRoomProps" name="LivingRoomProps"/>
+	<sprite x="350" y="151" sprite="SnowBallII" name="SnowBall"/>
+	<sprite x="1483" y="306" sprite="SantasLittleHelper" name="SantasLittleHelper"/>
+	<gf x="553" y="25"/>
+	<dad x="-90" y="-55"/>
+	<bf x="951" y="-12"/>
+	<combo x="1107" y="-159"/>
+	<sprite x="-237" scrolly="1.2" y="744" sprite="FGTV" name="FGTV" scrollx="1.2"/>
+</stage>

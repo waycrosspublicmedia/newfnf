@@ -1,0 +1,49 @@
+import funkin.backend.utils.DiscordUtil;
+
+function onDiscordPresenceUpdate(e) {
+	var data = e.presence;
+
+	if(data.button1Label == null)
+		data.button1Label = "Community Server";
+	if(data.button1Url == null)
+		data.button1Url = "https://discord.gg/c5CVbK5yuS";
+}
+
+function onGameOver() {
+	DiscordUtil.changeSongPresence("Game Over", PlayState.SONG.meta.displayName);
+}
+
+function onPlayStateUpdate() {
+    DiscordUtil.changeSongPresence(
+	    PlayState.instance.detailsText,
+	    (PlayState.instance.paused ? "Paused - " : "") + PlayState.SONG.meta.displayName,
+	    PlayState.instance.inst,
+	    PlayState.instance.getIconRPC()
+	);
+}
+
+function onMenuLoaded(name:String) {
+	DiscordUtil.changePresenceSince("Browsing the Endless Aethos", name);
+}
+
+function onEditorTreeLoaded(name:String) {
+	switch(name) {
+		case "Character Editor":
+			DiscordUtil.changePresenceSince("Choosing a Character", null);
+		case "Chart Editor":
+			DiscordUtil.changePresenceSince("Choosing a Chart", null);
+		case "Stage Editor":
+			DiscordUtil.changePresenceSince("Choosing a Stage", null);
+	}
+}
+
+function onEditorLoaded(name:String, editingThing:String) {
+	switch(name) {
+		case "Character Editor":
+            DiscordUtil.changePresenceSince("Editing a Character", editingThing);
+		case "Chart Editor":
+            DiscordUtil.changePresenceSince("Editing a Chart", editingThing);
+		case "Stage Editor":
+            DiscordUtil.changePresenceSince("Editing a Stage", editingThing);
+	}
+}

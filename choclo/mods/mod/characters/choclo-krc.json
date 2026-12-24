@@ -1,0 +1,123 @@
+{
+	"animations": [
+		{
+			"anim": "idle",
+			"name": "choclo_Idle",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singLEFT",
+			"name": "choclo_Left0",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				19,
+				-4
+			]
+		},
+		{
+			"anim": "singDOWN",
+			"name": "choclo_Down0",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-6,
+				-36
+			]
+		},
+		{
+			"anim": "singUP",
+			"name": "choclo_Up0",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-21,
+				28
+			]
+		},
+		{
+			"anim": "singRIGHT",
+			"name": "choclo_Right0",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-80,
+				-23
+			]
+		},
+		{
+			"anim": "singLEFTmiss",
+			"name": "choclo_LeftMiss",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				22,
+				-4
+			]
+		},
+		{
+			"anim": "singDOWNmiss",
+			"name": "choclo_DownMiss",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-14,
+				-58
+			]
+		},
+		{
+			"anim": "singUPmiss",
+			"name": "choclo_UpMiss",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-22,
+				32
+			]
+		},
+		{
+			"anim": "singRIGHTmiss",
+			"name": "choclo_RightMiss",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-89,
+				-23
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Choclo_krc",
+	"position": [
+		0,
+		-543
+	],
+	"healthicon": "choclo",
+	"flip_x": true,
+	"healthbar_colors": [
+		155,
+		40,
+		45
+	],
+	"camera_position": [
+		300,
+		-200
+	],
+	"sing_duration": 4,
+	"scale": 1,
+	"vocals_file": ""
+}

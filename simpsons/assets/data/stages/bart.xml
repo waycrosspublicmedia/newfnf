@@ -1,0 +1,7 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.9" name="bart" folder="stages/bart/">
+	<girlfriend x="500" y="0" scale="1.1"/>
+	<dad x="0" y="-150" scale="1.1"/>
+	<boyfriend x="0" y="-250" scale="1.1" camyoffset="-70" camxoffset="-150"/>
+	<combo x="450" y="-30"/>
+</stage>

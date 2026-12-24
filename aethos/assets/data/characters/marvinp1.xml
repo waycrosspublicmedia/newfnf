@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="aethos/phase1/marvin" flipX="true" camy="500" isPlayer="true" icon="marvinp1" color="#FF0000" applyStageMatrix="true">
+	<anim name="idle" anim="marvp1/idlemarv" x="-256" y="-681" loop="true"/>
+	<anim name="talk" anim="marvp1/talkmarv" x="-256" y="-681" fps="12"/>
+	<anim name="singLEFT" anim="marvp1/leftmarv" x="-943" y="-846"/>
+	<anim name="singDOWN" anim="marvp1/downmarv" x="-943" y="-845"/>
+	<anim name="singUP" anim="marvp1/upmarv" x="-943" y="-846"/>
+	<anim name="singRIGHT" anim="marvp1/rightmarv" x="-945" y="-846"/>
+	<anim name="firstDeath" anim="deadmarv1" x="-273" y="-503"/>
+	<anim name="deathLoop" anim="deadmarv1" x="-273" y="-503" loop="true" indices="20"/>
+	<anim name="deathConfirm" anim="deadmarv1" x="-273" y="-503" loop="true" indices="20"/>
+</character>

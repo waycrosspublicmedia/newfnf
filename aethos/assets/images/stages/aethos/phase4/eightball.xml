@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="eightball.png" width="6330" height="5665">
+	<SubTexture name="Symbol 24 instance 10000" x="3166" y="2267" width="3162" height="1131" frameX="-82" frameY="-0" frameWidth="3327" frameHeight="1131"/>
+	<SubTexture name="Symbol 24 instance 10001" x="3166" y="2267" width="3162" height="1131" frameX="-82" frameY="-0" frameWidth="3327" frameHeight="1131"/>
+	<SubTexture name="Symbol 24 instance 10002" x="1" y="1" width="3163" height="1131" frameX="-81" frameY="-0" frameWidth="3327" frameHeight="1131"/>
+	<SubTexture name="Symbol 24 instance 10003" x="1" y="3400" width="3162" height="1131" frameX="-82" frameY="-0" frameWidth="3327" frameHeight="1131"/>
+	<SubTexture name="Symbol 24 instance 10004" x="1" y="1134" width="3163" height="1131" frameX="-81" frameY="-0" frameWidth="3327" frameHeight="1131"/>
+	<SubTexture name="Symbol 24 instance 10005" x="3165" y="3400" width="3162" height="1131" frameX="-82" frameY="-0" frameWidth="3327" frameHeight="1131"/>
+	<SubTexture name="Symbol 24 instance 10006" x="1" y="2267" width="3163" height="1131" frameX="-81" frameY="-0" frameWidth="3327" frameHeight="1131"/>
+	<SubTexture name="Symbol 24 instance 10007" x="1" y="4533" width="3162" height="1131" frameX="-82" frameY="-0" frameWidth="3327" frameHeight="1131"/>
+	<SubTexture name="Symbol 24 instance 10008" x="3166" y="1" width="3163" height="1131" frameX="-81" frameY="-0" frameWidth="3327" frameHeight="1131"/>
+	<SubTexture name="Symbol 24 instance 10009" x="3165" y="4533" width="3162" height="1131" frameX="-82" frameY="-0" frameWidth="3327" frameHeight="1131"/>
+	<SubTexture name="Symbol 24 instance 10010" x="3166" y="1134" width="3163" height="1131" frameX="-81" frameY="-0" frameWidth="3327" frameHeight="1131"/>
+	<SubTexture name="Symbol 24 instance 10011" x="3166" y="2267" width="3162" height="1131" frameX="-82" frameY="-0" frameWidth="3327" frameHeight="1131"/>
+	<SubTexture name="Symbol 24 instance 10012" x="3166" y="2267" width="3162" height="1131" frameX="-82" frameY="-0" frameWidth="3327" frameHeight="1131"/>
+	<SubTexture name="Symbol 24 instance 10013" x="3166" y="2267" width="3162" height="1131" frameX="-82" frameY="-0" frameWidth="3327" frameHeight="1131"/>
+	<SubTexture name="Symbol 24 instance 10014" x="3166" y="2267" width="3162" height="1131" frameX="-82" frameY="-0" frameWidth="3327" frameHeight="1131"/>
+	<SubTexture name="Symbol 24 instance 10015" x="3166" y="2267" width="3162" height="1131" frameX="-82" frameY="-0" frameWidth="3327" frameHeight="1131"/>
+	<SubTexture name="Symbol 24 instance 10016" x="3166" y="2267" width="3162" height="1131" frameX="-82" frameY="-0" frameWidth="3327" frameHeight="1131"/>
+	<SubTexture name="Symbol 24 instance 10017" x="3166" y="2267" width="3162" height="1131" frameX="-82" frameY="-0" frameWidth="3327" frameHeight="1131"/>
+	<SubTexture name="Symbol 24 instance 10018" x="3166" y="2267" width="3162" height="1131" frameX="-82" frameY="-0" frameWidth="3327" frameHeight="1131"/>
+	<SubTexture name="Symbol 24 instance 10019" x="3166" y="2267" width="3162" height="1131" frameX="-82" frameY="-0" frameWidth="3327" frameHeight="1131"/>
+	<SubTexture name="Symbol 24 instance 10020" x="3166" y="2267" width="3162" height="1131" frameX="-82" frameY="-0" frameWidth="3327" frameHeight="1131"/>
+	<SubTexture name="Symbol 24 instance 10021" x="3166" y="2267" width="3162" height="1131" frameX="-82" frameY="-0" frameWidth="3327" frameHeight="1131"/>
+	<SubTexture name="Symbol 24 instance 10022" x="3166" y="2267" width="3162" height="1131" frameX="-82" frameY="-0" frameWidth="3327" frameHeight="1131"/>
+	<SubTexture name="Symbol 24 instance 10023" x="3166" y="2267" width="3162" height="1131" frameX="-82" frameY="-0" frameWidth="3327" frameHeight="1131"/>
+	<SubTexture name="Symbol 24 instance 10024" x="3166" y="2267" width="3162" height="1131" frameX="-82" frameY="-0" frameWidth="3327" frameHeight="1131"/>
+	<SubTexture name="Symbol 24 instance 10025" x="3166" y="2267" width="3162" height="1131" frameX="-82" frameY="-0" frameWidth="3327" frameHeight="1131"/>
+	<SubTexture name="Symbol 24 instance 10026" x="3166" y="2267" width="3162" height="1131" frameX="-82" frameY="-0" frameWidth="3327" frameHeight="1131"/>
+	<SubTexture name="Symbol 24 instance 10027" x="3166" y="2267" width="3162" height="1131" frameX="-82" frameY="-0" frameWidth="3327" frameHeight="1131"/>
+</TextureAtlas>

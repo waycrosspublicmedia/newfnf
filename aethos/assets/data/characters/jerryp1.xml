@@ -1,0 +1,11 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="aethos/phase1/jerry" camx="-500" camy="700" color="#36366C" applyStageMatrix="true">
+	<anim name="idle" anim="idlejef" x="-227" y="-439"/>
+	<anim name="singLEFT" anim="leftjef" x="-220" y="-438"/>
+	<anim name="singDOWN" anim="downjef" x="-230" y="-437"/>
+	<anim name="singDOWN-loop" anim="downjef" x="-230" y="-437" loop="true" indices="4..7"/>
+	<anim name="singUP" anim="upjef" x="-228" y="-434"/>
+	<anim name="singRIGHT" anim="rightjef" x="-233" y="-437"/>
+	<anim name="dahbihgah" anim="fuckthat bitch" x="-222" y="-445"/>
+	<anim name="talk" anim="jerryp1/talkjef" x="-227" y="-439" fps="12"/>
+</character>

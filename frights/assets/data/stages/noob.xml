@@ -1,0 +1,14 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/noob/" zoom="0.5">
+	<sprite scrolly="0.4" x="-807" y="-202" sprite="skynoob" scale="1.5" scrollx="0.4" name="skynoob"/>
+	<sprite scrolly="0.4" x="-478" y="-608" sprite="SunAdd" scale="1.5" scrollx="0.4" name="SunAdd"/>
+	<sprite scrolly="0.8" x="-937" y="-346" sprite="mountains" scale="1.5" scrollx="0.8" name="mountains"/>
+	<sprite x="-801" y="-235" sprite="realground" scale="1.5" name="realground"/>
+	<gf x="440" scrolly="1" y="356" scrollx="1"/>
+	<dad x="-50" y="464"/>
+	<bf x="877" y="470"/>
+	<combo x="492" y="166"/>
+	<sprite scrolly="1.4" x="-839" y="-200" sprite="foregroundnoob" scale="1.5" scrollx="1.4" name="foregroundnoob"/>
+	<sprite scrolly="0" x="-465" y="-450" sprite="dfng" zoomfactor="0" scrollx="0" name="dfng"/>
+	<sprite x="-580" scrolly="0" sprite="ThingAdd" y="-278" scale="1.3" name="ThingAdd" scrollx="0"/>
+</stage>

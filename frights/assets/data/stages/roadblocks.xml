@@ -1,0 +1,14 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/roadblocks/" name="roadblocks" zoom="0.75">
+	<sprite type="none" scroll="0.6" sprite="sky" name="sky"/>
+	<sprite type="none" scroll="0.8" sprite="backdrop" name="backdrop" y="300"/>
+	<sprite x="17.1428571428582" sprite="windows" y="-12.3809523809516" type="none" name="windows"/>
+	<sprite x="5.18172848074094e-07" sprite="room" y="2.78587549473741e-07" type="none" scalex="0.999999999559564" skewy="-1.11435019789496e-08" name="room"/>
+	<sprite x="277.677777186001" sprite="bgplants" y="433.990040119282" type="none" name="bgplants"/>
+	<sprite x="798.095238096722" sprite="robloxdesk" y="523.80952381052" type="none" name="robloxdesk"/>
+	<girlfriend scale="0.8" x="1050" y="650" scroll="1"/>
+	<dad scale="0.75" x="550" y="750"/>
+	<boyfriend scale="0.75" x="1466.8395843076" y="761.773066513939" camxoffset="-100"/>
+	<combo x="1000" y="500"/>
+	<sprite x="-160" sprite="fgplants" y="650" type="none" name="fgplants" scroll="1.3" scale="1.2"/>
+</stage>

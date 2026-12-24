@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="dance2.png" width="1911" height="1774">
+	<SubTexture name="dance0000" x="1" y="1" width="244" height="604" frameX="-256" frameY="-149" frameWidth="640" frameHeight="826"/>
+	<SubTexture name="dance0001" x="248" y="1" width="251" height="604" frameX="-256" frameY="-149" frameWidth="640" frameHeight="826"/>
+	<SubTexture name="dance0003" x="1635" y="1" width="275" height="564" frameX="-244" frameY="-186" frameWidth="640" frameHeight="826"/>
+	<SubTexture name="dance0003" x="1335" y="582" width="278" height="575" frameX="-241" frameY="-170" frameWidth="640" frameHeight="826"/>
+	<SubTexture name="dance0004" x="1" y="608" width="283" height="585" frameX="-240" frameY="-160" frameWidth="640" frameHeight="826"/>
+	<SubTexture name="dance0005" x="749" y="1" width="290" height="579" frameX="-237" frameY="-166" frameWidth="640" frameHeight="826"/>
+	<SubTexture name="dance0006" x="1" y="1196" width="302" height="577" frameX="-216" frameY="-168" frameWidth="640" frameHeight="826"/>
+	<SubTexture name="dance0007" x="306" y="1196" width="293" height="577" frameX="-220" frameY="-169" frameWidth="640" frameHeight="826"/>
+	<SubTexture name="dance0008" x="898" y="1163" width="295" height="576" frameX="-217" frameY="-170" frameWidth="640" frameHeight="826"/>
+	<SubTexture name="dance0009" x="602" y="1190" width="293" height="577" frameX="-210" frameY="-171" frameWidth="640" frameHeight="826"/>
+	<SubTexture name="dance0010" x="1337" y="1" width="295" height="576" frameX="-217" frameY="-170" frameWidth="640" frameHeight="826"/>
+	<SubTexture name="dance0011" x="1042" y="1" width="292" height="578" frameX="-220" frameY="-168" frameWidth="640" frameHeight="826"/>
+	<SubTexture name="dance0012" x="1196" y="1163" width="302" height="576" frameX="-216" frameY="-168" frameWidth="640" frameHeight="826"/>
+	<SubTexture name="dance0013" x="1042" y="582" width="290" height="578" frameX="-237" frameY="-166" frameWidth="640" frameHeight="826"/>
+	<SubTexture name="dance0014" x="287" y="608" width="283" height="585" frameX="-240" frameY="-160" frameWidth="640" frameHeight="826"/>
+	<SubTexture name="dance0015" x="1635" y="568" width="275" height="559" frameX="-241" frameY="-186" frameWidth="640" frameHeight="826"/>
+	<SubTexture name="dance0016" x="502" y="1" width="244" height="604" frameX="-256" frameY="-149" frameWidth="640" frameHeight="826"/>
+	<SubTexture name="dance0017" x="573" y="608" width="275" height="579" frameX="-244" frameY="-171" frameWidth="640" frameHeight="826"/>
+</TextureAtlas>

@@ -1,0 +1,13 @@
+<!DOCTYPE codename-engine-character>
+<character icon="hatdawgpico" scale="1.35" flipX="true" isPlayer="true" gameOverChar="pico-dead" x="-10" y="-30">
+	<anim name="idle" anim="pico idle dance"/>
+	<anim name="singDOWN" anim="pico down0" x="25" y="-48"/>
+	<anim name="singRIGHT" anim="pico right0" x="-50"/>
+	<anim name="singLEFT" anim="pico left0" x="65" y="-10"/>
+	<anim name="singUP" anim="pico up0" y="40"/>
+	<anim name="singUPmiss" anim="pico up miss0" y="40"/>
+	<anim name="singDOWNmiss" anim="pico down miss0" x="25" y="-48"/>
+	<anim name="singLEFTmiss" anim="pico left miss0" x="65" y="-10"/>
+	<anim name="singRIGHTmiss" anim="pico right miss0" x="-50"/>
+	<anim name="picovoiceline" anim="picovoiceline0" x="13" y="24"/>
+</character>

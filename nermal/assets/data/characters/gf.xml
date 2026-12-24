@@ -1,0 +1,6 @@
+<!DOCTYPE codename-engine-character>
+<character camx="-300" camy="50" sprite="GIRLFRIEND_nermal" applyStageMatrix="true">
+	<anim name="danceRight" anim="Girlfriend/danceRight"/>
+	<anim name="danceLeft" anim="Girlfriend/danceLeft"/>
+	<anim name="adore" anim="Girlfriend/gf hey pose" x="1" y="21" loop="true"/>
+</character>

@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="-75" y="-105" scale="1.5">
+	<anim name="idle" anim="idle" x="-5.72"/>
+	<anim name="singDOWN" anim="down" x="29.01" y="-40.05"/>
+	<anim name="singRIGHT" anim="right" x="-33.34" y="11.33"/>
+	<anim name="singLEFT" anim="left" x="46.04" y="-1.96"/>
+	<anim name="singUP" anim="up" x="-4.53" y="90.9"/>
+</character>

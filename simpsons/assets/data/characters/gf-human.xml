@@ -1,0 +1,5 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="Simp_GF_Human" icon="gf" color="#A5004D">
+	<anim name="danceLeft" anim="idle0" x="0" y="0" fps="24" loop="false" indices="14..29"/>
+	<anim name="danceRight" anim="idle0" x="0" y="0" fps="24" loop="false" indices="0..14"/>
+</character>

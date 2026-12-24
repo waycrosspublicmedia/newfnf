@@ -1,0 +1,24 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/kitchen/" name="kitchen" zoom="0.9">
+	<sprite x="-1377" sprite="Sky" y="-228" type="none" scaley="1.15" name="Sky"/>
+	<sprite x="51" scroll="0.3" sprite="Clouds" y="-192" type="none" scale="1.2" name="clouds"/>
+	<sprite x="-102" sprite="Bushes" y="90" scrollx="0.7" name="Bushes"/>
+	<sprite x="-226" sprite="outside" y="183" type="none" scalex="1.05" scaley="1.06" name="outside"/>
+	<sprite x="1092" sprite="Fence" y="209" type="none" scrollx="0.8" name="fence"/>
+	<sprite x="-753" sprite="Kitchen_right" y="-507" type="none" scalex="1.1" skewy="0.46" name="kitchen"/>
+	<sprite x="2150" sprite="potassets" y="310" type="none" name="potassets"/>
+	<sprite x="102.063492063492" sprite="door" y="-41.904761904762" type="none" name="door"/>
+	<sprite x="-752" sprite="Kitchen_left" y="-507" type="none" scalex="1.1" skewy="0.46" name="kitchen_left"/>
+	<sprite x="100.666666666667" sprite="door_left" y="-35.5555555555555" type="none" name="door_left"/>
+	<sprite x="1250" sprite="shadow" y="740" alpha="0.5" name="bfshadow"/>
+	<sprite x="460" sprite="shadow" y="740" alpha="0.5" name="oppshadow"/>
+	<sprite x="717.302330292072" sprite="Smoke" y="-101.434388610039" scalex="2.19081488527767" scaley="2.04955442944819" name="smoke"/>
+	<sprite x="181.257772041816" sprite="fireblendMultiply" y="-98.3763826019913" alpha="0.2" scalex="1.72302180687023" scaley="1.75725137997607" name="fireblendMultiply"/>
+	<girlfriend x="1718.89342392059" scroll="1" y="109.653129940597"/>
+	<boyfriend x="1384.97135425067" y="103.679340151675"/>
+	<dad x="383.428852740336" y="104.02344934193"/>
+	<sprite x="1050.87067874003" scroll="1.2" sprite="Table" y="690.097181752491" type="none" name="table"/>
+	<sprite x="1029.52380952447" sprite="lamp" y="-454.285714285929" type="none" name="lamp"/>
+	<sprite x="424.324305556713" sprite="Fire" y="-110.141343009733" type="none" scalex="1.27096390625099" scaley="1.25053724205539" name="fire"/>
+	<sprite x="-616.333333333334" sprite="BlendMode" y="-638" type="none" alpha="0.4" scalex="0.928898867995135" skewy="0.08" name="blendoverlay"/>
+</stage>

@@ -1,0 +1,79 @@
+{
+	"animations": [
+		{
+			"anim": "idle",
+			"name": "IDLE CHOCLO 2",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singLEFT",
+			"name": "choclo left 2",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				43,
+				-39
+			]
+		},
+		{
+			"anim": "singDOWN",
+			"name": "choclo down 2",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				-91
+			]
+		},
+		{
+			"anim": "singUP",
+			"name": "choclo up 2",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-32,
+				40
+			]
+		},
+		{
+			"anim": "singRIGHT",
+			"name": "choclo right 2",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-105,
+				-53
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/CHOCLOpareja",
+	"position": [
+		0,
+		-287
+	],
+	"healthicon": "choclodate",
+	"flip_x": false,
+	"healthbar_colors": [
+		155,
+		40,
+		45
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 1,
+	"vocals_file": ""
+}

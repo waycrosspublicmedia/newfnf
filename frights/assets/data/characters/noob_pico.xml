@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="noob_pico" icon="sprite-icon">
+	<anim name="danceLeft" anim="idle_left" x="0" y="0" fps="24" loop="false"/>
+	<anim name="danceRight" anim="idle_right" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left" x="68" y="14" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down0" x="54" y="-47" fps="24" loop="false"/>
+	<anim name="singUP" anim="up0" x="3" y="51" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right" x="25" y="-8" fps="24" loop="false"/>
+	<anim name="death" anim="death" x="31" y="14" fps="24" loop="false"/>
+	<anim name="shooting" anim="shooting" x="0" y="0" fps="24" loop="false"/>
+	<anim name="gun" anim="starting animation" x="48" y="24" fps="24" loop="false"/>
+</character>

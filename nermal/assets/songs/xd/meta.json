@@ -1,0 +1,14 @@
+{
+	"opponentModeAllowed": true,
+	"icon": "nermmad",
+	"difficulties": [
+		"hard"
+	],
+	"color": "#625252",
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"displayName": "XD",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 140
+}

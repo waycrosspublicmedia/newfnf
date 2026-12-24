@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="nermalfreeplay.png">
+	<!-- Created with Adobe Animate version 21.0.3.38773 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="click0000" x="0" y="0" width="847" height="662" frameX="0" frameY="0" frameWidth="853" frameHeight="662"/>
+	<SubTexture name="click0001" x="0" y="0" width="847" height="662" frameX="0" frameY="0" frameWidth="853" frameHeight="662"/>
+	<SubTexture name="click0002" x="850" y="0" width="853" height="662"/>
+	<SubTexture name="click0003" x="850" y="0" width="853" height="662"/>
+	<SubTexture name="click0004" x="0" y="665" width="853" height="662"/>
+	<SubTexture name="click0005" x="0" y="665" width="853" height="662"/>
+	<SubTexture name="click0006" x="856" y="665" width="848" height="662" frameX="0" frameY="0" frameWidth="853" frameHeight="662"/>
+	<SubTexture name="click0007" x="856" y="665" width="848" height="662" frameX="0" frameY="0" frameWidth="853" frameHeight="662"/>
+	<SubTexture name="click0008" x="0" y="1330" width="847" height="662" frameX="0" frameY="0" frameWidth="853" frameHeight="662"/>
+	<SubTexture name="click0009" x="0" y="1330" width="847" height="662" frameX="0" frameY="0" frameWidth="853" frameHeight="662"/>
+	<SubTexture name="idle0000" x="850" y="1330" width="847" height="662" frameX="0" frameY="0" frameWidth="848" frameHeight="662"/>
+	<SubTexture name="idle0001" x="850" y="1330" width="847" height="662" frameX="0" frameY="0" frameWidth="848" frameHeight="662"/>
+	<SubTexture name="idle0002" x="850" y="1330" width="847" height="662" frameX="0" frameY="0" frameWidth="848" frameHeight="662"/>
+	<SubTexture name="idle0003" x="850" y="1330" width="847" height="662" frameX="0" frameY="0" frameWidth="848" frameHeight="662"/>
+	<SubTexture name="idle0004" x="850" y="1330" width="847" height="662" frameX="0" frameY="0" frameWidth="848" frameHeight="662"/>
+	<SubTexture name="idle0005" x="850" y="1330" width="847" height="662" frameX="0" frameY="0" frameWidth="848" frameHeight="662"/>
+	<SubTexture name="idle0006" x="1700" y="1330" width="848" height="662"/>
+	<SubTexture name="idle0007" x="1700" y="1330" width="848" height="662"/>
+	<SubTexture name="idle0008" x="1700" y="1330" width="848" height="662"/>
+	<SubTexture name="idle0009" x="1700" y="1330" width="848" height="662"/>
+	<SubTexture name="idle0010" x="1700" y="1330" width="848" height="662"/>
+	<SubTexture name="idle0011" x="1700" y="1330" width="848" height="662"/>
+	<SubTexture name="idle0012" x="1700" y="1330" width="848" height="662"/>
+	<SubTexture name="idle0013" x="1700" y="1330" width="848" height="662"/>
+</TextureAtlas>

@@ -1,0 +1,15 @@
+{
+	"customValues": {},
+	"color": "#24A65B",
+	"opponentModeAllowed": true,
+	"difficulties": [
+		"Hard"
+	],
+	"icon": "bart",
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"displayName": "Shorts",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 120
+}

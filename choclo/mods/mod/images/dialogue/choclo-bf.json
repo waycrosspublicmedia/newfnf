@@ -1,0 +1,90 @@
+{
+	"image": "choclo-bf",
+	"dialogue_pos": "right",
+	"no_antialiasing": false,
+	"animations": [
+		{
+			"anim": "what",
+			"loop_name": "What",
+			"loop_offsets": [
+				0,
+				0
+			],
+			"idle_name": "What",
+			"idle_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "happy",
+			"loop_name": "Happy",
+			"loop_offsets": [
+				0,
+				0
+			],
+			"idle_name": "Happy",
+			"idle_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "bruh",
+			"loop_name": "Bruh",
+			"loop_offsets": [
+				0,
+				0
+			],
+			"idle_name": "Bruh",
+			"idle_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "normal",
+			"loop_name": "Normal",
+			"loop_offsets": [
+				0,
+				0
+			],
+			"idle_name": "Normal",
+			"idle_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "super happy",
+			"loop_name": "Super Happy",
+			"loop_offsets": [
+				0,
+				0
+			],
+			"idle_name": "Super Happy",
+			"idle_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "kill",
+			"loop_name": "Kill",
+			"loop_offsets": [
+				0,
+				0
+			],
+			"idle_name": "Kill",
+			"idle_offsets": [
+				0,
+				0
+			]
+		}
+	],
+	"position": [
+		0,
+		0
+	],
+	"scale": 1.0
+}

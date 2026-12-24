@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="-80" scale="1.33" sprite="Electricity" icon="electricity" camy="125">
+	<anim name="idle" anim="LeftZap"/>
+	<anim name="singDOWN" anim="DownZap" x="-7.3" y="-74.3"/>
+	<anim name="singRIGHT" anim="zapright" x="-65" y="-8.48"/>
+	<anim name="singLEFT" anim="LeftZap" x="120" y="-24.92"/>
+	<anim name="singUP" anim="UpZap" x="6" y="24"/>
+</character>

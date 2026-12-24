@@ -1,0 +1,15 @@
+{
+	"customValues": {},
+	"color": "#FFCC32",
+	"opponentModeAllowed": true,
+	"difficulties": [
+		"Hard"
+	],
+	"icon": "lisa",
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"displayName": "Jazzafras",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 130
+}

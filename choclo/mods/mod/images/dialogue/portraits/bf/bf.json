@@ -1,0 +1,22 @@
+{
+	"name": "bf",
+	"expressions": {
+		"what": "What",
+		"happy": "Happy",
+		"bruh": "Bruh",
+		"normal": "Normal",
+		"super happy": "Super Happy",
+		"kill": "Kill"
+	},
+	"position": [
+		300,
+		-430
+	],
+	"scale": 0.2,
+	"sounds": [
+		"pixelText"
+	],
+	"soundChance": 100,
+	"soundPath": "sounds/",
+	"bakedScale": 0.2
+}

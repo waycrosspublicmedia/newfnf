@@ -1,0 +1,14 @@
+<!DOCTYPE codename-engine-character>
+<character y="275" sprite="Simp_BF" flipX="true" isPlayer="true" icon="bf" color="#26A8FF">
+	<anim name="idle" anim="idle0" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left0" x="53" y="2" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down0" x="3" y="-61" fps="24" loop="false"/>
+	<anim name="singUP" anim="up0" x="-11" y="56" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right0" x="-15" y="-5" fps="24" loop="false"/>
+	<anim name="hey" anim="hey0" x="-5" y="2" fps="24" loop="false"/>
+	<anim name="singLEFTmiss" anim="LM0" x="52" y="7" fps="24" loop="false"/>
+	<anim name="singDOWNmiss" anim="DM0" x="6" y="-63" fps="24" loop="false"/>
+	<anim name="singUPmiss" anim="UM0" x="-10" y="57" fps="24" loop="false"/>
+	<anim name="singRIGHTmiss" anim="RM0" x="-14" y="2" fps="24" loop="false"/>
+	<anim name="laugh" anim="laugh0" x="-6" y="29" fps="24" loop="false"/>
+</character>

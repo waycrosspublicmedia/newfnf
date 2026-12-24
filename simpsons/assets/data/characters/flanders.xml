@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="Flanders" icon="flanders" color="#FFCC33">
+	<anim name="idle" anim="idle0" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left0" x="112" y="-14" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down0" x="46" y="-95" fps="24" loop="false"/>
+	<anim name="singUP" anim="up0" x="45" y="50" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right0" x="-29" y="5" fps="24" loop="false"/>
+	<anim name="voiceline" anim="voiceline0" x="103" y="10" fps="24" loop="false"/>
+</character>

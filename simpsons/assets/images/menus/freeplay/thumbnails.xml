@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="freeplay.png" width="5410" height="4257">
+	<SubTexture name="" x="3633" y="1393" width="1760" height="1380" frameX="-559" frameY="-101" frameWidth="2878" frameHeight="1500"/>
+	<SubTexture name="dance mama" x="1824" y="1420" width="1798" height="1394" frameX="-540" frameY="-82" frameWidth="2878" frameHeight="1500"/>
+	<SubTexture name="jazzafras" x="1796" y="2858" width="1782" height="1380" frameX="-548" frameY="-80" frameWidth="2878" frameHeight="1500"/>
+	<SubTexture name="mmm" x="1824" y="1" width="1806" height="1416" frameX="-536" frameY="-78" frameWidth="2878" frameHeight="1500"/>
+	<SubTexture name="neddy beddy" x="3633" y="1" width="1776" height="1389" frameX="-551" frameY="-98" frameWidth="2878" frameHeight="1500"/>
+	<SubTexture name="shorts" x="1" y="2858" width="1792" height="1398" frameX="-543" frameY="-85" frameWidth="2878" frameHeight="1500"/>
+	<SubTexture name="goo goo ga gaaaa" x="1" y="1432" width="1818" height="1423" frameX="-530" frameY="-72" frameWidth="2878" frameHeight="1500"/>
+	<SubTexture name="gumbly" x="1" y="1" width="1820" height="1428" frameX="-530" frameY="-70" frameWidth="2878" frameHeight="1500"/>
+</TextureAtlas>

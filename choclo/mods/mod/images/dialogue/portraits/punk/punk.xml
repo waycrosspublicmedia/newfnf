@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="punk.png">
+	
+	
+	<SubTexture name="Normal 0000" x="52" y="57" width="254" height="350" />
+</TextureAtlas>

@@ -1,0 +1,67 @@
+<!DOCTYPE codename-engine-alphabet-font>
+<alphabetFont fps="24" advance="40" lineGap="75" forceCasing="upper" colorMode="tint" antialiasing="true">
+	<spritesheet>menus/alphabet-bold</spritesheet>
+	<anim char="A">A bold</anim>
+	<anim char="B">B bold</anim>
+	<anim char="C">C bold</anim>
+	<anim char="D">D bold</anim>
+	<anim char="E">E bold</anim>
+	<anim char="F">F bold</anim>
+	<anim char="G">G bold</anim>
+	<anim char="H">H bold</anim>
+	<anim char="I">I bold</anim>
+	<anim char="J">J bold</anim>
+	<anim char="K">K bold</anim>
+	<anim char="L">L bold</anim>
+	<anim char="M">M bold</anim>
+	<anim char="N">N bold</anim>
+	<anim char="O">O bold</anim>
+	<anim char="P">P bold</anim>
+	<anim char="Q">Q bold</anim>
+	<anim char="R">R bold</anim>
+	<anim char="S">S bold</anim>
+	<anim char="T">T bold</anim>
+	<anim char="U">U bold</anim>
+	<anim char="V">V bold</anim>
+	<anim char="W">W bold</anim>
+	<anim char="X">X bold</anim>
+	<anim char="Y">Y bold</anim>
+	<anim char="Z">Z bold</anim>
+	<spritesheet>menus/alphabet</spritesheet>
+	<anim char="$" y="-45">$</anim>
+	<anim char="#" y="-45">#</anim>
+	<anim char="%" y="13">%</anim>
+	<anim char="&amp;" y="-45">&amp;</anim>
+	<anim char="(" y="8">(</anim>
+	<anim char=")" y="10">)</anim>
+	<anim char="*" y="34">*</anim>
+	<anim char="+" y="26">+</anim>
+	<anim char="-" y="27">-</anim>
+	<anim char="0">0 bold</anim>
+	<anim char="1">1 bold</anim>
+	<anim char="2">2 bold</anim>
+	<anim char="3">3 bold</anim>
+	<anim char="4">4 bold</anim>
+	<anim char="5">5 bold</anim>
+	<anim char="6">6 bold</anim>
+	<anim char="7">7 bold</anim>
+	<anim char="8">8 bold</anim>
+	<anim char="9">9 bold</anim>
+	<anim char=":" y="25">:</anim>
+	<anim char=";" y="21">;</anim>
+	<anim char="&lt;" y="5.5">&lt;</anim>
+	<anim char="&gt;" y="3">&gt;</anim>
+	<anim char="=" y="36">=</anim>
+	<anim char="@" y="9">@</anim>
+	<anim char="|" y="-5">|</anim>
+	<anim char="~" y="44">~</anim>
+	<anim char="[" y="4">[</anim>
+	<anim char="]" y="2">]</anim>
+	<anim char="→" y="29">right arrow</anim>
+	<anim char="←" y="26">left arrow</anim>
+	<anim char="↓" y="21">down arrow</anim>
+	<anim char="↑" y="23">up arrow</anim>
+	<anim char="." y="51">period</anim>
+	<anim char="?" y="0">question mark</anim>
+	<anim char="&quot;" y="32">start parentheses</anim>
+</alphabetFont>

@@ -1,0 +1,36 @@
+{
+	"songs": [
+		[
+			"Only-Us",
+			"choclodate",
+			[
+				255,
+				255,
+				255
+			]
+		],
+		[
+			"Street-Sights",
+			"kite",
+			[
+				255,
+				255,
+				255
+			]
+		]
+	],
+	"weekCharacters": [
+		"",
+		"bf",
+		"gf"
+	],
+	"weekBackground": "stage",
+	"weekBefore": "",
+	"storyName": "Extras",
+	"weekName": "Extras",
+	"startUnlocked": true,
+	"hiddenUntilUnlocked": false,
+	"hideStoryMode": true,
+	"hideFreeplay": false,
+	"difficulties": "Easy, Normal, Hard"
+}

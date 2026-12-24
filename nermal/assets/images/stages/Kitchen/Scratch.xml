@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Scratch.png">
+	<!-- Created with Adobe Animate version 21.0.3.38773 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="scratch0000" x="0" y="0" width="378" height="182"/>
+	<SubTexture name="scratch0001" x="381" y="0" width="378" height="182"/>
+	<SubTexture name="scratch0002" x="0" y="185" width="378" height="182"/>
+	<SubTexture name="scratch0003" x="381" y="185" width="378" height="182"/>
+	<SubTexture name="scratch0004" x="762" y="185" width="0" height="0" frameX="0" frameY="-182" frameWidth="378" frameHeight="182"/>
+</TextureAtlas>

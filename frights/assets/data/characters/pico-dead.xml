@@ -1,0 +1,7 @@
+<!DOCTYPE codename-engine-character>
+<character x="-300" y="-300" sprite="pico-death" scale="2.3" flipX="true" camx="400" camy="1100" isPlayer="true" icon="pico">
+	<anim name="firstDeath" anim="deathintro" x="-116" y="-352"/>
+	<anim name="deathLoop" anim="deathLooped" x="55" y="-364" loop="true"/>
+	<anim name="deathConfirm" anim="deathConfirm" x="55" y="-364"/>
+    <anim name="idle" anim="deathConfirm" x="55" y="-364" indices="42"/>
+</character>

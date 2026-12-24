@@ -1,0 +1,15 @@
+{
+	"customValues": {},
+	"color": "#FCC138",
+	"opponentModeAllowed": true,
+	"difficulties": [
+		"Hard"
+	],
+	"icon": "homer",
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"displayName": "Mmm!",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 175
+}

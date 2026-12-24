@@ -1,0 +1,10 @@
+{
+	"name": "VsChoclo",
+	"description": "vs. Choclo (Forever Engine 0.3.1 mod) web port",
+	"runsGlobally": false,
+	"color": [
+		155,
+		40,
+		45
+	]
+}

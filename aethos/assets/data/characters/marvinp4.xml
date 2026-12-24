@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="aethos/phase4/marvin" flipX="true" camy="250" isPlayer="true" icon="marvinp4" color="#FFFFFF">
+	<anim name="idle" anim="idle" x="84" y="-104" fps="12" loop="true"/>
+	<anim name="singLEFT" anim="left" x="126" y="-94" fps="16"/>
+	<anim name="singDOWN" anim="down" x="-25" y="-263" fps="16"/>
+	<anim name="singUP" anim="up" x="-49" y="-65" fps="16"/>
+	<anim name="singRIGHT" anim="right" x="-40" y="-136" fps="16"/>
+	<anim name="singLEFT-alt" anim="left" x="123" y="-90" indices="0,1"/>
+</character>

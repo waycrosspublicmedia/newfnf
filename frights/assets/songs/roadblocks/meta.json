@@ -1,0 +1,17 @@
+{
+	"customValues": {
+		"musician": "Galaxymp3"
+	},
+	"color": "#9271FD",
+	"opponentModeAllowed": false,
+	"icon": "face",
+	"difficulties": [
+		"hard"
+	],
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "Roadblocks",
+	"beatsPerMeasure": 4,
+	"needsVoices": true,
+	"bpm": 100
+}

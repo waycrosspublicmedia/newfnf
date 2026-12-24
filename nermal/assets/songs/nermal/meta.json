@@ -1,0 +1,15 @@
+{
+	"customValues": {},
+	"color": "#000000",
+	"opponentModeAllowed": true,
+	"difficulties": [
+		"hard"
+	],
+	"icon": "nerm",
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"displayName": "Nermal",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 125
+}

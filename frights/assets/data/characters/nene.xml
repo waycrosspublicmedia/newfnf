@@ -1,0 +1,5 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="nene" scale="1.5" icon="sprite-icon" y="40">
+	<anim name="danceLeft" anim="left bf0" x="0" y="0" fps="24" loop="false"/>
+	<anim name="danceRight" anim="right bf0" x="-8" y="1" fps="24" loop="false"/>
+</character>

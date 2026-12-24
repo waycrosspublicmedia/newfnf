@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TextureAtlas imagePath="bar.png" width="4460" height="37">
+	<SubTexture name="max" x="812" y="0" width="400" height="37" frameX="-0" frameY="-0" frameWidth="402" frameHeight="39"/>
+	<SubTexture name="9" x="4060" y="0" width="400" height="37" frameX="-0" frameY="-0" frameWidth="402" frameHeight="39"/>
+	<SubTexture name="8" x="3654" y="0" width="400" height="37" frameX="-0" frameY="-0" frameWidth="402" frameHeight="39"/>
+	<SubTexture name="7" x="3248" y="0" width="400" height="37" frameX="-0" frameY="-0" frameWidth="402" frameHeight="39"/>
+	<SubTexture name="6" x="2842" y="0" width="400" height="37" frameX="-0" frameY="-0" frameWidth="402" frameHeight="39"/>
+	<SubTexture name="5" x="2436" y="0" width="400" height="37" frameX="-0" frameY="-0" frameWidth="402" frameHeight="39"/>
+	<SubTexture name="4" x="2030" y="0" width="400" height="37" frameX="-0" frameY="-0" frameWidth="402" frameHeight="39"/>
+	<SubTexture name="3" x="1624" y="0" width="400" height="37" frameX="-0" frameY="-0" frameWidth="402" frameHeight="39"/>
+	<SubTexture name="2" x="1218" y="0" width="400" height="37" frameX="-0" frameY="-0" frameWidth="402" frameHeight="39"/>
+	<SubTexture name="1" x="406" y="0" width="400" height="37" frameX="-0" frameY="-0" frameWidth="402" frameHeight="39"/>
+	<SubTexture name="0" x="0" y="0" width="400" height="37" frameX="-0" frameY="-0" frameWidth="402" frameHeight="39"/>
+</TextureAtlas>

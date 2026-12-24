@@ -1,0 +1,30 @@
+{
+	"box": "speech_bubble_talking",
+	"boxState": "normal",
+	"dialogue": [
+		{
+			"portrait": "choclo",
+			"expression": "sigh",
+			"text": "Well... that was the last one"
+		},
+		{
+			"portrait": "punk",
+			"expression": "normal",
+			"text": "Choclo?..."
+		},
+		{
+			"portrait": "choclo",
+			"expression": "bleh",
+			"text": "......"
+		},
+		{
+			"expression": "heart",
+			"text": "This one's for you, handsome!"
+		},
+		{
+			"portrait": "bf",
+			"expression": "kill",
+			"text": "!!!"
+		}
+	]
+}

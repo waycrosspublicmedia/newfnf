@@ -1,0 +1,1 @@
+function create() LightBG.blend = LightFG.blend = 0;

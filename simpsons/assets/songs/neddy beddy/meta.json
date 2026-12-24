@@ -1,0 +1,17 @@
+{
+	"beatsPerMeasure": 4,
+	"opponentModeAllowed": true,
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"bpm": 136,
+	"difficulties": [
+		"Hard"
+	],
+	"needsVoices": true,
+	"parsedColor": -13262,
+	"displayName": "Neddy Beddy",
+	"icon": "flanders",
+	"name": "neddy beddy",
+	"color": "#FFCC32",
+	"customValues": {}
+}

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="choclo.png">
+	
+	
+	<SubTexture name="Surprised 0000" x="37" y="2" width="321" height="315" />
+	<SubTexture name="Bruh 0000" x="404" y="2" width="321" height="308" />
+	<SubTexture name="Hehe 0000" x="766" y="0" width="321" height="310" />
+	<SubTexture name="Thinking 0000" x="1133" y="0" width="321" height="313" />
+	<SubTexture name="Tripple Point 0000" x="1507" y="0" width="321" height="313" />
+	<SubTexture name="Blink 0000" x="42" y="337" width="321" height="313" />
+	<SubTexture name="Star 0000" x="395" y="337" width="321" height="313" />
+	<SubTexture name="Yeah 0000" x="765" y="337" width="321" height="313" />
+	<SubTexture name="Sigh 0000" x="1137" y="337" width="332" height="313" />
+	<SubTexture name="Bleh 0000" x="1508" y="337" width="321" height="313" />
+	<SubTexture name="Heart 0000" x="32" y="659" width="386" height="313" />
+	<SubTexture name="Narrator 0000" x="0" y="0" width="0" height="0" />
+</TextureAtlas>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="lospecausas.png">
+	<SubTexture name="characters_walking_0_ 0000" x="0" y="106" width="174" height="277" frameWidth="174" frameHeight="277"/>
+	<SubTexture name="characters_walking_1_ 0000" x="205" y="99" width="286" height="284" frameWidth="286" frameHeight="284"/>
+	<SubTexture name="characters_walking_2_ 0000" x="500" y="110" width="169" height="278" frameWidth="169" frameHeight="278"/>
+	<SubTexture name="characters_walking_3_ 0000" x="673" y="86" width="409" height="296" frameWidth="409" frameHeight="296"/>
+	<SubTexture name="characters_walking_4_ 0000" x="1089" y="94" width="260" height="290" frameWidth="260" frameHeight="290"/>
+	<SubTexture name="characters_walking_5_ 0000" x="1360" y="27" width="560" height="358" frameWidth="560" frameHeight="358"/>
+	<SubTexture name="characters_walking_6_ 0000" x="51" y="485" width="448" height="312" frameWidth="448" frameHeight="312"/>
+	<SubTexture name="characters_walking_7_ 0000" x="504" y="514" width="398" height="283" frameWidth="398" frameHeight="283"/>
+	<SubTexture name="characters_walking_8_ 0000" x="960" y="418" width="334" height="381" frameWidth="334" frameHeight="381"/>
+	<SubTexture name="characters_walking_9_ 0000" x="1314" y="452" width="267" height="347" frameWidth="267" frameHeight="347"/>
+	<SubTexture name="characters_walking_10_ 0000" x="1584" y="505" width="326" height="294" frameWidth="326" frameHeight="294"/>
+</TextureAtlas>

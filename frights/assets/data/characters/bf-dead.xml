@@ -1,0 +1,5 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="bf-death" flipX="true" camx="-220" camy="430" isPlayer="true" icon="bf">
+	<anim name="firstDeath" anim="death0" x="0" y="0" fps="24" loop="false"/>
+	<anim name="deathLoop" anim="retry0" x="0" y="-865" fps="24" loop="false"/>
+</character>

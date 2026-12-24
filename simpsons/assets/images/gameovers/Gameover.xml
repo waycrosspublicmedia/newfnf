@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Gameover.png">
+<SubTexture name="change0000" x="0" y="0" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0001" x="0" y="496" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0002" x="0" y="992" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0003" x="1570" y="0" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0004" x="1570" y="496" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0005" x="1570" y="992" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0006" x="0" y="1488" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0007" x="1570" y="1488" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0008" x="0" y="1984" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0009" x="1570" y="1984" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0010" x="0" y="2480" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0011" x="1570" y="2480" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0012" x="3140" y="0" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0013" x="3140" y="496" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0014" x="3140" y="992" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0015" x="3140" y="1488" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0016" x="3140" y="1984" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0017" x="3140" y="2480" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0018" x="0" y="2976" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0019" x="1570" y="2976" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0020" x="3140" y="2976" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0021" x="0" y="3472" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0022" x="1570" y="3472" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0023" x="3140" y="3472" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0024" x="0" y="3968" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0025" x="1570" y="3968" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0026" x="3140" y="3968" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0027" x="4710" y="0" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0028" x="4710" y="496" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0029" x="4710" y="992" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0030" x="4710" y="1488" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0031" x="4710" y="1984" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0032" x="4710" y="2480" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0033" x="4710" y="2976" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0034" x="4710" y="3472" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0035" x="4710" y="3968" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0036" x="0" y="4464" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0037" x="1570" y="4464" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0038" x="3140" y="4464" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+<SubTexture name="change0039" x="4710" y="4464" width="1570" height="496" frameX="0" frameY="0" frameWidth="1563" frameHeight="486" />
+</TextureAtlas>

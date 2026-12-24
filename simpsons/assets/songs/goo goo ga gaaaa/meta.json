@@ -1,0 +1,15 @@
+{
+	"customValues": {},
+	"color": "#8661FF",
+	"opponentModeAllowed": true,
+	"difficulties": [
+		"Hard"
+	],
+	"icon": "maggie",
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"displayName": "Goo Goo Ga Gaaaa",
+	"needsVoices": false,
+	"beatsPerMeasure": 4,
+	"bpm": 158
+}

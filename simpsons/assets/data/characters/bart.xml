@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="bart" icon="bart" color="#FFCC33">
+	<anim name="idle" anim="idle0" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left0" x="27" y="-12" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down0" x="0" y="-40" fps="24" loop="false"/>
+	<anim name="singUP" anim="up0" x="-14" y="41" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right0" x="-24" y="8" fps="24" loop="false"/>
+</character>

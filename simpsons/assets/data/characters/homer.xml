@@ -1,0 +1,13 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="Homer" camx="-150" camy="-50" icon="homer" color="#FFCC33" holdTime="6.1">
+	<anim name="idle" anim="i" x="-30" y="-75"/>
+	<anim name="singLEFT" anim="l" x="47" y="-100"/>
+	<anim name="singDOWN" anim="down" x="95" y="-125"/>
+	<anim name="singUP" anim="u" x="45" y="-15"/>
+	<anim name="singUPmiss" anim="UM" x="50" y="-15"/>
+	<anim name="singRIGHT" anim="r" x="35" y="-85"/>
+	<anim name="startThink" anim="start" x="78" y="-74"/>
+	<anim name="thinkLoop" anim="IA" x="78" y="-120" loop="true"/>
+	<anim name="thinkEnd" anim="end" x="100" y="-35"/>
+	<anim name="doh" anim="doh" x="146" y="160"/>
+</character>
