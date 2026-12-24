@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="scaryNOTES.png">
+	<!-- Created with Adobe Animate version 24.0.15.5 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="arrowDOWN instance 10000" x="491" y="573" width="200" height="200"/>
+	<SubTexture name="arrowLEFT instance 10000" x="0" y="564" width="200" height="200"/>
+	<SubTexture name="arrowRIGHT instance 10000" x="1675" y="648" width="200" height="200"/>
+	<SubTexture name="arrowUP instance 10000" x="1421" y="757" width="200" height="200"/>
+	<SubTexture name="blue hold end instance 10000" x="291" y="283" width="35" height="35"/>
+	<SubTexture name="blue hold piece instance 10000" x="1475" y="294" width="35" height="35"/>
+	<SubTexture name="blue0000" x="0" y="764" width="200" height="200"/>
+	<SubTexture name="blue press instance 10000" x="291" y="562" width="200" height="200" frameX="-8" frameY="-8" frameWidth="216" frameHeight="216"/>
+	<SubTexture name="blue press instance 10001" x="1822" y="220" width="216" height="216"/>
+	<SubTexture name="down confirm instance 10000" x="351" y="0" width="301" height="326"/>
+	<SubTexture name="down confirm instance 10001" x="0" y="283" width="291" height="281" frameX="-5" frameY="-23" frameWidth="301" frameHeight="326"/>
+	<SubTexture name="down confirm instance 10002" x="291" y="326" width="283" height="236" frameX="-9" frameY="-45" frameWidth="301" frameHeight="326"/>
+	<SubTexture name="green hold end instance 10000" x="291" y="283" width="35" height="35"/>
+	<SubTexture name="green hold piece instance 10000" x="1475" y="294" width="35" height="35"/>
+	<SubTexture name="green0000" x="200" y="762" width="200" height="200"/>
+	<SubTexture name="green press instance 10000" x="1475" y="557" width="200" height="200" frameX="-6" frameY="-6" frameWidth="212" frameHeight="212"/>
+	<SubTexture name="green press instance 10001" x="1815" y="436" width="212" height="212"/>
+	<SubTexture name="left confirm instance 10000" x="0" y="0" width="351" height="283" frameX="0" frameY="-1" frameWidth="351" frameHeight="284"/>
+	<SubTexture name="left confirm instance 10001" x="1533" y="0" width="289" height="283" frameX="-30" frameY="0" frameWidth="351" frameHeight="284"/>
+	<SubTexture name="left confirm instance 10002" x="928" y="284" width="275" height="269" frameX="-38" frameY="-8" frameWidth="351" frameHeight="284"/>
+	<SubTexture name="purple hold end instance 10000" x="291" y="283" width="35" height="35"/>
+	<SubTexture name="purple hold piece instance 10000" x="1475" y="294" width="35" height="35"/>
+	<SubTexture name="purple0000" x="1221" y="758" width="200" height="200"/>
+	<SubTexture name="purple press instance 10000" x="1221" y="558" width="200" height="200" frameX="-10" frameY="-10" frameWidth="220" frameHeight="220"/>
+	<SubTexture name="purple press instance 10001" x="1822" y="0" width="220" height="220"/>
+	<SubTexture name="red hold end instance 10000" x="291" y="283" width="35" height="35"/>
+	<SubTexture name="red hold piece instance 10000" x="1475" y="294" width="35" height="35"/>
+	<SubTexture name="red0000" x="1021" y="758" width="200" height="200"/>
+	<SubTexture name="red press instance 10000" x="1021" y="558" width="200" height="200" frameX="-5" frameY="-5" frameWidth="211" frameHeight="211"/>
+	<SubTexture name="red press instance 10001" x="810" y="553" width="211" height="211"/>
+	<SubTexture name="right confirm instance 10000" x="928" y="0" width="314" height="284"/>
+	<SubTexture name="right confirm instance 10001" x="1533" y="283" width="282" height="274" frameX="-17" frameY="-6" frameWidth="314" frameHeight="284"/>
+	<SubTexture name="right confirm instance 10002" x="1203" y="294" width="272" height="264" frameX="-21" frameY="-10" frameWidth="314" frameHeight="284"/>
+	<SubTexture name="up confirm instance 10000" x="652" y="0" width="276" height="338" frameX="-8" frameY="0" frameWidth="291" frameHeight="338"/>
+	<SubTexture name="up confirm instance 10001" x="1242" y="0" width="291" height="294" frameX="0" frameY="-22" frameWidth="291" frameHeight="338"/>
+	<SubTexture name="up confirm instance 10002" x="574" y="338" width="236" height="235" frameX="-27" frameY="-51" frameWidth="291" frameHeight="338"/>
+</TextureAtlas>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TextureAtlas imagePath="ghwater.png">
+	<SubTexture name="water0000" x="0" y="0" width="512" height="104" frameX="0" frameY="-152" frameWidth="512" frameHeight="256" />
+	<SubTexture name="water0001" x="512" y="0" width="512" height="104" frameX="0" frameY="-152" frameWidth="512" frameHeight="256" />
+	<SubTexture name="water0002" x="0" y="104" width="512" height="104" frameX="0" frameY="-152" frameWidth="512" frameHeight="256" />
+	<SubTexture name="water0003" x="512" y="104" width="512" height="104" frameX="0" frameY="-152" frameWidth="512" frameHeight="256" />
+</TextureAtlas>

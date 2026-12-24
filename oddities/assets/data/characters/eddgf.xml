@@ -1,0 +1,5 @@
+<!DOCTYPE codename-engine-character>
+<character x="100" sprite="girlworld" icon="gf" isGF="true">
+	<anim name="danceLeft" anim="danceleft" x="0" y="0" fps="24" loop="false"/>
+	<anim name="danceRight" anim="danceright" x="-6" y="0" fps="24" loop="false"/>
+</character>

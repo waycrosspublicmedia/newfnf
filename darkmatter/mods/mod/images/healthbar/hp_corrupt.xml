@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="hp_corrupt.png">
+	<!-- Created with Adobe Animate version 22.0.5.191 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="hp_glitch instance 10000" x="3" y="3" width="119" height="119"/>
+	<SubTexture name="hp_glitch instance 10001" x="128" y="3" width="119" height="119"/>
+	<SubTexture name="hp_glitch instance 10002" x="253" y="3" width="119" height="119"/>
+	<SubTexture name="hp_glitch instance 10003" x="378" y="3" width="119" height="119"/>
+	<SubTexture name="hp_glitch instance 10004" x="3" y="128" width="119" height="119"/>
+	<SubTexture name="hp_glitch instance 10005" x="128" y="128" width="119" height="119"/>
+	<SubTexture name="hp_glitch instance 10006" x="253" y="128" width="119" height="119"/>
+	<SubTexture name="hp_glitch instance 10007" x="378" y="128" width="119" height="119"/>
+</TextureAtlas>

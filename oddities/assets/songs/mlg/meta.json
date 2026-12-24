@@ -1,0 +1,17 @@
+{
+	"beatsPerMeasure": 4,
+	"opponentModeAllowed": false,
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"bpm": 194,
+	"difficulties": [
+		"HARD"
+	],
+	"needsVoices": true,
+	"parsedColor": -12962305,
+	"displayName": "MLG",
+	"icon": "sanic",
+	"name": "MLG",
+	"color": "#3A35FF",
+	"customValues": {}
+}

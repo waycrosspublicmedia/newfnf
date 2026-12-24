@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="render_settings.png">
+	<!-- Created with Adobe Animate version 22.0.5.191 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="render_settings instance 10000" x="12" y="12" width="413" height="715"/>
+	<SubTexture name="render_settings instance 10001" x="12" y="12" width="413" height="715"/>
+	<SubTexture name="render_settings instance 10002" x="437" y="12" width="413" height="715"/>
+	<SubTexture name="render_settings instance 10003" x="437" y="12" width="413" height="715"/>
+</TextureAtlas>

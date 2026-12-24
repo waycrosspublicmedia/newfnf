@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character y="150" sprite="monster pixel" scale="2.3" antialiasing="false" centercam="true" icon="KADE" color="#000000" defFps="7">
+	<anim name="idle" anim="monster pixel Idle" fps="2" loop="true"/>
+	<anim name="singDOWN" anim="monster pixel Down" x="9" y="-25"/>
+	<anim name="singRIGHT" anim="monster pixel Right" x="-20" y="-3"/>
+	<anim name="singLEFT" anim="monster pixel Left" x="22" y="-8"/>
+	<anim name="singUP" anim="monster pixel Up" x="3" y="29"/>
+</character>

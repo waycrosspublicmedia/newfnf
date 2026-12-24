@@ -1,0 +1,47 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.55" folder="stages/continue">
+	<!-- green hill zone -->
+	<sprite name="ghbg" sprite="ghbg" scale="8" x="-130" y="-150" antialiasing="false"/>
+
+	<sprite name="ghwaterfall" sprite="ghwaterfall" scale="8" x="-1922" y="-1048" antialiasing="false" type="loop" updateHitbox="true">
+			<anim name="waterfall" anim="waterfall" indices="0...3" fps="8" loop="true"/>
+	</sprite>
+
+	<sprite name="ghwater" sprite="ghwater" scale="8" x="-1922" y="-1048" antialiasing="false" type="loop" updateHitbox="true">
+		<anim name="water" anim="water" indices="0...3" fps="8" loop="true"/>
+	</sprite>
+
+	<sprite name="flowers" sprite="flowers" scale="8" x="-1922" y="-1048" antialiasing="false" type="loop" updateHitbox="true">
+		<anim name="idle" anim="idle" indices="0...21" fps="2" loop="true"/>
+	</sprite>
+
+	<sprite name="ghground" sprite="ghground" scale="8" x="-1922" y="-1048" antialiasing="false" type="loop" updateHitbox="true">
+		<anim name="idle" anim="idle" indices="0...3" fps="4" loop="true"/>
+	</sprite>
+
+	<!-- marble zone -->
+	<sprite name="light" sprite="lightning" scale="8" x="-1750" y="-2100" antialiasing="false" scroll="0.9" updateHitbox="true" alpha="0">
+		<anim name="light" anim="lightning" indices="0,1,2,3,4,0" fps="1"/>
+	</sprite>
+	<sprite name="lightning" sprite="lightning" scale="8" x="-2000" y="-1200" antialiasing="false" scroll="0.9" updateHitbox="true" alpha="0">
+		<anim name="lightning" anim="lightning" indices="1,2,3,4,0" fps="1"/>
+	</sprite>
+	<sprite name="mclouds" sprite="mclouds" scale="8" antialiasing="false" scroll="0.8" alpha="0" y="-110"/>
+	<sprite name="mmoutains" sprite="mbg" scale="8" antialiasing="false" scroll="0.9" alpha="0" y="-110"/>
+	<sprite name="mground" sprite="mground" scale="8" antialiasing="false" alpha="0" y="-110"/>
+
+	<!-- zone -->
+	<sprite name="clouds" sprite="clouds" scale="8" antialiasing="false" scroll="0.8" alpha="0"/>
+	<sprite name="moutains" sprite="moutains" scale="8" antialiasing="false" scroll="0.9" alpha="0"/>
+	<sprite name="ground" sprite="ground" scale="8" antialiasing="false" alpha="0"/>
+	<sprite name="tree" sprite="tree" scale="8" antialiasing="false" alpha="0"/>
+
+	<!-- characters -->
+	<dad x="-540" y="-214"/>
+	<boyfriend x="720" y="-212"/> <!-- 225 -->
+
+	<ratings y="-100"/>
+
+	<!-- pc -->
+	<sprite name="pc2" sprite="pc2" x="-1075" y="-425" scale="4" alpha="0"/>
+</stage>

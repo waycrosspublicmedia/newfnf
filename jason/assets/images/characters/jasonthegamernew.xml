@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="jasonthegamernew.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="D0000" x="2" y="1110" width="330" height="626" frameX="-7" frameY="0" frameWidth="348" frameHeight="626"/>
+	<SubTexture name="D0001" x="2318" y="652" width="344" height="613" frameX="0" frameY="-12" frameWidth="348" frameHeight="626"/>
+	<SubTexture name="D0002" x="1968" y="652" width="348" height="609" frameX="0" frameY="-16" frameWidth="348" frameHeight="626"/>
+	<SubTexture name="I0000" x="2612" y="1291" width="320" height="645" frameX="-2" frameY="0" frameWidth="326" frameHeight="645"/>
+	<SubTexture name="I0001" x="3256" y="1329" width="321" height="636" frameX="-1" frameY="-9" frameWidth="326" frameHeight="645"/>
+	<SubTexture name="I0002" x="3579" y="1329" width="324" height="629" frameX="-2" frameY="-15" frameWidth="326" frameHeight="645"/>
+	<SubTexture name="I0003" x="334" y="1341" width="325" height="626" frameX="0" frameY="-19" frameWidth="326" frameHeight="645"/>
+	<SubTexture name="I0004" x="3579" y="1329" width="324" height="629" frameX="-2" frameY="-15" frameWidth="326" frameHeight="645"/>
+	<SubTexture name="I0005" x="3256" y="1329" width="321" height="636" frameX="-1" frameY="-9" frameWidth="326" frameHeight="645"/>
+	<SubTexture name="I0006" x="2612" y="1291" width="320" height="645" frameX="-2" frameY="0" frameWidth="326" frameHeight="645"/>
+	<SubTexture name="L0000" x="3573" y="682" width="324" height="645" frameX="-13" frameY="0" frameWidth="337" frameHeight="645"/>
+	<SubTexture name="L0001" x="1630" y="652" width="336" height="639" frameX="0" frameY="-6" frameWidth="337" frameHeight="645"/>
+	<SubTexture name="L0002" x="2801" y="649" width="336" height="640" frameX="0" frameY="-5" frameWidth="337" frameHeight="645"/>
+	<SubTexture name="R0000" x="2801" y="2" width="425" height="645" frameX="0" frameY="-3" frameWidth="429" frameHeight="648"/>
+	<SubTexture name="R0001" x="1941" y="2" width="428" height="648" frameX="-1" frameY="0" frameWidth="429" frameHeight="648"/>
+	<SubTexture name="R0002" x="2371" y="2" width="428" height="648" frameX="-1" frameY="0" frameWidth="429" frameHeight="648"/>
+	<SubTexture name="U0000" x="3641" y="2" width="383" height="678" frameX="0" frameY="-13" frameWidth="383" frameHeight="692"/>
+	<SubTexture name="U0001" x="497" y="647" width="375" height="692" frameX="-4" frameY="0" frameWidth="383" frameHeight="692"/>
+	<SubTexture name="U0002" x="874" y="647" width="371" height="692" frameX="-4" frameY="0" frameWidth="383" frameHeight="692"/>
+	<SubTexture name="grabmic0000" x="1247" y="1292" width="320" height="643" frameX="0" frameY="-463" frameWidth="500" frameHeight="1106"/>
+	<SubTexture name="grabmic0001" x="1247" y="1292" width="320" height="643" frameX="0" frameY="-463" frameWidth="500" frameHeight="1106"/>
+	<SubTexture name="grabmic0002" x="2934" y="1292" width="320" height="643" frameX="0" frameY="-463" frameWidth="500" frameHeight="1106"/>
+	<SubTexture name="grabmic0003" x="2934" y="1292" width="320" height="643" frameX="0" frameY="-463" frameWidth="500" frameHeight="1106"/>
+	<SubTexture name="grabmic0004" x="1569" y="1293" width="320" height="643" frameX="0" frameY="-463" frameWidth="500" frameHeight="1106"/>
+	<SubTexture name="grabmic0005" x="3228" y="647" width="343" height="643" frameX="0" frameY="-463" frameWidth="500" frameHeight="1106"/>
+	<SubTexture name="grabmic0006" x="1247" y="647" width="381" height="643" frameX="0" frameY="-463" frameWidth="500" frameHeight="1106"/>
+	<SubTexture name="grabmic0007" x="3228" y="2" width="411" height="643" frameX="0" frameY="-463" frameWidth="500" frameHeight="1106"/>
+	<SubTexture name="grabmic0008" x="497" y="2" width="500" height="643" frameX="0" frameY="-463" frameWidth="500" frameHeight="1106"/>
+	<SubTexture name="grabmic0009" x="999" y="2" width="493" height="643" frameX="0" frameY="-463" frameWidth="500" frameHeight="1106"/>
+	<SubTexture name="grabmic0010" x="999" y="2" width="493" height="643" frameX="0" frameY="-463" frameWidth="500" frameHeight="1106"/>
+	<SubTexture name="grabmic0011" x="2" y="2" width="493" height="1106" frameX="0" frameY="0" frameWidth="500" frameHeight="1106"/>
+	<SubTexture name="grabmic0012" x="2" y="2" width="493" height="1106" frameX="0" frameY="0" frameWidth="500" frameHeight="1106"/>
+	<SubTexture name="grabmic0013" x="1494" y="2" width="445" height="643" frameX="0" frameY="-463" frameWidth="500" frameHeight="1106"/>
+	<SubTexture name="grabmic0014" x="1494" y="2" width="445" height="643" frameX="0" frameY="-463" frameWidth="500" frameHeight="1106"/>
+	<SubTexture name="transform0000" x="1968" y="1263" width="320" height="645"/>
+	<SubTexture name="transform0001" x="1968" y="1263" width="320" height="645"/>
+	<SubTexture name="transform0002" x="1968" y="1263" width="320" height="645"/>
+	<SubTexture name="transform0003" x="1968" y="1263" width="320" height="645"/>
+	<SubTexture name="transform0004" x="1968" y="1263" width="320" height="645"/>
+	<SubTexture name="transform0005" x="1968" y="1263" width="320" height="645"/>
+	<SubTexture name="transform0006" x="1968" y="1263" width="320" height="645"/>
+	<SubTexture name="transform0007" x="2290" y="1267" width="320" height="645"/>
+	<SubTexture name="transform0008" x="2290" y="1267" width="320" height="645"/>
+	<SubTexture name="transform0009" x="2290" y="1267" width="320" height="645"/>
+	<SubTexture name="transform0010" x="2290" y="1267" width="320" height="645"/>
+</TextureAtlas>

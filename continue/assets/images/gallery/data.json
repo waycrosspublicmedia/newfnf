@@ -1,0 +1,133 @@
+{
+  "bgSettings": {
+    "image": "prettyCheckers",
+    "antialiasing": false,
+    "color": "0x9800FF",
+    "velocity": {
+      "x": -0.5,
+      "y": 0.25
+    },
+    "scale": {
+      "width": 5,
+      "height": 5
+    }
+  },
+  "textSettings": {
+	"titleFont": "Ldfcomicsansbold-zgma.ttf",
+	"titleColor": "0xFFFFFF",
+	"titleBorderColor": "0x000000",
+	"titleSize": 30,
+	"titleBorderSize": 3,
+	"descFont": "Ldfcomicsansbold-zgma.ttf",
+	"descColor": "0xFFFFFF",
+	"descBorderColor": "0x000000",
+	"descSize": 20,
+	"descBorderSize": 2
+  },
+  "images": [
+    {
+      "filename": "RIZZY",
+      "title": "boyfriend skin",
+      "description": "",
+      "antialiasing": true,
+      "resize": true
+    },
+    {
+      "filename": "storymode",
+      "title": "first main menu concept",
+      "description": "",
+      "antialiasing": true,
+      "resize": true
+    },
+    {
+      "filename": "boyfr",
+      "title": "dank memer skin concept (this is never being put into the game)",
+      "description": "",
+      "antialiasing": true,
+      "resize": true
+    },
+    {
+      "filename": "ui",
+      "title": "first concept of the ui",
+      "description": "",
+      "antialiasing": true,
+      "resize": true
+    },
+    {
+      "filename": "bfngf",
+      "title": "bf and gf skins",
+      "description": "",
+      "antialiasing": true,
+      "resize": true
+    },
+    {
+      "filename": "coloredgf",
+      "title": "GYATT friend.",
+      "description": "",
+      "antialiasing": true,
+      "resize": true
+    },
+    {
+      "filename": "freeplay",
+      "title": "freeeeeplay menu ",
+      "description": "",
+      "antialiasing": true,
+      "resize": true
+    },
+    {
+      "filename": "setting",
+      "title": "settting s menu ",
+      "description": "",
+      "antialiasing": true,
+      "resize": true
+    },
+    {
+      "filename": "I_HATE_THIS_RAT_THING",
+      "title": "",
+      "description": "",
+      "antialiasing": true,
+      "resize": true
+    },
+    {
+      "filename": "yellonyan",
+      "title": "early concept for boyfriends nyan skin",
+      "description": "",
+      "antialiasing": true,
+      "resize": true
+    },
+    {
+      "filename": "riddledold",
+      "title": "old gameplay for riddled",
+      "description": "",
+      "antialiasing": true,
+      "resize": true
+    },
+    {
+      "filename": "oldedd",
+      "title": "original concept for edds sprites",
+      "description": "",
+      "antialiasing": true,
+      "resize": true
+    },
+    {
+      "filename": "buffsanic",
+      "title": "",
+      "description": "",
+      "antialiasing": true,
+      "resize": true
+    },
+    {
+      "filename": "riddledOLDER",
+      "title": "first riddled concept",
+      "description": "",
+      "antialiasing": true,
+      "resize": true
+    },{
+	"filename": "hgagha",
+	"title": "Hello Community Game!",
+	"description": "Hello Community Game!",
+	"antialiasing": true,
+	"resize": true
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+	"params": [
+		{
+			"name": "Zoom Amount",
+			"type": "String",
+			"defaultValue": ""
+		}, {
+			"name": "Speed",
+			"type": "String",
+			"defaultValue": "1"
+		}, 	{
+			"name": "Ease",
+			"type": "String",
+			"defaultValue": "Linear"
+		}
+	]
+}

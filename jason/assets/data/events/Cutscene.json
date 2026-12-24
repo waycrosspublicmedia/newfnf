@@ -1,0 +1,9 @@
+{
+	"params": [
+		{
+			"name": "Cutscene Name",
+			"type": "String",
+			"defaultValue": ""
+		}
+	]
+}

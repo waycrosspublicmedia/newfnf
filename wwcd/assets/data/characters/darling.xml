@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character x="-300" y="-150" sprite="bonus/nugge" flipX="true" camx="10" camy="30" isPlayer="true" icon="darling" color="#db2b22" holdTime="6.1">
+	<anim name="idle" anim="nugge idle" fps="6" loop="true"/>
+	<anim name="singDOWN" anim="nugge singDOWN" fps="7"/>
+	<anim name="singRIGHT" anim="nugge singRIGHT" fps="7"/>
+	<anim name="singLEFT" anim="nugge singLEFT" fps="7"/>
+	<anim name="singUP" anim="nugge singUP" fps="7"/>
+	<anim name="singDOWNmiss" anim="nugge miss" fps="7"/>
+	<anim name="singRIGHTmiss" anim="nugge miss" fps="7"/>
+	<anim name="singLEFTmiss" anim="nugge miss" fps="7"/>
+	<anim name="singUPmiss" anim="nugge miss" fps="7"/>
+</character>

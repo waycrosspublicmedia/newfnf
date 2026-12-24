@@ -1,0 +1,6 @@
+<!DOCTYPE codename-engine-character>
+<character y="350" sprite="Oddities_death" flipX="true" camx="25" icon="nyanbf" gameOverChar="riddlebf" isGF="false">
+	<anim name="firstDeath" anim="death" x="0" y="0" fps="24" loop="false"/>
+	<anim name="deathLoop" anim="retry" x="0" y="0" fps="24" loop="true"/>
+	<anim name="deathConfirm" anim="replay" x="0" y="0" fps="24" loop="false"/>
+</character>

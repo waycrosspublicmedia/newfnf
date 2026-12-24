@@ -1,0 +1,14 @@
+{
+	"params": [
+		{
+			"name": "Shake Window",
+			"type": "Bool",
+			"defaultValue": true
+		},
+        {
+			"name": "Intensity",
+			"type": "String",
+			"defaultValue": "1"
+		}
+	]
+}

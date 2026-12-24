@@ -1,0 +1,5 @@
+<!DOCTYPE codename-engine-character>
+<character x="0" icon="riddlebf" camx="25" y="350" isGF="true" color="#1D3AA0" isPlayer="false" gameOverChar="riddlebf" sprite="riddlegf">
+	<anim x="0" loop="false" y="0" fps="24" anim="danceleft" name="danceLeft"/>
+	<anim x="0" loop="false" y="1" fps="24" anim="danceright" name="danceRight"/>
+</character>

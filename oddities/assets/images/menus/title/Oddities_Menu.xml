@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Oddities Menu.png">
+	<!-- Created with Adobe Animate version 23.0.1.70 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Symbol 10000" x="10" y="10" width="1379" height="1299"/>
+	<SubTexture name="Symbol 10001" x="10" y="10" width="1379" height="1299"/>
+	<SubTexture name="Symbol 10002" x="10" y="10" width="1379" height="1299"/>
+	<SubTexture name="Symbol 10003" x="10" y="10" width="1379" height="1299"/>
+	<SubTexture name="Symbol 10004" x="10" y="10" width="1379" height="1299"/>
+	<SubTexture name="Symbol 10005" x="1399" y="10" width="1379" height="1298" frameX="0" frameY="0" frameWidth="1379" frameHeight="1299"/>
+	<SubTexture name="Symbol 10006" x="1399" y="10" width="1379" height="1298" frameX="0" frameY="0" frameWidth="1379" frameHeight="1299"/>
+	<SubTexture name="Symbol 10007" x="1399" y="10" width="1379" height="1298" frameX="0" frameY="0" frameWidth="1379" frameHeight="1299"/>
+	<SubTexture name="Symbol 10008" x="1399" y="10" width="1379" height="1298" frameX="0" frameY="0" frameWidth="1379" frameHeight="1299"/>
+	<SubTexture name="Symbol 10009" x="1399" y="10" width="1379" height="1298" frameX="0" frameY="0" frameWidth="1379" frameHeight="1299"/>
+</TextureAtlas>

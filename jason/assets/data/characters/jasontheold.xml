@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-character>
+<character y="100" sprite="jasonthegamer" scale="0.8" antialiasing="false" icon="jasontheold" color="#FF0000" holdTime="1" centercam="true">
+	<anim name="idle" anim="Idle2 instance 1" y="1"/>
+	<anim name="singDOWN" anim="Down instance 1" x="-9" y="-133"/>
+	<anim name="singRIGHT" anim="Right instance 1" x="-24" y="-17"/>
+	<anim name="singLEFT" anim="Left instance 1" x="32" y="-3"/>
+	<anim name="singUP" anim="up instance 1" y="52"/>
+	<anim name="transform" anim="transformation instance 1"/>
+</character>

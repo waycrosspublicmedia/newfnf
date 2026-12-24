@@ -1,0 +1,6 @@
+{
+	"params": [
+		{"name": "Visible", "type": "Bool", "defaultValue": true},
+		{"name": "Fade", "type": "String", "defaultValue": "1"}
+	]
+}

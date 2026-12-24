@@ -1,0 +1,6 @@
+<!DOCTYPE codename-engine-character>
+<character y="350" sprite="riddlebfdeath" flipX="true" camx="25" icon="nyanbf" gameOverChar="riddlebf" isGF="false">
+	<anim name="firstDeath" anim="firstdeath" x="0" y="0" fps="24" loop="false"/>
+	<anim name="deathLoop" anim="deathloop" x="0" y="-37" fps="24" loop="true"/>
+	<anim name="deathConfirm" anim="deathconfirm" x="0" y="-21" fps="24" loop="false"/>
+</character>

@@ -1,0 +1,13 @@
+<!DOCTYPE codename-engine-character>
+<character x="-25" y="-25" sprite="carlosthesinger" scale="0.8" antialiasing="false" centercam="true" icon="gf" color="#000000">
+	<anim name="idle" anim="I"/>
+	<anim name="singDOWN" anim="D"/>
+	<anim name="singRIGHT" anim="D"/>
+	<anim name="singLEFT" anim="D"/>
+	<anim name="singUP" anim="D"/>
+	<anim name="D" anim="D"/>
+	<anim name="I" anim="I"/>
+	<anim name="L" anim="L"/>
+	<anim name="R" anim="R"/>
+	<anim name="U" anim="U"/>
+</character>

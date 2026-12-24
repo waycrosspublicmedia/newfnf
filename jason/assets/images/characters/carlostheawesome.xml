@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="carlostheawesome.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="D0000" x="2" y="1290" width="594" height="655" frameX="-10" frameY="0" frameWidth="614" frameHeight="655"/>
+	<SubTexture name="D0001" x="2" y="642" width="604" height="646" frameX="-5" frameY="-6" frameWidth="614" frameHeight="655"/>
+	<SubTexture name="D0002" x="2" y="2" width="614" height="638" frameX="0" frameY="-11" frameWidth="614" frameHeight="655"/>
+	<SubTexture name="I0000" x="608" y="642" width="462" height="696" frameX="-9" frameY="0" frameWidth="481" frameHeight="696"/>
+	<SubTexture name="I0001" x="904" y="2645" width="468" height="687" frameX="-6" frameY="-7" frameWidth="481" frameHeight="696"/>
+	<SubTexture name="I0002" x="904" y="3334" width="474" height="676" frameX="-3" frameY="-16" frameWidth="481" frameHeight="696"/>
+	<SubTexture name="I0003" x="931" y="1340" width="481" height="666" frameX="0" frameY="-24" frameWidth="481" frameHeight="696"/>
+	<SubTexture name="L0000" x="1837" y="2" width="409" height="698" frameX="-30" frameY="0" frameWidth="439" frameHeight="698"/>
+	<SubTexture name="L0001" x="1414" y="668" width="421" height="698" frameX="-15" frameY="0" frameWidth="439" frameHeight="698"/>
+	<SubTexture name="L0002" x="1374" y="2008" width="434" height="698" frameX="0" frameY="0" frameWidth="439" frameHeight="698"/>
+	<SubTexture name="R0000" x="1380" y="2708" width="389" height="696" frameX="0" frameY="-1" frameWidth="404" frameHeight="697"/>
+	<SubTexture name="R0001" x="1771" y="2708" width="384" height="697" frameX="-12" frameY="0" frameWidth="404" frameHeight="697"/>
+	<SubTexture name="R0002" x="1810" y="2000" width="381" height="697" frameX="-23" frameY="0" frameWidth="404" frameHeight="697"/>
+	<SubTexture name="U0000" x="2" y="1947" width="462" height="740" frameX="0" frameY="-21" frameWidth="462" frameHeight="761"/>
+	<SubTexture name="U0001" x="2" y="2689" width="453" height="748" frameX="-5" frameY="-11" frameWidth="462" frameHeight="761"/>
+	<SubTexture name="U0002" x="457" y="2689" width="445" height="757" frameX="-9" frameY="0" frameWidth="462" frameHeight="761"/>
+	<SubTexture name="appear0000" x="1072" y="2" width="447" height="664" frameX="-3" frameY="-26" frameWidth="463" frameHeight="696"/>
+	<SubTexture name="appear0001" x="618" y="2" width="442" height="588" frameX="-2" frameY="-53" frameWidth="463" frameHeight="696"/>
+	<SubTexture name="appear0002" x="931" y="2008" width="435" height="549" frameX="-2" frameY="-61" frameWidth="463" frameHeight="696"/>
+	<SubTexture name="appear0003" x="1380" y="3407" width="429" height="511" frameX="-2" frameY="-69" frameWidth="463" frameHeight="696"/>
+	<SubTexture name="appear0004" x="1811" y="3407" width="430" height="496" frameX="-1" frameY="-77" frameWidth="463" frameHeight="696"/>
+	<SubTexture name="appear0005" x="1837" y="702" width="433" height="507" frameX="-1" frameY="-85" frameWidth="463" frameHeight="696"/>
+	<SubTexture name="appear0006" x="450" y="3448" width="438" height="519" frameX="-1" frameY="-92" frameWidth="463" frameHeight="696"/>
+	<SubTexture name="appear0007" x="2" y="3439" width="446" height="567" frameX="-1" frameY="-65" frameWidth="463" frameHeight="696"/>
+	<SubTexture name="appear0008" x="1414" y="1368" width="455" height="630" frameX="0" frameY="-32" frameWidth="463" frameHeight="696"/>
+	<SubTexture name="appear0009" x="466" y="1947" width="463" height="696"/>
+</TextureAtlas>

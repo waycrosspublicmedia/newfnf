@@ -1,0 +1,29 @@
+{
+	"params": [
+		{
+			"name": "Contrast",
+			"type": "Float(-255,255,1,0)",
+			"defaultValue": 0
+		},
+		{
+			"name": "Hue",
+			"type": "Float(-360,360,1,0)",
+			"defaultValue": 0
+		},
+		{
+			"name": "Saturation",
+			"type": "Float(-255,255,1,0)",
+			"defaultValue": 0
+		},
+		{
+			"name": "Brightness",
+			"type": "Float(-255,255,1,0)",
+			"defaultValue": 0
+		},
+		{
+			"name": "Duration",
+			"type": "Float(0,20,0.1,1)",
+			"defaultValue": 0
+		}
+	]
+}

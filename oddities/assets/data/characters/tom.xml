@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-character>
+<character x="100" y="150" sprite="tomska" scale="1.2" icon="eddicons" gameOverChar="riddlebf" isGF="false">
+	<anim name="idle" anim="idle0" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left0" x="9" y="0" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down0" x="4.6" y="1077" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right0" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singUP" anim="up0" x="-6.8" y="13.2" fps="24" loop="false"/>
+	<anim name="blink" anim="blink" x="0" y="0" fps="24" loop="false"/>
+</character>

@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="-750" y="-700" sprite="bonus/ultragay" camx="-150" camy="0" icon="dad" color="#000000" holdTime="6.1">
+	<anim name="idle" anim="ultragay idle" fps="6" loop="true"/>
+	<anim name="singDOWN" anim="ultragay singDOWN" fps="10"/>
+	<anim name="singRIGHT" anim="ultragay singRIGHT" fps="10"/>
+	<anim name="singLEFT" anim="ultragay singLEFT" fps="10"/>
+	<anim name="singUP" anim="ultragay singUP" fps="10"/>
+</character>

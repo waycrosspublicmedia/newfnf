@@ -1,0 +1,14 @@
+{
+	"params": [
+		{
+			"name": "Lag for how long?",
+			"type": "Float(0,20,1,3)",
+			"defaultValue": 1
+		},
+		{
+			"name": "Minimized for how long?",
+			"type": "Float(0,20,1,3)",
+			"defaultValue": 1
+		}
+	]
+}

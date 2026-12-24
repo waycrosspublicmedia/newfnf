@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TextureAtlas imagePath="ghwaterfall.png">
+	<SubTexture name="waterfall0000" x="0" y="0" width="512" height="40" frameX="0" frameY="-112" frameWidth="512" frameHeight="256" />
+	<SubTexture name="waterfall0001" x="512" y="0" width="512" height="40" frameX="0" frameY="-112" frameWidth="512" frameHeight="256" />
+	<SubTexture name="waterfall0002" x="0" y="40" width="512" height="40" frameX="0" frameY="-112" frameWidth="512" frameHeight="256" />
+	<SubTexture name="waterfall0003" x="512" y="40" width="512" height="40" frameX="0" frameY="-112" frameWidth="512" frameHeight="256" />
+</TextureAtlas>

@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character x="0" icon="nyanbf" camx="25" y="350" isGF="false" color="#4D6DF3" isPlayer="false" gameOverChar="nyanbfdead" sprite="nyanbf">
+	<anim x="0" loop="true" y="0" fps="8" anim="nyanbf idle" name="idle"/>
+	<anim x="15" loop="false" y="34" fps="12" anim="nyanbf up" name="singUP"/>
+	<anim x="9" loop="false" y="3" fps="12" anim="nyanbf left" name="singLEFT"/>
+	<anim x="-27" loop="false" y="2" fps="12" anim="nyanbf right" name="singRIGHT"/>
+	<anim x="-19" loop="false" y="-44" fps="12" anim="nyanbf down" name="singDOWN"/>
+	<anim x="0" loop="false" y="0" fps="12" anim="left miss" name="singLEFTmiss"/>
+	<anim x="0" loop="false" y="0" fps="12" anim="down miss" name="singDOWNmiss"/>
+	<anim x="0" loop="false" y="0" fps="12" anim="up miss" name="singUPmiss"/>
+	<anim x="0" loop="false" y="0" fps="12" anim="right miss" name="singRIGHTmiss"/>
+</character>

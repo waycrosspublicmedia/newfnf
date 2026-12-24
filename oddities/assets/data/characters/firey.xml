@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="100" y="290" sprite="fireyfuck" camx="80" camy="100" icon="firey" color="#FF9B00" gameOverChar="riddlebf" isGF="false">
+	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singUP" anim="up" x="35" y="49" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left" x="110" y="9" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right" x="12" y="-2" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down" x="51" y="-4" fps="24" loop="false"/>
+</character>

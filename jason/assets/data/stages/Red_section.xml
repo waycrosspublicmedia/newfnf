@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/evil/" name="Red_section">
+	<high-memory>
+		<sprite antialiasing="false" x="836.567408863856" sprite="red_sectionback" y="470.569167485919" type="none" scale="1.87142438423318" name="back"/>
+	</high-memory>
+	<girlfriend x="1407.68620070283" y="741.266897027084"/>
+	<boyfriend x="2679.94896409782" y="903.332153953144"/>
+	<high-memory>
+		<sprite x="843.374453553572" y="474.33109823304" type="none" name="shadows" antialiasing="false" sprite="red_sectionshadows" scalex="1.88817493905205" skewx="-0.161624406504661" scaley="1.89827224253816"/>
+	</high-memory>
+	<dad x="412.889444460076" y="526.84905302016"/>
+</stage>

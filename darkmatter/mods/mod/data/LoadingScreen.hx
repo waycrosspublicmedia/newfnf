@@ -1,0 +1,1 @@
+function update() FlxG.camera.shake(0.003,0.1);

@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="25" y="200" sprite="pixel_carlos" scale="1.5" antialiasing="false" flipX="true" camx="100" camy="60" isPlayer="true" color="#000000" centercam="true" defFps="8">
+	<anim name="idle" anim="pixel_carlos Idle"/>
+	<anim name="singDOWN" anim="pixel_carlos Down" y="-0.29"/>
+	<anim name="singRIGHT" anim="pixel_carlos Right" x="-0.14" y="-0.29"/>
+	<anim name="singLEFT" anim="pixel_carlos Left"/>
+	<anim name="singUP" anim="pixel_carlos Up"/>
+</character>

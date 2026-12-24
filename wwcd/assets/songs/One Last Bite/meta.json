@@ -1,0 +1,19 @@
+{
+	"customValues": {
+		"chart": "BoruIDK",
+		"composer": "Brayfruit",
+		"songType": "Main"
+	},
+	"color": "#3C59FF",
+	"opponentModeAllowed": false,
+	"icon": "face",
+	"difficulties": [
+		"Hard"
+	],
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "One Last Bite",
+	"beatsPerMeasure": 4,
+	"needsVoices": true,
+	"bpm": 145
+}

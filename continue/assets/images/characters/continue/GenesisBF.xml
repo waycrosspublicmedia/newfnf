@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="GenesisBF.png">
+<SubTexture name="GenesisBF idle0000" x="244" y="0" width="54" height="47" frameX="-6" frameY="-13" frameWidth="47" frameHeight="48" />
+<SubTexture name="GenesisBF idle0001" x="50" y="155" width="51" height="49" frameX="-9" frameY="-11" frameWidth="47" frameHeight="48" />
+<SubTexture name="GenesisBF idle0002" x="49" y="104" width="48" height="50" frameX="-11" frameY="-10" frameWidth="47" frameHeight="48" />
+<SubTexture name="GenesisBF idle0003" x="97" y="104" width="48" height="50" frameX="-11" frameY="-10" frameWidth="47" frameHeight="48" />
+<SubTexture name="GenesisBF down0000" x="244" y="47" width="48" height="46" frameX="-8" frameY="-14" frameWidth="47" frameHeight="48" />
+<SubTexture name="GenesisBF down0001" x="101" y="155" width="47" height="48" frameX="-10" frameY="-12" frameWidth="47" frameHeight="48" />
+<SubTexture name="GenesisBF right0000" x="97" y="0" width="52" height="51" frameX="-12" frameY="-9" frameWidth="47" frameHeight="48" />
+<SubTexture name="GenesisBF right0001" x="194" y="0" width="50" height="50" frameX="-12" frameY="-10" frameWidth="47" frameHeight="48" />
+<SubTexture name="GenesisBF up0000" x="0" y="0" width="48" height="53" frameX="-12" frameY="-7" frameWidth="47" frameHeight="48" />
+<SubTexture name="GenesisBF up0001" x="0" y="53" width="49" height="51" frameX="-11" frameY="-9" frameWidth="47" frameHeight="48" />
+<SubTexture name="GenesisBF DEATH0000" x="48" y="0" width="49" height="52" frameX="-12" frameY="-8" frameWidth="47" frameHeight="48" />
+<SubTexture name="GenesisBF DEATH0001" x="49" y="53" width="48" height="51" frameX="-12" frameY="-9" frameWidth="47" frameHeight="48" />
+<SubTexture name="GenesisBF DEATH0002" x="97" y="53" width="46" height="51" frameX="-12" frameY="-9" frameWidth="47" frameHeight="48" />
+<SubTexture name="GenesisBF DEATH0003" x="149" y="0" width="45" height="51" frameX="-12" frameY="-9" frameWidth="47" frameHeight="48" />
+<SubTexture name="GenesisBF left0000" x="194" y="50" width="46" height="50" frameX="-7" frameY="-10" frameWidth="47" frameHeight="48" />
+<SubTexture name="GenesisBF left0001" x="194" y="100" width="46" height="50" frameX="-10" frameY="-10" frameWidth="47" frameHeight="48" />
+<SubTexture name="GenesisBF downmiss0000" x="148" y="155" width="47" height="48" frameX="-10" frameY="-12" frameWidth="47" frameHeight="48" />
+<SubTexture name="GenesisBF leftmiss0000" x="145" y="104" width="46" height="50" frameX="-10" frameY="-10" frameWidth="47" frameHeight="48" />
+<SubTexture name="GenesisBF missright0000" x="0" y="155" width="50" height="50" frameX="-12" frameY="-10" frameWidth="47" frameHeight="48" />
+<SubTexture name="GenesisBF upmiss0000" x="0" y="104" width="49" height="51" frameX="-11" frameY="-9" frameWidth="47" frameHeight="48" />
+</TextureAtlas>

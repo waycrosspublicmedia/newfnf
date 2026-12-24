@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="600" y="600" sprite="monster pixel" scale="15" antialiasing="false" camx="-900" camy="-500" centercam="true" color="#000000" defFps="6">
+	<anim name="idle" anim="ScaryPixel Idle" loop="true"/>
+	<anim name="singDOWN" anim="ScaryPixel Down" x="1.6" y="-8.2"/>
+	<anim name="singRIGHT" anim="ScaryPixel Right" x="-8.2" y="-1"/>
+	<anim name="singLEFT" anim="ScaryPixel Left" x="4" y="1"/>
+	<anim name="singUP" anim="ScaryPixel Up" x="1.8" y="8.6"/>
+</character>

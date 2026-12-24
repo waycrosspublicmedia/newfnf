@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="ScaryPixel.png">
+<SubTexture name="ScaryPixel Idle0000" x="152" y="0" width="83" height="91" frameX="-4" frameY="-7" frameWidth="100" frameHeight="100" />
+<SubTexture name="ScaryPixel Idle0001" x="78" y="189" width="75" height="84" frameX="-8" frameY="-8" frameWidth="100" frameHeight="100" />
+<SubTexture name="ScaryPixel Idle0002" x="156" y="100" width="69" height="86" frameX="-9" frameY="-8" frameWidth="100" frameHeight="100" />
+<SubTexture name="ScaryPixel Idle0003" x="235" y="0" width="72" height="85" frameX="-8" frameY="-8" frameWidth="100" frameHeight="100" />
+<SubTexture name="ScaryPixel Left0000" x="82" y="0" width="70" height="93" frameX="-3" frameY="-3" frameWidth="100" frameHeight="100" />
+<SubTexture name="ScaryPixel Left0001" x="0" y="100" width="74" height="89" frameX="-4" frameY="-8" frameWidth="100" frameHeight="100" />
+<SubTexture name="ScaryPixel Up0000" x="0" y="0" width="82" height="100" frameX="-6" frameY="0" frameWidth="100" frameHeight="100" />
+<SubTexture name="ScaryPixel Up0001" x="74" y="100" width="82" height="88" frameX="-6" frameY="-7" frameWidth="100" frameHeight="100" />
+<SubTexture name="ScaryPixel Right0000" x="153" y="189" width="82" height="76" frameX="-9" frameY="-16" frameWidth="100" frameHeight="100" />
+<SubTexture name="ScaryPixel Right0001" x="0" y="189" width="78" height="85" frameX="-9" frameY="-10" frameWidth="100" frameHeight="100" />
+<SubTexture name="ScaryPixel Down0000" x="0" y="274" width="77" height="67" frameX="-11" frameY="-27" frameWidth="100" frameHeight="100" />
+<SubTexture name="ScaryPixel Down0001" x="307" y="0" width="74" height="73" frameX="-12" frameY="-19" frameWidth="100" frameHeight="100" />
+</TextureAtlas>

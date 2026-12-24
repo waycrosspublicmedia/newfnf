@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="0" icon="nyan" camx="25" y="350" isGF="false" color="#9C9C9C" isPlayer="false" gameOverChar="riddlebf" sprite="nyan">
+	<anim x="0" loop="true" y="0" fps="12" anim="nyan idle" name="idle"/>
+	<anim x="25" loop="false" y="9" fps="12" anim="nyan up" name="singUP"/>
+	<anim x="9" loop="false" y="3" fps="12" anim="nyan left" name="singLEFT"/>
+	<anim x="-2" loop="false" y="12" fps="12" anim="nyan right" name="singRIGHT"/>
+	<anim x="-19" loop="false" y="-9" fps="12" anim="nyan down" name="singDOWN"/>
+</character>

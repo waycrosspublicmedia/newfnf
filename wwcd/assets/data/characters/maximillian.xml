@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="-350" y="-300" sprite="bonus/jax" camx="-200" icon="dad" color="#000000" holdTime="6.1">
+	<anim name="idle" anim="jax idle" fps="6" loop="true"/>
+	<anim name="singDOWN" anim="jax singDOWN" fps="7"/>
+	<anim name="singRIGHT" anim="jax singRIGHT" fps="7"/>
+	<anim name="singLEFT" anim="jax singLEFT" fps="7"/>
+	<anim name="singUP" anim="jax singUP" fps="7"/>
+</character>

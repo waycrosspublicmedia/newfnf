@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="scarytest" centercam="true" icon="Kade" color="#000000">
+	<anim name="idle" anim="idle"/>
+	<anim name="singDOWN" anim=""/>
+	<anim name="singRIGHT" anim=""/>
+	<anim name="singLEFT" anim=""/>
+	<anim name="singUP" anim=""/>
+</character>

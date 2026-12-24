@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character y="-300" sprite="sanic" scale="0.7" camx="25" icon="sanic" color="#3C35FF" gameOverChar="riddlebf" isGF="false">
+	<anim name="idle" anim="sanic idle" x="0" y="0" fps="20" loop="false"/>
+	<anim name="singUP" anim="sanic up" x="-15" y="29" fps="20" loop="false"/>
+	<anim name="singLEFT" anim="sanic left" x="53" y="16" fps="20" loop="false"/>
+	<anim name="singRIGHT" anim="sanic right" x="-299" y="9" fps="20" loop="false"/>
+	<anim name="singDOWN" anim="sanic down" x="-44" y="21" fps="20" loop="false"/>
+</character>

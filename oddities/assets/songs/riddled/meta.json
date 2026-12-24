@@ -1,0 +1,17 @@
+{
+	"opponentModeAllowed": false,
+	"icon": "phil",
+	"difficulties": [
+		"HARD"
+	],
+	"parsedColor": -13936346,
+	"customValues": {},
+	"color": "#2B5926",
+	"name": "riddled",
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "riddled",
+	"beatsPerMeasure": 4,
+	"needsVoices": true,
+	"bpm": 120
+}

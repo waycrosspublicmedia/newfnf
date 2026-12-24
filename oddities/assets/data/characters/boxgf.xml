@@ -1,0 +1,5 @@
+<!DOCTYPE codename-engine-character>
+<character x="100" sprite="boxgf" icon="gf" isGF="true">
+	<anim name="danceLeft" anim="idle" x="0" y="0" fps="24" loop="false"/>
+	<anim name="danceRight" anim="idle" x="0" y="0" fps="24" loop="false"/>
+</character>

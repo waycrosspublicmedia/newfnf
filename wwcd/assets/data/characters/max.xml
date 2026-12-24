@@ -1,0 +1,16 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="OLB/Max" camx="-50" icon="maxph" color="#ED1C24" holdTime="6.1">
+	<anim name="idle" anim="!MAX_IDLE"/>
+	<anim name="singUP" anim="!MAX_UP" x="-89" y="50"/>
+	<anim name="singRIGHT" anim="!MAX_RIGHT" x="-115" y="8"/>
+	<anim name="singLEFT" anim="!MAX_LEFT" x="94" y="-9"/>
+	<anim name="singDOWN" anim="!MAX_DOWN" x="-22" y="-134"/>
+	<anim name="laugh" anim="!MAX_LAUGH" x="7" y="17" fps="28"/>
+	<anim name="saw" anim="!MAX_SAW" x="86" y="150"/>
+	<anim name="idle-alt" anim="!MAXMAD_IDLE"/>
+	<anim name="singUP-alt" anim="!MAXMAD_UP" x="-89" y="50"/>
+	<anim name="singRIGHT-alt" anim="!MAXMAD_RIGHT" x="-116" y="8"/>
+	<anim name="singLEFT-alt" anim="!MAX_LEFT" x="94" y="-9"/>
+	<anim name="singDOWN-alt" anim="!MAXMAD_DOWN" x="-22" y="-134"/>
+	<anim name="laugh-alt" anim="!MAXMAD_LAUGH" y="-4" fps="30"/>
+</character>

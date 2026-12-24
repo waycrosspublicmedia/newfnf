@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="0" icon="phil" camx="25" y="350" isGF="false" color="#2B5626" isPlayer="false" gameOverChar="riddlebf" sprite="riddlemcgriddle">
+	<anim x="0" loop="false" y="0" fps="24" anim="idle" name="idle"/>
+	<anim x="15" loop="false" y="34" fps="24" anim="up" name="singUP"/>
+	<anim x="9" loop="false" y="3" fps="24" anim="left" name="singLEFT"/>
+	<anim x="-27" loop="false" y="2" fps="24" anim="right" name="singRIGHT"/>
+	<anim x="-19" loop="false" y="-44" fps="24" anim="down" name="singDOWN"/>
+</character>

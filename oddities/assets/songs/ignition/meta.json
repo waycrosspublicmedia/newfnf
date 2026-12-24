@@ -1,0 +1,17 @@
+{
+	"opponentModeAllowed": false,
+	"icon": "firey",
+	"difficulties": [
+		"hard"
+	],
+	"parsedColor": -12544,
+	"customValues": {},
+	"color": "#FFCF00",
+	"name": "ignition",
+	"coopAllowed": false,
+	"stepsPerBeat": 3,
+	"displayName": "ignition",
+	"beatsPerMeasure": 4,
+	"needsVoices": true,
+	"bpm": 106
+}

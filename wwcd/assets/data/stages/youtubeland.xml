@@ -1,0 +1,17 @@
+<!DOCTYPE codename-engine-stage>
+<stage startCamPosX="500" startCamPosY="500" folder="stages/youtubeland/" zoom="0.5" name="youtubeland">
+	<girlfriend scroll="1"/>
+	<sprite x="-1382" scroll="0.3" sprite="Sky" y="-813" type="none" name="Sky"/>
+	<sprite x="-1302" scroll="0.5" sprite="Clouds" y="-657" type="none" name="Clouds"/>
+	<sprite x="-938" scroll="0.75" sprite="CityLeft" y="117" type="none" name="CityLeft"/>
+	<sprite x="1492" scroll="0.75" sprite="CityRight" y="32" type="none" name="CityRight"/>
+	<sprite scrolly="0.95" x="-1198" sprite="Floor" y="-796" type="none" name="Road"/>
+	<sprite x="-1198" sprite="BuildShit" y="-789" type="none" name="Buildings"/>
+	<sprite x="109" sprite="Shadow" y="705" type="none" scalex="1.2" angle="3.4" scaley="0.46" name="maxshadow"/>
+	<sprite x="876" sprite="Shadow" y="735" type="none" angle="-3.96" scaley="0.29" name="nugshadow"/>
+	<sprite x="-935.188982111647" sprite="MDP" y="-384.809971600107" type="none" scale="0.75" name="MDP"/>
+	<dad scale="0.95" scrolly="1.05" x="15" y="196"/>
+	<boyfriend scale="0.95" scrolly="1.05" x="821" y="242"/>
+	<sprite x="-1132" scroll="1.3" sprite="Stupid_Fuck" y="-642" type="none" name="TreeRight"/>
+	<sprite x="-1397" scroll="1.3" sprite="LoveStick" y="-704" type="none" name="TreeLeft"/>
+</stage>

@@ -1,0 +1,22 @@
+{
+	"songs": [
+		["mid-summer", "gf", [165, 0, 77]],
+		["lost-in-speculation", "gf", [165, 0, 77]]		
+	],
+
+	"weekCharacters": [
+		"",
+		"bf",
+		"gf"
+	],
+	"weekBackground": "stage",
+
+	"storyName": "",
+	"difficulties": "normal",
+	"weekBefore": "tutorial",
+	"weekName": "Tutorial",
+	"startUnlocked": true,
+
+	"hideStoryMode": false,
+	"hideFreeplay": false
+}

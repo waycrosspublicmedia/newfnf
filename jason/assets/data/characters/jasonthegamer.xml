@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-character>
+<character y="150" sprite="jasonthegamernew" scale="0.8" antialiasing="false" camy="60" centercam="true" icon="jasonthegamer" color="#FF0000" holdTime="1.8">
+	<anim name="idle" anim="I" y="1"/>
+	<anim name="singDOWN" anim="D" x="4.75" y="-13"/>
+	<anim name="singRIGHT" anim="R" x="19.75" y="4.25"/>
+	<anim name="singLEFT" anim="L" x="10.75" y="3.25"/>
+	<anim name="singUP" anim="U" x="50" y="40.75"/>
+	<anim name="transform" anim="transform" x="-2.5" y="5" fps="18"/>
+	<anim name="grabmic" anim="grabmic" x="-2.5" y="462.5" fps="12"/>
+</character>

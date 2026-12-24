@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TextureAtlas imagePath="sonicwait.png">
+	<SubTexture name="idle0000" x="0" y="0" width="48" height="28" frameX="0" frameY="-3" frameWidth="48" frameHeight="32" />
+	<SubTexture name="idle0001" x="48" y="0" width="48" height="28" frameX="0" frameY="-3" frameWidth="48" frameHeight="32" />
+	<SubTexture name="idle0002" x="0" y="28" width="48" height="28" frameX="0" frameY="-3" frameWidth="48" frameHeight="32" />
+	<SubTexture name="idle0003" x="0" y="28" width="48" height="28" frameX="0" frameY="-3" frameWidth="48" frameHeight="32" />
+	<SubTexture name="idle0004" x="0" y="28" width="48" height="28" frameX="0" frameY="-3" frameWidth="48" frameHeight="32" />
+</TextureAtlas>

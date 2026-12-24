@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="bg.png">
+	<!-- Created with Adobe Animate version 22.0.5.191 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="bg instance 10000" x="12" y="12" width="1281" height="720"/>
+	<SubTexture name="bg instance 10001" x="12" y="12" width="1281" height="720"/>
+	<SubTexture name="bg instance 10002" x="12" y="744" width="1281" height="720"/>
+	<SubTexture name="bg instance 10003" x="12" y="744" width="1281" height="720"/>
+</TextureAtlas>

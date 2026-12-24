@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="menuNugs.png">
+<SubTexture name="story1" x="0" y="0" width="287" height="256" frameX="-47" frameY="-66" frameWidth="1280" frameHeight="780" />
+<SubTexture name="story2" x="287" y="0" width="287" height="256" frameX="-47" frameY="-66" frameWidth="1280" frameHeight="780" />
+<SubTexture name="story3" x="0" y="256" width="281" height="248" frameX="-50" frameY="-75" frameWidth="1280" frameHeight="780" />
+<SubTexture name="bonus1" x="281" y="256" width="237" height="241" frameX="-192" frameY="-243" frameWidth="1280" frameHeight="780" />
+<SubTexture name="bonus2" x="574" y="0" width="237" height="241" frameX="-192" frameY="-243" frameWidth="1280" frameHeight="780" />
+<SubTexture name="bonus3" x="574" y="241" width="207" height="234" frameX="-223" frameY="-250" frameWidth="1280" frameHeight="780" />
+<SubTexture name="settings1" x="513" y="504" width="237" height="219" frameX="-10" frameY="-416" frameWidth="1280" frameHeight="780" />
+<SubTexture name="settings2" x="811" y="0" width="237" height="219" frameX="-10" frameY="-416" frameWidth="1280" frameHeight="780" />
+<SubTexture name="settings3" x="811" y="219" width="215" height="218" frameX="-11" frameY="-417" frameWidth="1280" frameHeight="780" />
+<SubTexture name="credits1" x="0" y="504" width="175" height="232" frameX="-254" frameY="-502" frameWidth="1280" frameHeight="780" />
+<SubTexture name="credits2" x="175" y="504" width="175" height="232" frameX="-254" frameY="-502" frameWidth="1280" frameHeight="780" />
+<SubTexture name="credits3" x="350" y="504" width="163" height="232" frameX="-255" frameY="-500" frameWidth="1280" frameHeight="780" />
+</TextureAtlas>
