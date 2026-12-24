@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="domarinoroto.png">
+	<!-- Created with Adobe Animate version 24.0.0.305 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="down0000" x="0" y="0" width="266" height="274" frameX="0" frameY="-6" frameWidth="266" frameHeight="281"/>
+	<SubTexture name="down0001" x="0" y="0" width="266" height="274" frameX="0" frameY="-6" frameWidth="266" frameHeight="281"/>
+	<SubTexture name="down0002" x="266" y="0" width="261" height="281" frameX="-2" frameY="0" frameWidth="266" frameHeight="281"/>
+	<SubTexture name="down0003" x="266" y="0" width="261" height="281" frameX="-2" frameY="0" frameWidth="266" frameHeight="281"/>
+	<SubTexture name="elpepe0000" x="527" y="0" width="329" height="343"/>
+	<SubTexture name="grasengan0000" x="856" y="0" width="496" height="574" frameX="0" frameY="-24" frameWidth="549" frameHeight="598"/>
+	<SubTexture name="grasengan0001" x="1352" y="0" width="494" height="559" frameX="-5" frameY="-38" frameWidth="549" frameHeight="598"/>
+	<SubTexture name="grasengan0002" x="0" y="574" width="489" height="545" frameX="-5" frameY="-51" frameWidth="549" frameHeight="598"/>
+	<SubTexture name="grasengan0003" x="489" y="574" width="549" height="440" frameX="0" frameY="-158" frameWidth="549" frameHeight="598"/>
+	<SubTexture name="grasengan0004" x="1038" y="574" width="496" height="459" frameX="-5" frameY="-138" frameWidth="549" frameHeight="598"/>
+	<SubTexture name="grasengan0005" x="1534" y="574" width="505" height="465" frameX="-5" frameY="-131" frameWidth="549" frameHeight="598"/>
+	<SubTexture name="grasengan0006" x="0" y="1119" width="496" height="462" frameX="0" frameY="-136" frameWidth="549" frameHeight="598"/>
+	<SubTexture name="grasengan0007" x="1038" y="574" width="496" height="459" frameX="-5" frameY="-138" frameWidth="549" frameHeight="598"/>
+	<SubTexture name="grasengan0008" x="1534" y="574" width="505" height="465" frameX="-5" frameY="-131" frameWidth="549" frameHeight="598"/>
+	<SubTexture name="grasengan0009" x="0" y="1119" width="496" height="462" frameX="0" frameY="-136" frameWidth="549" frameHeight="598"/>
+	<SubTexture name="grasengan0010" x="1038" y="574" width="496" height="459" frameX="-5" frameY="-138" frameWidth="549" frameHeight="598"/>
+	<SubTexture name="grasengan0011" x="1534" y="574" width="505" height="465" frameX="-5" frameY="-131" frameWidth="549" frameHeight="598"/>
+	<SubTexture name="grasengan0012" x="0" y="1119" width="496" height="462" frameX="0" frameY="-136" frameWidth="549" frameHeight="598"/>
+	<SubTexture name="grasengan0013" x="1038" y="574" width="496" height="459" frameX="-5" frameY="-138" frameWidth="549" frameHeight="598"/>
+	<SubTexture name="grasengan0014" x="1534" y="574" width="505" height="465" frameX="-5" frameY="-131" frameWidth="549" frameHeight="598"/>
+	<SubTexture name="grasengan0015" x="0" y="1119" width="496" height="462" frameX="0" frameY="-136" frameWidth="549" frameHeight="598"/>
+	<SubTexture name="grasengan0016" x="496" y="1119" width="494" height="597" frameX="-5" frameY="0" frameWidth="549" frameHeight="598"/>
+	<SubTexture name="grasengan0017" x="990" y="1119" width="489" height="592" frameX="-5" frameY="-4" frameWidth="549" frameHeight="598"/>
+	<SubTexture name="grasengan0018" x="990" y="1119" width="489" height="592" frameX="-5" frameY="-4" frameWidth="549" frameHeight="598"/>
+	<SubTexture name="grasengan0019" x="990" y="1119" width="489" height="592" frameX="-5" frameY="-4" frameWidth="549" frameHeight="598"/>
+	<SubTexture name="grasengan0020" x="990" y="1119" width="489" height="592" frameX="-5" frameY="-4" frameWidth="549" frameHeight="598"/>
+	<SubTexture name="grasengan0021" x="990" y="1119" width="489" height="592" frameX="-5" frameY="-4" frameWidth="549" frameHeight="598"/>
+	<SubTexture name="grasengan0022" x="990" y="1119" width="489" height="592" frameX="-5" frameY="-4" frameWidth="549" frameHeight="598"/>
+	<SubTexture name="grasengan0023" x="990" y="1119" width="489" height="592" frameX="-5" frameY="-4" frameWidth="549" frameHeight="598"/>
+	<SubTexture name="grasengan0024" x="990" y="1119" width="489" height="592" frameX="-5" frameY="-4" frameWidth="549" frameHeight="598"/>
+	<SubTexture name="idle0000" x="1479" y="1119" width="251" height="294" frameX="0" frameY="-2" frameWidth="252" frameHeight="296"/>
+	<SubTexture name="idle0001" x="1479" y="1119" width="251" height="294" frameX="0" frameY="-2" frameWidth="252" frameHeight="296"/>
+	<SubTexture name="idle0002" x="1479" y="1119" width="251" height="294" frameX="0" frameY="-2" frameWidth="252" frameHeight="296"/>
+	<SubTexture name="idle0003" x="1479" y="1119" width="251" height="294" frameX="0" frameY="-2" frameWidth="252" frameHeight="296"/>
+	<SubTexture name="idle0004" x="1479" y="1119" width="251" height="294" frameX="0" frameY="-2" frameWidth="252" frameHeight="296"/>
+	<SubTexture name="idle0005" x="1730" y="1119" width="251" height="296" frameX="-1" frameY="0" frameWidth="252" frameHeight="296"/>
+	<SubTexture name="idle0006" x="1730" y="1119" width="251" height="296" frameX="-1" frameY="0" frameWidth="252" frameHeight="296"/>
+	<SubTexture name="idle0007" x="1730" y="1119" width="251" height="296" frameX="-1" frameY="0" frameWidth="252" frameHeight="296"/>
+	<SubTexture name="idle0008" x="1730" y="1119" width="251" height="296" frameX="-1" frameY="0" frameWidth="252" frameHeight="296"/>
+	<SubTexture name="idle0009" x="1730" y="1119" width="251" height="296" frameX="-1" frameY="0" frameWidth="252" frameHeight="296"/>
+	<SubTexture name="left0000" x="0" y="1716" width="302" height="295" frameX="0" frameY="0" frameWidth="305" frameHeight="295"/>
+	<SubTexture name="left0001" x="0" y="1716" width="302" height="295" frameX="0" frameY="0" frameWidth="305" frameHeight="295"/>
+	<SubTexture name="left0002" x="302" y="1716" width="292" height="292" frameX="-13" frameY="-1" frameWidth="305" frameHeight="295"/>
+	<SubTexture name="left0003" x="302" y="1716" width="292" height="292" frameX="-13" frameY="-1" frameWidth="305" frameHeight="295"/>
+	<SubTexture name="right0000" x="594" y="1716" width="278" height="300"/>
+	<SubTexture name="right0001" x="594" y="1716" width="278" height="300"/>
+	<SubTexture name="right0002" x="872" y="1716" width="276" height="298" frameX="0" frameY="-2" frameWidth="278" frameHeight="300"/>
+	<SubTexture name="right0003" x="872" y="1716" width="276" height="298" frameX="0" frameY="-2" frameWidth="278" frameHeight="300"/>
+	<SubTexture name="up0000" x="1148" y="1716" width="258" height="326" frameX="0" frameY="0" frameWidth="260" frameHeight="326"/>
+	<SubTexture name="up0001" x="1148" y="1716" width="258" height="326" frameX="0" frameY="0" frameWidth="260" frameHeight="326"/>
+	<SubTexture name="up0002" x="1406" y="1716" width="257" height="318" frameX="-3" frameY="-8" frameWidth="260" frameHeight="326"/>
+	<SubTexture name="up0003" x="1406" y="1716" width="257" height="318" frameX="-3" frameY="-8" frameWidth="260" frameHeight="326"/>
+</TextureAtlas>

@@ -1,0 +1,124 @@
+import flixel.tweens.FlxEase;
+import flixel.tweens.FlxTween;
+import flixel.FlxSprite;
+import flixel.text.FlxText;
+import flixel.math.FlxPoint;
+import freeplay.ScrollingText.ScrollingTextInfo;
+import flixel.addons.display.FlxBackdrop;
+import flixel.group.FlxSpriteGroup;
+import config.Config;
+import flixel.util.FlxTimer;
+import flixel.FlxG;
+import sys.FileSystem;
+import flixel.sound.FlxSound;
+import freeplay.ScrollingText;
+import openfl.display.BlendMode;
+
+class VinylGirlFreeplay extends DJCharacter
+{
+
+	var cardFlash:FlxSprite;
+	var cardGlow:FlxSprite;
+	var scrollBack:FlxBackdrop;
+
+	override function setup():Void{
+		listSuffix = "vinylGirl";
+		idleCount = 0;
+		//canPlayIdleAfter = ["idle1start", "idle2end", "cheerWin", "cheerLose"];
+
+		freeplaySkin = "vinyl";
+		freeplayStickers = ["vinylGirl", "stereo8", "beat", "mezzo", "kai", "piano", "roze", "ellie"];
+
+		//setPosition(0, 0);
+		loadAtlas(Paths.getTextureAtlas("menu/freeplay/dj/vinyl"));
+
+		addAnimationByLabel('idle', "Idle", 24, false);
+		addAnimationByLabel('intro', "Intro", 24);
+		addAnimationByLabel('confirm', "Confirm", 24, false);
+
+		animationEndCallback = function(name) {
+			switch(name){
+				case "intro":
+					introFinish();
+					skipNextIdle = true;
+					playAnim("idle", true);
+			}
+		}
+
+		freeplaySong = "hifiBootleg";
+		freeplaySongBpm = 122;
+		freeplaySongVolume = 1;
+
+		super.setup();
+		setupCard();
+	}
+
+	/*override function buttonPress():Void{
+		super.buttonPress();
+		if(curAnim == "idle2loop"){
+			playAnim("idle2end", true);
+			if(sound.playing){ sound.fadeOut(1, 0, function(t){ sound.stop(); }); }
+			FlxG.sound.music.fadeIn(1, FlxG.sound.music.volume, 1);
+		}
+	}*/
+
+	override function beat(curBeat:Int):Void{
+		super.beat(curBeat);
+		if(FlxG.sound.music.playing && curBeat % 2 == 0){
+			FlxTween.cancelTweensOf(cardGlow);
+			cardGlow.alpha = 1;
+			FlxTween.tween(cardGlow, {alpha: 0}, 1, {ease: FlxEase.quadOut});
+		}
+	}
+
+	override function playCheer(_lostSong:Bool):Void{
+		playAnim("idle", true);
+		/*var lostSong:Bool = _lostSong; //IDK why I have to do this but I do.
+		new FlxTimer().start(1.3, function(t):Void{
+			if(!lostSong && curAnim == "cheerHold"){
+				playAnim("cheerWin", true);
+			}
+			else if(curAnim == "cheerHold"){
+				playAnim("cheerLose", true);
+			}
+		});*/
+	}
+
+	override function toCharacterSelect() {
+		playAnim("confirm", true);
+	}
+
+	override function backingCardStart():Void{
+		FlxTween.cancelTweensOf(cardFlash);
+		cardFlash.alpha = 1;
+		FlxTween.tween(cardFlash, {alpha: 0}, 1, {ease: FlxEase.quadOut});
+	}
+
+	override function backingCardSelect():Void{
+		FlxTween.cancelTweensOf(cardFlash);
+		cardFlash.alpha = 1;
+		FlxTween.tween(cardFlash, {alpha: 0}, 1, {ease: FlxEase.quadOut});
+	}
+
+	function setupCard():Void{
+		scrollBack = new FlxBackdrop(Paths.image('menu/freeplay/bgs/vinyl/scroll'), ScriptingUtil.axisX);
+		//scrollBack.setPosition(0, 0);
+		scrollBack.flipX = true;
+		scrollBack.velocity.x = -70;
+		scrollBack.antialiasing = true;
+		backingCard.add(scrollBack);
+
+		cardGlow = new FlxSprite().loadGraphic(Paths.image("menu/freeplay/bgs/pico/glow"));
+		cardGlow.antialiasing = true;
+		cardGlow.color = 0xFF7D49E5;
+		cardGlow.blend = BlendMode.ADD;
+		backingCard.add(cardGlow);
+
+		cardFlash = Utils.makeColoredSprite(528, 720, 0xFFF4A3FF);
+		cardFlash.antialiasing = true;
+		cardFlash.blend = BlendMode.ADD;
+		cardFlash.alpha = 0;
+		backingCard.add(cardFlash);
+	}
+
+}

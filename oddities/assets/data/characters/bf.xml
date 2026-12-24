@@ -1,0 +1,13 @@
+<!DOCTYPE codename-engine-character>
+<character y="100" sprite="Oddities BF" flipX="true" camx="25" isPlayer="true" icon="bf" color="#2E59ED" gameOverChar="deadoddities" isGF="false">
+	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singUP" anim="up" x="-17" y="63" fps="24" loop="false" indices="0,1,2,3,4,5,6,7,8,9,10,11,12,13"/>
+	<anim name="singLEFT" anim="left" x="165" y="-10" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right" x="-27" y="-91" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down" x="72" y="-107" fps="24" loop="false" indices="0,1,2,3,4,5,6,7,8,9,10,11,12,13"/>
+	<anim name="singLEFTmiss" anim="mis left" x="165" y="-10" fps="24" loop="false"/>
+	<anim name="singRIGHTmiss" anim="miss right" x="-27" y="-91" fps="24" loop="false"/>
+	<anim name="singUPmiss" anim="miss up" x="-17" y="63" fps="24" loop="false"/>
+	<anim name="singDOWNmiss" anim="miss down" x="72" y="-107" fps="24" loop="false"/>
+	<anim name="dodge" anim="dodge" x="-10" y="30" fps="24" loop="false"/>
+</character>

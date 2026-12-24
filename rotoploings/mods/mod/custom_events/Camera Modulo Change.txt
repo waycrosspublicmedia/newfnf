@@ -1,0 +1,4 @@
+Cambia cada cuantos beats tiene q hacer zoom y asi .-.xd
+
+value 1: Beats
+value 2: Intensity

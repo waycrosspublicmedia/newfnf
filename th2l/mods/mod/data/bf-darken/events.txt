@@ -1,0 +1,4776 @@
+{
+	"player1": "gf",
+	"gfVersion": "gf",
+	"notes": [
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 150
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 156
+		}
+	],
+	"events": [
+		[
+			0,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			187.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			562.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			656.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			843.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			937.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			1125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			1312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			1406.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			1500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			1687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			1875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			2062.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			2156.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			2250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			2343.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			2437.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			2625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			2812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			2906.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			3000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			3187.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			3375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			3562.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			3656.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			3750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			3843.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			3937.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			4125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			4312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			4406.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			4500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			4687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			4781.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			4875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			5062.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			5156.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			5250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			5437.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			5531.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			5625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			5812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			5906.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			6000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			6187.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			6375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			6562.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			6656.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			6750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			6843.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			6937.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			7125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			7312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			7406.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			7500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			7687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			7875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			8062.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			8156.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			8250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			8343.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			8437.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			8625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			8812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			8906.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			9000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			9187.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			9375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			9562.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			9656.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			9750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			9843.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			9937.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			10125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			10312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			10406.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			10500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			10687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			10781.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			10875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			11062.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			11156.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			11250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			12000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			12375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			12750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			13125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			13312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			13500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			13687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			13875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			14250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			14625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			14812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			15000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			15375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			15750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			16125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			16312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			16500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			16687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			16875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			17250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			17625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			17812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			18000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			18375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			18750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			19125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			19312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			19500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			19687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			19875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			20250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			20625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			20812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			21000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			21375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			21750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			22125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			22312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			22500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			22687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			22875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			23250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			24000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			24375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			24750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			25125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			25312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			25500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			25687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			25875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			26250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			26625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			26812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			27000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			27375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			27750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			28125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			28312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			28500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			28687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			28875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			29250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			29625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			29812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			30000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			30375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			30750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			31125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			31312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			31500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			31687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			31875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			32250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			32625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			32812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			33000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			33375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			33750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			34125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			34312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			34500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			34687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			34875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			35250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			35625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			35812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			36000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			36187.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			36375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			36562.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			37125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			37218.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			37312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			37406.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			37500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			37875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			37968.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			38062.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			38625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			38812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			38906.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			39000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			39281.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			39562.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			40125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			40218.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			40312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			40406.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			40500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			40593.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			40687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			40781.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			40875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			40968.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			41062.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			41156.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			41625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			41671.875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			41718.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			41765.625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			41812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			41859.375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			41906.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			42000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			42187.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			42375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			42562.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			43125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			43218.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			43312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			43406.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			43500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			43875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			43968.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			44062.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			44625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			44812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			44906.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			45000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			45281.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			45562.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			46125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			46218.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			46312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			46406.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			46500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			46593.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			46687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			46781.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			46875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			46968.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			47062.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			47156.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			47625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			47671.875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			47718.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			47765.625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			47812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			47859.375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			47906.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			48000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			48187.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			48375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			48562.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			49125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			49218.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			49312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			49406.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			49500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			49875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			49968.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			50062.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			50625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			50812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			50906.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			51000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			51281.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			51562.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			52125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			52218.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			52312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			52406.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			52500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			52593.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			52687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			52781.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			52875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			52968.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			53062.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			53156.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			53625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			53671.875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			53718.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			53765.625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			53812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			53859.375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			53906.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			54000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			54187.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			54375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			54562.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			55125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			55218.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			55312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			55406.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			55500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			55875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			55968.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			56062.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			56625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			56812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			56906.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			57000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			57281.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			57562.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			58125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			58218.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			58312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			58406.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			58500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			58593.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			58687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			58781.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			58875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			58968.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			59062.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			59156.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			59625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			59671.875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			59718.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			59765.625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			59812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			59859.375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			59906.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			60000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			60187.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			60375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			60562.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			60656.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			60750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			60843.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			60937.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			61125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			61312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			61406.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			61500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			61593.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			61687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			61781.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			61875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			61968.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			62062.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			62156.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			62250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			62343.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			62437.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			62531.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			62625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			62718.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			62812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			62906.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			62953.125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			63000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			63187.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			63375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			63562.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			63656.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			63750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			63843.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			63937.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			64125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			64312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			64406.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			64500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			64593.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			64687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			64781.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			64875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			64968.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			65062.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			65156.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			65250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			65343.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			65437.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			65531.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			65625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			65718.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			65812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			65906.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			65953.125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			66000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			66187.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			66375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			66562.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			66656.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			66750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			66843.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			66937.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			67125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			67312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			67406.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			67500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			67593.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			67687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			67781.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			67875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			67968.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			68062.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			68156.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			68250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			68343.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			68437.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			68531.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			68625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			68718.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			68812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			68906.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			68953.125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			69000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			69187.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			69375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			69562.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			69656.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			69750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			69843.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			69937.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			70125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			70312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			70406.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			70500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			70593.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			70687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			70781.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			70875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			70968.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			71062.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			71156.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			71250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			71343.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			71437.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			71531.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			71625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			71718.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			71812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			71906.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			71953.125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			72000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			72187.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			72375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			72562.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			72656.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			72750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			72843.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			72937.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			73125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			73312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			73406.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			73500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			73593.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			73687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			73781.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			73875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			73968.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			74062.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			74156.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			74250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			74343.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			74437.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			74531.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			74625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			74718.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			74812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			74906.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			74953.125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			75000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			75187.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			75375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			75562.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			75656.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			75750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			75843.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			75937.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			76125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			76312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			76406.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			76500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			76593.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			76687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			76781.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			76875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			76968.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			77062.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			77156.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			77250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			77343.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			77437.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			77531.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			77625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			77718.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			77812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			77906.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			77953.125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			78000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			78187.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			78375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			78562.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			78656.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			78750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			78843.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			78937.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			79125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			79312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			79406.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			79500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			79593.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			79687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			79781.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			79875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			79968.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			80062.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			80156.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			80250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			80343.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			80437.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			80531.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			80625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			80718.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			80812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			80906.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			80953.125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			81000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			81187.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			81375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			81562.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			81656.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			81750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			81843.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			81937.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			82125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			82312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			82406.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			82500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			82593.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			82687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			82781.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			82875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			82968.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			83062.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			83156.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			83250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			83343.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			83437.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			83531.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			83625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			83718.75,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			83812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			83906.25,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			83953.125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			84000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			84375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			84750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			85125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			85312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			85500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			85687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			85875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			86250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			86625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			86812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			87000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			87375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			87750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			88125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			88312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			88500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			88687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			88875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			89250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			89625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			89812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			90000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			90375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			90750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			91125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			91312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			91500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			91687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			91875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			92250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			92625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			92812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			93000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			93375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			93750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			94125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			94312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			94500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			94687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			94875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			96000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			96375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			96750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			97125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			97312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			97500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			97687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			97875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			98250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			98625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			98812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			99000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			99375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			99750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			100125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			100312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			100500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			100687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			100875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			101250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			101625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			101812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			102000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			102375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			102750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			103125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			103312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			103500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			103687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			103875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			104250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			104625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			104812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			105000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			105375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			105750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			106125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			106312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			106500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			106687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			106875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			107250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			107625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			107812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			108000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			108375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			108750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			109125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			109312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			109500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			109687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			109875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			110250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			110625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			110812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			111000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			111375,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			111750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			112125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			112312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			112500,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			112687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			112875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			113250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			113625,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			113812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			114000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			114187.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			114562.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			114750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			115125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			115312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			115687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			115875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			116250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			116437.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			116812.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			117000,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			117187.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			117562.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			117750,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			118125,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			118312.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			118687.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			118875,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			119250,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			119437.5,
+			[
+				["camBop", "", ""]
+			]
+		],
+		[
+			119812.5,
+			[
+				["camBop", "", ""]
+			]
+		]
+	],
+	"player2": "gf",
+	"song": "Darken",
+	"needsVoices": true,
+	"stage": "erazor",
+	"format": "psych_v1_convert",
+	"speed": 1.6,
+	"bpm": 160
+}

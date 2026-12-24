@@ -1,0 +1,5 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="gfhalloween" x="-80" y="-80" scale="1.05">
+	<anim name="danceLeft" anim="danceLeft" x="0" y="0" fps="24" loop="false"/>
+	<anim name="danceRight" anim="danceRight" x="" y="0" fps="24" loop="false"/>
+</character>

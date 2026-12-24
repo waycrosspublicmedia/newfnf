@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="bar.png">
+	<!-- Created with Adobe Animate version 22.0.5.191 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="menu_bar0000" x="12" y="12" width="420" height="720"/>
+	<SubTexture name="menu_bar0001" x="444" y="12" width="420" height="720"/>
+	<SubTexture name="menu_bar0002" x="876" y="12" width="420" height="720"/>
+	<SubTexture name="menu_bar0003" x="1308" y="12" width="420" height="720"/>
+	<SubTexture name="menu_bar0004" x="1740" y="12" width="420" height="720"/>
+	<SubTexture name="menu_bar0005" x="2172" y="12" width="420" height="720"/>
+	<SubTexture name="menu_bar0006" x="2604" y="12" width="420" height="720"/>
+	<SubTexture name="menu_bar0007" x="3036" y="12" width="420" height="720"/>
+	<SubTexture name="menu_bar0008" x="3468" y="12" width="420" height="720"/>
+	<SubTexture name="menu_bar0009" x="12" y="744" width="420" height="720"/>
+	<SubTexture name="menu_bar0010" x="444" y="744" width="420" height="720"/>
+	<SubTexture name="menu_bar0011" x="876" y="744" width="420" height="720"/>
+	<SubTexture name="menu_bar0012" x="1308" y="744" width="420" height="720"/>
+	<SubTexture name="menu_bar0013" x="1740" y="744" width="420" height="720"/>
+</TextureAtlas>

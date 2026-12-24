@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="LAZERWARNINGANDTRACKERS.png">
+	<!-- Created with Adobe Animate version 20.0.3.25487 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="L.LAZER ARROW instance 10000" x="2" y="2" width="54" height="44"/>
+	<SubTexture name="L.LAZER WARN instance 10000" x="60" y="2" width="128" height="120"/>
+	<SubTexture name="R.LAZER ARROW instance 10000" x="192" y="2" width="53" height="44"/>
+	<SubTexture name="R.LAZER WARN instance 10000" x="2" y="126" width="128" height="120"/>
+</TextureAtlas>

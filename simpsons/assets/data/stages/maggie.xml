@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-stage>
+<stage startCamPosY="0" startCamPosX="500" zoom="0.75">
+	<sprite x="672" name="OutsideWindow" sprite="stages/maggie/outsidewindow" y="-169"/>
+	<sprite x="-510" name="BG" sprite="stages/maggie/BG" y="-369"/>
+	<combo x="1107" y="50"/>
+	<gf x="-33" y="-63" camxoffset="259" camyoffset="250"/>
+	<dad x="211" y="506"/>
+	<bf x="821" y="151"/>
+	<sprite x="-683" name="lights" sprite="stages/maggie/lights" y="-318"/>
+</stage>

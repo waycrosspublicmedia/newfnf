@@ -1,0 +1,123 @@
+{
+	"animations": [
+		{
+			"anim": "idle",
+			"name": "punk idle 1",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singLEFT",
+			"name": "punk left 1",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				56,
+				19
+			]
+		},
+		{
+			"anim": "singDOWN",
+			"name": "punk down 1",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				7,
+				-42
+			]
+		},
+		{
+			"anim": "singUP",
+			"name": "punk up 1",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				21,
+				55
+			]
+		},
+		{
+			"anim": "singRIGHT",
+			"name": "punk right 1",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-29,
+				9
+			]
+		},
+		{
+			"anim": "singLEFTmiss",
+			"name": "punk left miss",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				65,
+				4
+			]
+		},
+		{
+			"anim": "singDOWNmiss",
+			"name": "punk down miss",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				11,
+				7
+			]
+		},
+		{
+			"anim": "singUPmiss",
+			"name": "punk up miss",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				29,
+				45
+			]
+		},
+		{
+			"anim": "singRIGHTmiss",
+			"name": "punk right miss",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-26,
+				8
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/punk",
+	"position": [
+		0,
+		-520
+	],
+	"healthicon": "punk",
+	"flip_x": true,
+	"healthbar_colors": [
+		60,
+		60,
+		80
+	],
+	"camera_position": [
+		250,
+		-120
+	],
+	"sing_duration": 4,
+	"scale": 1,
+	"vocals_file": ""
+}

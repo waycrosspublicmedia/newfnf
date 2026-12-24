@@ -1,0 +1,19 @@
+{
+  "name": "High (Vinyl Girl Mix)",
+  "artist": "Rozebud",
+  "album": "vgep1",
+  "difficulties": [
+    0,
+    0,
+    4
+  ],
+  "bfBeats": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "compatableInsts": [],
+  "mixName": "VG Mix",
+  "pauseMusic": "pause/flowstate"
+}

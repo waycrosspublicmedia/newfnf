@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="girlfriend" scale="1.2" icon="sprite-icon">
+	<anim name="danceLeft-bf" anim="left-bf0" x="0" y="0" fps="24" loop="false"/>
+	<anim name="danceRight-bf" anim="right-bf0" x="-1" y="0" fps="24" loop="false"/>
+	<anim name="turn-bf" anim="turn-bf0" x="-3" y="2" fps="24" loop="false"/>
+	<anim name="turn-opp" anim="turn-opp0" x="-3" y="2" fps="24" loop="false"/>
+	<anim name="danceLeft" anim="left-opp" x="0" y="0" fps="24" loop="false"/>
+	<anim name="danceRight" anim="right-opp" x="-3" y="2" fps="24" loop="false"/>
+</character>

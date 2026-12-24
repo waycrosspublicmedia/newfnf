@@ -1,0 +1,98 @@
+{
+	"animations": [
+		{
+			"offsets": [695, 10],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "idle bf"
+		},
+		{
+			"offsets": [789, -14],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "left bf"
+		},
+		{
+			"offsets": [642, -72],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "down bf"
+		},
+		{
+			"offsets": [686, 124],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "up bf"
+		},
+		{
+			"offsets": [570, -7],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "right bf"
+		},
+		{
+			"offsets": [694, 5],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"indices": [],
+			"name": "miss"
+		},
+		{
+			"offsets": [694, 5],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWNmiss",
+			"indices": [],
+			"name": "miss"
+		},
+		{
+			"offsets": [694, 5],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUPmiss",
+			"indices": [],
+			"name": "miss"
+		},
+		{
+			"offsets": [694, 5],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"indices": [],
+			"name": "miss"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/bf_lo",
+	"position": [0, 350],
+	"dance_every_num_beats": 2,
+	"player_camera_position": [
+		0,
+		0
+	],
+	"healthicon": "bf",
+	"swap_sing_sides": false,
+	"vslice_sustains": true,
+	"flip_x": true,
+	"healthbar_colors": [255, 255, 255],
+	"camera_position": [480, 70],
+	"player_position": [
+		0,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 1.3,
+	"_editor_isPlayer": true
+}

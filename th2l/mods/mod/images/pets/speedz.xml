@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="speedz.png">
+<SubTexture name="idle0000" x="0" y="0" width="106" height="181" frameX="-44" frameY="-17" frameWidth="200" frameHeight="200" />
+<SubTexture name="idle0001" x="106" y="0" width="106" height="181" frameX="-43" frameY="-17" frameWidth="200" frameHeight="200" />
+</TextureAtlas>

@@ -1,0 +1,19 @@
+<!DOCTYPE codename-mod-credits>
+<!-- TEMPLATE FOR CUSTOM CREDITS!!! -->
+<menu name="Come Out To Play" desc="The people behind Come Out To Play!">
+	<credit name="Monocell" desc="Director/Artist" icon="credit icon example" size="130" portrait="false"/>
+	<credit name="FunkiFanta" desc="Co-director/Coder/Charter" icon="credit icon example" size="130" portrait="false"/>
+
+	<credit name="Syrup" desc="Coder" icon="credit icon example" size="130" portrait="false"/>
+	<credit name="Vechett" desc="Coder" icon="credit icon example" size="130" portrait="false"/>
+	<credit name="Half" desc="Coder" icon="credit icon example" size="130" portrait="false"/>
+
+	<credit name="AppleJuice" desc="Ex-Coder" icon="credit icon example" size="130" portrait="false"/>
+
+	<credit name="SaGa" desc="Composer of Come Out To Play" icon="credit icon example" size="130" portrait="false"/>
+	<credit name="DingusCola" desc="Composer of Come Out To Play (MC-X Mix)" icon="credit icon example" size="130" portrait="false"/>
+
+	<credit name="KittyCass" desc="Charter" icon="credit icon example" size="130" portrait="false"/>
+	
+	<credit name="Meuzi" desc="Voice Actor of MC-X" icon="credit icon example" size="130" portrait="false"/>
+</menu>

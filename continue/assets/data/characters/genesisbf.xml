@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character x="-70" icon="genesisbf" y="580" isGF="false" scale="8" flipX="true" isPlayer="true" antialiasing="false" gameOverChar="genesisbfdead" holdTime="6.1" sprite="continue/GenesisBF" camy="-110">
+	<anim x="0" loop="false" y="0" fps="8" anim="GenesisBF idle" name="idle"/>
+	<anim x="0" loop="false" y="0" fps="11" anim="GenesisBF left" indices="0,1" name="singLEFT"/>
+	<anim x="0" loop="false" y="0" fps="12" anim="GenesisBF down" indices="0,1" name="singDOWN"/>
+	<anim x="0" loop="false" y="0" fps="12" anim="GenesisBF up" indices="0,1" name="singUP"/>
+	<anim x="0" loop="false" y="0" fps="12" anim="GenesisBF right" indices="0,1" name="singRIGHT"/>
+	<anim x="0" loop="false" y="0" fps="11" anim="GenesisBF leftmiss" name="singLEFTmiss"/>
+	<anim x="0" loop="false" y="0" fps="12" anim="GenesisBF downmiss" name="singDOWNmiss"/>
+	<anim x="0" loop="false" y="0" fps="14" anim="GenesisBF upmiss" name="singUPmiss"/>
+	<anim x="0" loop="false" y="0" fps="12" anim="GenesisBF missright" name="singRIGHTmiss"/>
+</character>

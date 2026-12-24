@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="OLB/MaxMDP" camx="-150" icon="maxph" color="#ED1C24" holdTime="6.1">
+	<anim name="idle" anim="idle 1" fps="7"/>
+	<anim name="singDOWN" anim="down 1" y="-9" fps="7"/>
+	<anim name="singRIGHT" anim="right 1" x="-7" fps="7"/>
+	<anim name="singLEFT" anim="left 1" fps="7"/>
+	<anim name="singUP" anim="up 1" x="-4" fps="7"/>
+	<anim name="singLEFT-alt" anim="leftalt 1" fps="9"/>
+</character>

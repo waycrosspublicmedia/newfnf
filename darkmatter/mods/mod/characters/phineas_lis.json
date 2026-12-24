@@ -1,0 +1,48 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-4,
+				8
+			],
+			"anim": "danceLeft",
+			"fps": 20,
+			"name": "danceLeft instance 1",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-4,
+				8
+			],
+			"anim": "danceRight",
+			"fps": 20,
+			"name": "danceRight instance 1",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/phineas_lis",
+	"position": [
+		150,
+		200
+	],
+	"healthicon": "phineas",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		50,
+		50
+	],
+	"isGF": true,
+	"camera_position": [
+		-70,
+		0
+	],
+	"sing_duration": 4.9,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

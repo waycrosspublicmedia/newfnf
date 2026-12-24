@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="rankBg.png">
+<SubTexture name="4rankBg0000" x="0" y="0" width="82" height="81" frameX="0" frameY="0" frameWidth="82" frameHeight="81" />
+<SubTexture name="1rankBg0000" x="82" y="0" width="82" height="81" frameX="0" frameY="0" frameWidth="82" frameHeight="81" />
+<SubTexture name="2rankBg0000" x="0" y="81" width="82" height="81" frameX="0" frameY="0" frameWidth="82" frameHeight="81" />
+<SubTexture name="3rankBg0000" x="82" y="81" width="82" height="81" frameX="0" frameY="0" frameWidth="82" frameHeight="81" />
+</TextureAtlas>

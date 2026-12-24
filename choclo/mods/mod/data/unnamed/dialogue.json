@@ -1,0 +1,26 @@
+{
+	"box": "speech_bubble_talking",
+	"boxState": "normal",
+	"dialogue": [
+		{
+			"portrait": "choclo",
+			"expression": "star",
+			"text": "Such voice you have, bud!"
+		},
+		{
+			"portrait": "bf",
+			"expression": "normal",
+			"text": "Beep!"
+		},
+		{
+			"portrait": "choclo",
+			"expression": "yeah",
+			"text": "Mind if we sing another one?"
+		},
+		{
+			"portrait": "bf",
+			"expression": "super happy",
+			"text": "Bo ske beep!"
+		}
+	]
+}

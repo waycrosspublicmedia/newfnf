@@ -1,0 +1,17 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/lisa/" zoom="0.5">
+	<sprite x="-947" scrolly="0.6" sprite="SKY" y="-615" name="SKY" scrollx="0.6"/>
+	<sprite x="-1239" scrolly="0.7" y="-517" sprite="Mountains" name="Mountains" scrollx="0.7"/>
+	<sprite x="-1078" scrolly="0.7" y="420" sprite="Water" name="Water" scrollx="0.7"/>
+	<sprite x="-1373" y="-540" sprite="ROADMain" name="ROADMain"/>
+	<sprite x="-470" sprite="BleedingGumsMurphy" y="-250" type="none" name="BleedingGumsMurphy"/>
+	<gf x="534" y="108"/>
+	<dad x="119" y="342"/>
+	<bf x="1070" y="132"/>
+	<combo x="691" y="494"/>
+	<sprite x="-1042" y="-939" sprite="MultiplyTHing" name="MultiplyTHing"/>
+	<sprite x="-86" scrolly="0.6" sprite="MoonLight" y="-690" name="MoonLight" scrollx="0.6"/>
+	<sprite x="-402" y="-323" sprite="BGLights" name="BGLights"/>
+	<sprite scrolly="1.45" x="-1300" y="-222" sprite="FGPart" scrollx="1.45" name="FGPart"/>
+	<sprite x="-600" scrolly="1.45" y="75" sprite="FGLights" name="FGLights" scrollx="1.45"/>
+</stage>

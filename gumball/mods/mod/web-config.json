@@ -1,0 +1,17 @@
+{
+  "name": "Befallen Brothers",
+  "storyMode": true,
+  "titleImage": true,
+  "loadingImage": true,
+  "portCredit": "Ported by Diesmos Games - Build 24 - 2026-12-23 15:31",
+  "menuAssets": [
+    "icons/darwin.png",
+    "icons/icon-befallenBf.png",
+    "icons/icon-gumball.png",
+    "icons/lose.png"
+  ],
+  "songs": [
+    "befallen-brothers",
+    "befallen-brothers-old"
+  ]
+}

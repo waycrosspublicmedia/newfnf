@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="angel.png">
+<SubTexture name="idle0000" x="0" y="535" width="425" height="529" frameX="-186" frameY="-75" frameWidth="1000" frameHeight="600" />
+<SubTexture name="idle0001" x="425" y="535" width="424" height="529" frameX="-187" frameY="-75" frameWidth="1000" frameHeight="600" />
+<SubTexture name="prepare0000" x="0" y="0" width="684" height="535" frameX="-158" frameY="-69" frameWidth="1000" frameHeight="600" />
+<SubTexture name="prepare0001" x="684" y="0" width="673" height="531" frameX="-164" frameY="-73" frameWidth="1000" frameHeight="600" />
+<SubTexture name="basic0000" x="759" y="1064" width="753" height="510" frameX="-224" frameY="-94" frameWidth="1000" frameHeight="600" />
+<SubTexture name="basic0001" x="0" y="1064" width="759" height="513" frameX="-245" frameY="-91" frameWidth="1000" frameHeight="600" />
+<SubTexture name="basic0002" x="1357" y="0" width="711" height="515" frameX="-245" frameY="-89" frameWidth="1000" frameHeight="600" />
+<SubTexture name="hurt0000" x="849" y="535" width="411" height="500" frameX="-185" frameY="-104" frameWidth="1000" frameHeight="600" />
+<SubTexture name="hurt0001" x="1357" y="515" width="408" height="511" frameX="-180" frameY="-93" frameWidth="1000" frameHeight="600" />
+</TextureAtlas>

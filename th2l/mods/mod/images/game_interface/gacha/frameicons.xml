@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="frameicons.png">
+<SubTexture name="bonzer0000" x="560" y="342" width="118" height="150" frameX="-127" frameY="-108" frameWidth="370" frameHeight="370" />
+<SubTexture name="chaos0000" x="399" y="668" width="132" height="144" frameX="-115" frameY="-107" frameWidth="370" frameHeight="370" />
+<SubTexture name="erazor0000" x="1046" y="490" width="112" height="174" frameX="-130" frameY="-94" frameWidth="370" frameHeight="370" />
+<SubTexture name="kanxz0000" x="684" y="486" width="130" height="173" frameX="-121" frameY="-93" frameWidth="370" frameHeight="370" />
+<SubTexture name="maia0000" x="814" y="486" width="120" height="162" frameX="-117" frameY="-101" frameWidth="370" frameHeight="370" />
+<SubTexture name="neru0000" x="1064" y="297" width="131" height="187" frameX="-122" frameY="-88" frameWidth="370" frameHeight="370" />
+<SubTexture name="silverine0000" x="274" y="668" width="125" height="160" frameX="-121" frameY="-100" frameWidth="370" frameHeight="370" />
+<SubTexture name="speedz0000" x="944" y="490" width="102" height="177" frameX="-129" frameY="-95" frameWidth="370" frameHeight="370" />
+<SubTexture name="gf0000" x="0" y="668" width="274" height="294" frameX="-40" frameY="-48" frameWidth="370" frameHeight="370" />
+<SubTexture name="mei0000" x="0" y="342" width="273" height="326" frameX="-39" frameY="-18" frameWidth="370" frameHeight="370" />
+<SubTexture name="miku0000" x="684" y="0" width="260" height="312" frameX="-48" frameY="-30" frameWidth="370" frameHeight="370" />
+<SubTexture name="witch0000" x="273" y="342" width="287" height="318" frameX="-40" frameY="-35" frameWidth="370" frameHeight="370" />
+<SubTexture name="death0000" x="944" y="0" width="261" height="297" frameX="-54" frameY="-56" frameWidth="370" frameHeight="370" />
+<SubTexture name="drained0000" x="0" y="0" width="342" height="342" frameX="-11" frameY="-11" frameWidth="370" frameHeight="370" />
+<SubTexture name="lock0000" x="342" y="0" width="342" height="342" frameX="-11" frameY="-11" frameWidth="370" frameHeight="370" />
+<SubTexture name="circle0000" x="560" y="492" width="124" height="124" frameX="-121" frameY="-120" frameWidth="370" frameHeight="370" />
+<SubTexture name="diagonal0000" x="531" y="668" width="124" height="124" frameX="-121" frameY="-120" frameWidth="370" frameHeight="370" />
+<SubTexture name="diamond0000" x="655" y="668" width="124" height="124" frameX="-121" frameY="-120" frameWidth="370" frameHeight="370" />
+<SubTexture name="heart0000" x="779" y="668" width="124" height="124" frameX="-121" frameY="-120" frameWidth="370" frameHeight="370" />
+<SubTexture name="line0000" x="903" y="668" width="124" height="124" frameX="-121" frameY="-120" frameWidth="370" frameHeight="370" />
+<SubTexture name="moon0000" x="1027" y="668" width="124" height="124" frameX="-121" frameY="-120" frameWidth="370" frameHeight="370" />
+<SubTexture name="sun0000" x="274" y="828" width="124" height="124" frameX="-121" frameY="-120" frameWidth="370" frameHeight="370" />
+<SubTexture name="star0000" x="398" y="828" width="124" height="124" frameX="-121" frameY="-120" frameWidth="370" frameHeight="370" />
+<SubTexture name="haxe0000" x="522" y="828" width="124" height="124" frameX="-121" frameY="-120" frameWidth="370" frameHeight="370" />
+<SubTexture name="lua0000" x="646" y="828" width="124" height="124" frameX="-121" frameY="-120" frameWidth="370" frameHeight="370" />
+<SubTexture name="thedoor0000" x="944" y="297" width="120" height="193" frameX="-137" frameY="-85" frameWidth="370" frameHeight="370" />
+<SubTexture name="toazt0000" x="684" y="312" width="154" height="174" frameX="-96" frameY="-95" frameWidth="370" frameHeight="370" />
+</TextureAtlas>

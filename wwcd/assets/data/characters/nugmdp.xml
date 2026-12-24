@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character y="235" sprite="OLB/NugMDP" scale="0.9" camx="125" isPlayer="true" icon="nugph" color="#FFC90E" holdTime="6.1">
+	<anim name="idle" anim="idle 1" fps="7"/>
+	<anim name="singDOWN" anim="down 1" x="15" y="5" fps="7"/>
+	<anim name="singRIGHT" anim="right 1" x="15" y="7" fps="7"/>
+	<anim name="singLEFT" anim="left 1" x="8" fps="7"/>
+	<anim name="singUP" anim="up 1" x="10" fps="7"/>
+	<anim name="singDOWNmiss" anim="missdown 1" x="15" y="5" fps="24"/>
+	<anim name="singRIGHTmiss" anim="missright 1" x="15" y="7" fps="24"/>
+	<anim name="singLEFTmiss" anim="missleft 1" x="8" fps="24"/>
+	<anim name="singUPmiss" anim="missup 1" x="10" fps="24"/>
+</character>

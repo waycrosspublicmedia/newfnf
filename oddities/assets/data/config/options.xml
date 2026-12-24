@@ -1,0 +1,5 @@
+<!DOCTYPE codename-mod-options>
+<menu name="Oddities Options" desc="Modify oddities options here">
+	<checkbox id="rainbow" name="Rainbow Shader" desc="Enable/Disable the rainbow shader." />
+	<checkbox id="flashing" name="Camera Flashing" desc="Disable Camera Flashing." />
+</menu>

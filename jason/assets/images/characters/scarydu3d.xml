@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Tex-Packer-EX v0.7.2 https://kitzsh.github.io/tex-packer-ex
+-->
+<TextureAtlas imagePath="scarydu3d.png" width="6411" height="6152">
+  <SubTexture name="down0000.png" x="5827" y="1671" width="567" height="519" rotated="true"  frameX="-103" frameY="-98" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="down0001.png" x="5832" y="1140" width="568" height="531" rotated="true"  frameX="-79" frameY="-87" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="down0002.png" x="5216" y="2831" width="580" height="551" rotated="true"  frameX="-74" frameY="-71" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="down0003.png" x="4883" y="4356"  width="558" height="589" frameX="-75" frameY="-65" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="down0004.png" x="5237" y="1168" width="590" height="558" rotated="true"  frameX="-75" frameY="-64" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="down0005.png" x="3073" y="4988"  width="554" height="594" frameX="-77" frameY="-62" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0000.png" x="1151" y="5590"  width="574" height="558" frameX="-96" frameY="-97" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0001.png" x="4183" y="5595"  width="570" height="557" frameX="-96" frameY="-97" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0002.png" x="2299" y="5595"  width="573" height="552" frameX="-94" frameY="-103" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0003.png" x="1725" y="5595"  width="574" height="551" frameX="-95" frameY="-104" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0004.png" x="5216" y="2279"  width="581" height="552" frameX="-92" frameY="-109" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0005.png" x="4914" y="4945" width="553" height="577" rotated="true"  frameX="-92" frameY="-106" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0006.png" x="5015" y="3732" width="552" height="589" rotated="true"  frameX="-87" frameY="-112" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0007.png" x="5216" y="1726"  width="583" height="553" frameX="-89" frameY="-110" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0008.png" x="5241" y="612"  width="591" height="556" frameX="-84" frameY="-112" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0009.png" x="3627" y="4988" width="559" height="592" rotated="true"  frameX="-83" frameY="-111" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0010.png" x="1790" y="4989" width="568" height="600" rotated="true"  frameX="-79" frameY="-110" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0011.png" x="1225" y="4989" width="565" height="601" rotated="true"  frameX="-78" frameY="-110" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0012.png" x="613" y="4989"  width="612" height="570" frameX="-73" frameY="-105" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0013.png" x="2504" y="4988" width="569" height="607" rotated="true"  frameX="-76" frameY="-107" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0014.png" x="3721" y="4369" width="580" height="617" rotated="true"  frameX="-71" frameY="-99" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0015.png" x="4301" y="4367" width="582" height="616" rotated="true"  frameX="-72" frameY="-99" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0016.png" x="3981" y="1884"  width="621" height="593" frameX="-71" frameY="-91" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0017.png" x="3193" y="3744" width="593" height="625" rotated="true"  frameX="-67" frameY="-89" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0018.png" x="0" y="3145"  width="628" height="600" frameX="-69" frameY="-81" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0019.png" x="1884" y="3741" width="602" height="627" rotated="true"  frameX="-70" frameY="-80" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0020.png" x="1323" y="2494" width="614" height="630" rotated="true"  frameX="-72" frameY="-74" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0021.png" x="2093" y="2050"  width="630" height="613" frameX="-72" frameY="-71" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0022.png" x="632" y="3125"  width="628" height="620" frameX="-69" frameY="-67" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0023.png" x="1260" y="3126"  width="628" height="615" frameX="-69" frameY="-67" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0024.png" x="701" y="2494" width="622" height="631" rotated="true"  frameX="-68" frameY="-63" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0025.png" x="1937" y="2663"  width="628" height="622" frameX="-68" frameY="-62" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0026.png" x="3397" y="0" width="623" height="628" rotated="true"  frameX="-68" frameY="-61" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0027.png" x="2565" y="3126"  width="628" height="619" frameX="-68" frameY="-62" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0028.png" x="2723" y="2497" width="619" height="629" rotated="true"  frameX="-67" frameY="-62" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0029.png" x="2778" y="0" width="619" height="630" rotated="true"  frameX="-66" frameY="-62" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0030.png" x="2093" y="1431"  width="636" height="619" frameX="-66" frameY="-63" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0031.png" x="2778" y="630" width="619" height="630" rotated="true"  frameX="-66" frameY="-62" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0032.png" x="3359" y="1260"  width="628" height="624" frameX="-68" frameY="-61" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="emerge0033.png" x="0" y="2527"  width="632" height="618" frameX="-68" frameY="-62" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="hidden0000.png" x="5852" y="0" width="559" height="570" rotated="true"  frameX="-96" frameY="-97" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="hidden0001.png" x="2872" y="5595"  width="571" height="556" frameX="-96" frameY="-99" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="hidden0002.png" x="3627" y="5580" width="556" height="572" rotated="true"  frameX="-96" frameY="-99" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="hidden0003.png" x="576" y="5595"  width="575" height="555" frameX="-95" frameY="-99" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="hidden0004.png" x="0" y="5595"  width="576" height="557" frameX="-94" frameY="-98" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="hidden0005.png" x="4914" y="5522" width="561" height="571" rotated="true"  frameX="-95" frameY="-97" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="hidden0006.png" x="5852" y="570" width="559" height="570" rotated="true"  frameX="-96" frameY="-97" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="idle0000.png" x="3193" y="3126"  width="628" height="618" frameX="-68" frameY="-63" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="idle0001.png" x="2729" y="1260"  width="630" height="618" frameX="-66" frameY="-62" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="idle0002.png" x="3342" y="2497" width="617" height="628" rotated="true"  frameX="-71" frameY="-65" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="idle0003.png" x="2729" y="1878"  width="630" height="619" frameX="-71" frameY="-65" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="idle0004.png" x="3786" y="3744" width="615" height="623" rotated="true"  frameX="-74" frameY="-69" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="idle0005.png" x="3821" y="3125"  width="623" height="616" frameX="-74" frameY="-70" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="idle0006.png" x="4401" y="3741" width="614" height="615" rotated="true"  frameX="-77" frameY="-72" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="idle0007.png" x="4444" y="3117" width="613" height="615" rotated="true"  frameX="-77" frameY="-71" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="idle0008.png" x="5241" y="0"  width="611" height="612" frameX="-76" frameY="-72" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="idle0009.png" x="4598" y="1247"  width="609" height="615" frameX="-78" frameY="-72" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="idle0010.png" x="4636" y="624"  width="601" height="614" frameX="-77" frameY="-72" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="idle0011.png" x="0" y="4989" width="613" height="606" rotated="true"  frameX="-75" frameY="-72" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="idle0012.png" x="4602" y="1862" width="614" height="597" rotated="true"  frameX="-74" frameY="-71" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="idle0013.png" x="1217" y="4369"  width="598" height="618" frameX="-73" frameY="-72" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="idle0014.png" x="4641" y="0"  width="600" height="617" frameX="-68" frameY="-70" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="idle0015.png" x="2504" y="4369"  width="602" height="619" frameX="-66" frameY="-71" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="idle0016.png" x="0" y="4369"  width="601" height="620" frameX="-66" frameY="-68" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="idle0017.png" x="3397" y="628"  width="601" height="626" frameX="-66" frameY="-66" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="idle0018.png" x="3359" y="1884" width="622" height="611" rotated="true"  frameX="-59" frameY="-66" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="idle0019.png" x="626" y="3745"  width="609" height="624" frameX="-63" frameY="-66" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="idle0020.png" x="0" y="3745" width="626" height="616" rotated="true"  frameX="-60" frameY="-64" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="idle0021.png" x="4020" y="624"  width="616" height="623" frameX="-60" frameY="-64" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="idle0022.png" x="3959" y="2495"  width="622" height="622" frameX="-63" frameY="-62" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="idle0023.png" x="4020" y="0"  width="621" height="624" frameX="-63" frameY="-63" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="idle0024.png" x="1260" y="3741" width="624" height="628" rotated="true"  frameX="-63" frameY="-62" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="idle0025.png" x="2486" y="3745"  width="626" height="620" frameX="-65" frameY="-63" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="left0000.png" x="2256" y="0"  width="522" height="694" frameX="-68" frameY="-37" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="left0001.png" x="701" y="1966" width="697" height="528" rotated="true"  frameX="-74" frameY="-38" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="left0002.png" x="1398" y="1914" width="695" height="539" rotated="true"  frameX="-86" frameY="-50" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="left0003.png" x="1697" y="719"  width="546" height="712" frameX="-96" frameY="-39" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="left0004.png" x="744" y="1357" width="723" height="557" rotated="true"  frameX="-98" frameY="-31" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="left0005.png" x="1697" y="0"  width="559" height="719" frameX="-94" frameY="-29" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="left0006.png" x="0" y="1966" width="701" height="561" rotated="true"  frameX="-66" frameY="-32" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="right0000.png" x="0" y="0"  width="576" height="763" frameX="-129" frameY="-5" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="right0001.png" x="576" y="0"  width="551" height="751" frameX="-121" frameY="-17" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="right0002.png" x="1127" y="0"  width="570" height="745" frameX="-103" frameY="-23" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="right0003.png" x="0" y="763" width="746" height="594" rotated="true"  frameX="-91" frameY="-22" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="right0004.png" x="746" y="751" width="745" height="606" rotated="true"  frameX="-92" frameY="-23" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="right0005.png" x="0" y="1357" width="744" height="609" rotated="true"  frameX="-94" frameY="-24" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="up0000.png" x="601" y="4369" width="616" height="619" rotated="true"  frameX="-85" frameY="-88" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="up0001.png" x="4602" y="2459" width="614" height="606" rotated="true"  frameX="-90" frameY="-108" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="up0002.png" x="3987" y="1254"  width="611" height="621" frameX="-79" frameY="-118" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="up0003.png" x="4301" y="4983"  width="613" height="612" frameX="-79" frameY="-123" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="up0004.png" x="3106" y="4369" width="615" height="619" rotated="true"  frameX="-78" frameY="-125" frameWidth="768" frameHeight="768"/>
+  <SubTexture name="up0005.png" x="1884" y="4368" width="620" height="621" rotated="true"  frameX="-78" frameY="-125" frameWidth="768" frameHeight="768"/>
+</TextureAtlas>

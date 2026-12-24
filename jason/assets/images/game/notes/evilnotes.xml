@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="evilnotes.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="arrowDOWN0000" x="368" y="0" width="165" height="166" frameX="-5" frameY="-8" frameWidth="180" frameHeight="180"/>
+	<SubTexture name="arrowRIGHT0000" x="184" y="0" width="184" height="164" frameX="2" frameY="-10" frameWidth="180" frameHeight="180"/>
+	<SubTexture name="arrowLEFT0000" x="0" y="165" width="184" height="152" frameX="2" frameY="-14" frameWidth="180" frameHeight="180"/>
+	<SubTexture name="arrowUP0000" x="165" y="317" width="160" height="163" frameX="-7" frameY="-8" frameWidth="180" frameHeight="180"/>
+	<SubTexture name="blue hold end0000" x="750" y="276" width="54" height="102" frameX="2" frameY="2" frameWidth="50" frameHeight="98"/>
+	<SubTexture name="blue hold piece0000" x="696" y="276" width="54" height="103" frameX="2" frameY="2" frameWidth="50" frameHeight="99"/>
+	<SubTexture name="blue0000" x="0" y="317" width="165" height="165" frameX="-6" frameY="-8" frameWidth="180" frameHeight="180"/>
+	<SubTexture name="down confirm0000" x="696" y="0" width="135" height="138" frameX="-21" frameY="-23" frameWidth="180" frameHeight="180"/>
+	<SubTexture name="down press0000" x="696" y="138" width="135" height="138" frameX="-21" frameY="-23" frameWidth="180" frameHeight="180"/>
+	<SubTexture name="green hold end0000" x="750" y="276" width="54" height="102" frameX="2" frameY="2" frameWidth="50" frameHeight="98"/>
+	<SubTexture name="green hold piece0000" x="696" y="276" width="54" height="103" frameX="2" frameY="2" frameWidth="50" frameHeight="99"/>
+	<SubTexture name="green0000" x="325" y="317" width="158" height="162" frameX="-9" frameY="-7" frameWidth="180" frameHeight="180"/>
+	<SubTexture name="left confirm0000" x="0" y="482" width="156" height="126" frameX="-11" frameY="-28" frameWidth="180" frameHeight="180"/>
+	<SubTexture name="left press0000" x="156" y="482" width="156" height="126" frameX="-11" frameY="-28" frameWidth="180" frameHeight="180"/>
+	<SubTexture name="purple hold end0000" x="750" y="276" width="54" height="102" frameX="2" frameY="2" frameWidth="50" frameHeight="98"/>
+	<SubTexture name="purple hold piece0000" x="696" y="276" width="54" height="103" frameX="2" frameY="2" frameWidth="50" frameHeight="99"/>
+	<SubTexture name="purple0000" x="184" y="165" width="182" height="145" frameX="2" frameY="-17" frameWidth="180" frameHeight="180"/>
+	<SubTexture name="red hold end0000" x="750" y="276" width="54" height="102" frameX="2" frameY="2" frameWidth="50" frameHeight="98"/>
+	<SubTexture name="red hold piece0000" x="696" y="276" width="54" height="103" frameX="2" frameY="2" frameWidth="50" frameHeight="99"/>
+	<SubTexture name="red0000" x="0" y="0" width="184" height="165" frameX="2" frameY="-9" frameWidth="180" frameHeight="180"/>
+	<SubTexture name="right confirm0000" x="533" y="0" width="163" height="137" frameX="-5" frameY="-24" frameWidth="180" frameHeight="180"/>
+	<SubTexture name="right press0000" x="368" y="166" width="163" height="137" frameX="-5" frameY="-24" frameWidth="180" frameHeight="180"/>
+	<SubTexture name="up confirm0000" x="533" y="137" width="139" height="142" frameX="-18" frameY="-18" frameWidth="180" frameHeight="180"/>
+	<SubTexture name="up press0000" x="533" y="279" width="139" height="142" frameX="-18" frameY="-18" frameWidth="180" frameHeight="180"/>
+</TextureAtlas>

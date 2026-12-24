@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="MobianGFSunNew.png">
+<SubTexture name="MobianGFSunNew MobianGF idle00000000" x="0" y="0" width="571" height="533" frameX="-613" frameY="-1206" frameWidth="2048" frameHeight="2048" />
+</TextureAtlas>

@@ -1,0 +1,46 @@
+sep=;
+ID;ES;EN;
+1subt0;Bienvenido a tu primera clase, Jugador;Welcome to your first class, Player
+1subt1;La base de este juego es la dependencia de tus dos personajes, el cantante y el luchador;The base of this game is the dependency of your two characters, the singer and the fighter
+1subt2;Para intercambiar entre estos, presiona el boton de intercambio;To switch between these, press the Switch Buttom
+1subt3;En TH2L las canciones se dividen en secciones de canto y de pelea. Por ahora, centremonos en las de canto.;In TH2L, songs are divided into singing and fighting sections. For now, let's just concentrate on the singing sections.
+1subt4;En estas, aparecerán notas en pantalla que, si son tocadas correctamente regenerarán la vida de tu luchador.;In these, there will appear notes in your screen that, if pressed correctly, will regenerate your fighter’s life.
+1subt5;El cantante actua como un curador débil, no puede curarse pero sí curar a tu luchador;The singer performs as a fragile healer, he can’t heal himself but can heal the fighter.
+1subt6;Por otro lado, el luchador tiene más resistencia que el cantante pero no podrá regenerarse;In the other hand, the fighter is tougher than the singer but they can’t heal themselves.
+1subt7;Ten esto en mente, pues es la clave del juego;Keep this is mind, cause is the game’s key
+2subt0;Bienvenido a tu segunda clase, Jugador;Welcome to your second class, Player
+2subt1;Ya que aprendimos como funcionan las secciones de canto, pasemos a las de pelea;Now that we’ve learned how singing sections work, let’s move to the fighting ones.
+2subt2;Los enemigos no son inofensivos, intentaran atacarte al ritmo de la música y cuando lo hagan dejarán ver un destello como aviso;The enemies aren’t harmless, they will try to attack you to the song rhythm, and when they do, they will leave a flash as a warning.
+2subt3;Intentemos bloquear al enemigo unas cuantas veces;Let’s try blocking the enemy a few times.
+2subt4;Bien, pero puede mejorar. Si te cubres de forma mas precisa, realizarás un bloqueo perfecto ¡Intentalo!;Good, but could be better. If you block more precisely, you’ll make a “perfect block". ¡Try it out!
+2subt5;¡Excelente! cuando bloqueas recibes daño reducido, y si es un bloqueo perfecto la reducción de daño será aun mayor;Excellent. When you block, you receive reduced damage, and if it’s a perfect block, damage reduction will be even higher.
+3subt0;Bienvenido a tu tercera clase, Jugador;Welcome to your third class, Player
+3subt1;Seiko, la luchadora con la que juegas ahora mismo tiene su estilo de pelea único, intenta probar su ataque básico;Seiko, the fighter you’re playing with right now, has her own fighting style. Try her basic attack.
+3subt2;Bien hecho, ahora intenta probar su ataque secundario;Well done, now try her secondary attack.
+3subt3;¿Escuchaste esto? tu movimiento especial está listo, esto sucede cuando haces dos ataques basicos y uno secundario;Did you hear that? your special attack is ready. This happens when two basic attacks and one secondary attack are performed.
+3subt4;Tu movimiento especial no hace daño, sirve para cancelar ataques enemigos y asi mantener a tu luchador intacto;Your special attack doesn’t deal damage, its use is to cancel enemy attacks to keep your fighter undamaged.
+3subt5;Ahora intenta cargar tu movimiento especial y usalo justo antes de que el enemigo te golpee;Now try charging your special attack and use it just before the enemy hits you.
+3subt6;Muy bien, esta técnica es clave para mantener la vida de tu luchador al máximo y no perder;Well done, this technique is essential to keep your fighter alive and avoid losing.
+4subt0;Bienvenido a tu cuarta clase, Jugador;Welcome to your fourth class, player!
+4subt1;Existe una forma muy útil de esquivar ataques ademas del Bloqueo y la Cancelación, llamada Bloqueo-Alterno;There’s another useful way to avoid enemy attacks besides blocking and cancelling, called “Switch block”.
+4subt2;Para usarlo intenta intercambiar justo cuando el enemigo te golpee;In order to use it, press the switch button just when the enemy hits you.
+4subt3;Tu movimiento especial y tu habilidad pasiva se cargaron por completo, y sin recibir daño alguno;Wow, u saw that? Your special attack and your passive ability are fully charged, and without a single scratch.
+4subt4;Esta técnica es muy útil pero complicada y limitada, pues tienes que esperar a que se recargue con el tiempo;This technique is really useful, but complicated and limited, cause you’ll have to wait while it recharges over time.
+4subt5;¿Porque no lo intentas unas cuantas veces mas?;Why not do it some more times?
+7subt0;Bienvenido, Jugador;Welcome player!
+7subt1;En esta clase se te explicará el estilo de lucha de Miku Hatsune;In this class you will be explained the fighting style of Miku Hatsune.
+7subt2;Prueba usar su ataque básico;Try her basic attack.
+7subt3;Bien, ahora usa su Movimiento Especial de Estrellas para cancelar los ataques enemigos;Good, now use her special star attack to cancel enemy attacks.
+7subt4;Excelente, pero Miku tiene un movimiento mas;Excellent, but Miku has another movement.
+7subt5;Recarga y usa su Ataque Básico para realizar un Movimiento Especial Básico;Charge and use her basic attack to use a special basic attack
+7subt6;Bien hecho, por último;Well done! Now one last thing.
+7subt7;la habilidad pasiva de Miku consiste en que al tocar notas consecutivas sin fallar te acompañará en el canto;Miku’s passive ability activates when you hit consecutive notes without missing, and makes her sing with you
+7subt8;Esto multiplicará su daño temporalmente. Eso es todo, con eso concluimos esta lección.;Multiplying her damage temporarily, That’s all for now, with that we conclude this lesson!
+8subt0;Bienvenido, Jugador;Welcome Player!
+8subt1;En esta clase te explicaré el estilo de lucha de Mei Marley;in this class you will be explained the fighting style of Mei Marley.
+8subt2;Trata de prestar atención, pues su estilo es algo complejo;Try to pay close attention, cause her style’s a bit complex.
+8subt3;Primero, prueba su Ataque Básico;First, try her basic attack.
+8subt4;Ahora, lanza una pelota con su Ataque Secundario y golpeala cuando esté en el aire para hacer más daño;Now, throw a ball with her secondary attack, and hit in the air to deal more damage.
+8subt5;Excelente, Mei no puede cancelar ataques pero sí desviarlos. Intenta lanzar la pelota y golpearla justo cuando el enemigo te golpee;Excellent! Mei cannot cancel attacks, but parry them. Try throwing the ball and hitting it just when the enemy hits you.
+8subt6;Muy bien, Mei tampoco tiene un movimiento especial, en su lugar tiene modos: Modo ligero, Modo bomba y modo multiple, intenta usarlos;Very good! Mei also does not have any special attack, instead she has 3 modes. Light mode, bomb mode and multiple mode. Try using them
+8subt7;Genial, todos los modos pueden desviar ataques y es importante que los uses todos para sacar el máximo provecho del daño de Mei;Great, all the modes can parry attacks, and it is important that you use them all to make the most of Mei’s damage.

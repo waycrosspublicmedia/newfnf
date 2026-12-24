@@ -1,0 +1,57 @@
+{
+	"animations": [
+		{
+			"anim": "firstDeath",
+			"name": "BF dies",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				37,
+				11
+			]
+		},
+		{
+			"anim": "deathLoop",
+			"name": "BF Dead Loop",
+			"fps": 24,
+			"loop": true,
+			"indices": [],
+			"offsets": [
+				37,
+				5
+			]
+		},
+		{
+			"anim": "deathConfirm",
+			"name": "BF Dead confirm",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				37,
+				69
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/BF_DEATH",
+	"position": [
+		0,
+		-430
+	],
+	"healthicon": "bf",
+	"flip_x": true,
+	"healthbar_colors": [
+		49,
+		176,
+		209
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 1,
+	"vocals_file": ""
+}

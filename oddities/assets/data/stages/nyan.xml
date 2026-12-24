@@ -1,0 +1,7 @@
+<!DOCTYPE codename-engine-stage>
+<stage name="riddled" zoom="0.6">
+	<dad x="-250" y="-340"/>
+	<boyfriend camxoffset="-100" x="550" y="-300"/>
+	<gf/>
+	<combo x="298.5" y="-30"/>
+</stage>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="marvinbite.png" width="3161" height="3008">
+	<SubTexture name="marvinbite/bite0001" x="2048" y="2450" width="302" height="435" frameX="-309" frameY="-274" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0002" x="1122" y="2522" width="302" height="435" frameX="-309" frameY="-274" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0003" x="1743" y="2450" width="303" height="435" frameX="-309" frameY="-274" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0004" x="1426" y="2522" width="302" height="435" frameX="-309" frameY="-274" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0005" x="2493" y="1" width="614" height="432" frameX="-0" frameY="-277" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0006" x="2544" y="1933" width="614" height="432" frameX="-0" frameY="-277" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0007" x="2554" y="1399" width="512" height="434" frameX="-105" frameY="-274" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0008" x="2554" y="1399" width="512" height="434" frameX="-105" frameY="-274" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0009" x="2549" y="435" width="513" height="471" frameX="-136" frameY="-229" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0010" x="2549" y="435" width="513" height="471" frameX="-136" frameY="-229" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0011" x="1" y="2551" width="486" height="456" frameX="-168" frameY="-220" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0012" x="1" y="2551" width="486" height="456" frameX="-168" frameY="-220" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0013" x="1" y="2551" width="486" height="456" frameX="-168" frameY="-220" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0014" x="2549" y="908" width="491" height="489" frameX="-210" frameY="-230" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0015" x="656" y="1448" width="522" height="595" frameX="-179" frameY="-124" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0016" x="1328" y="720" width="652" height="694" frameX="-53" frameY="-32" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0017" x="666" y="1" width="674" height="717" frameX="-31" frameY="-9" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0018" x="1" y="1" width="663" height="731" frameX="-31" frameY="-0" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0019" x="666" y="720" width="660" height="726" frameX="-34" frameY="-5" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0020" x="1" y="734" width="654" height="708" frameX="-34" frameY="-23" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0021" x="1" y="1444" width="653" height="588" frameX="-35" frameY="-143" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0022" x="1328" y="1416" width="651" height="587" frameX="-35" frameY="-143" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0023" x="565" y="2045" width="555" height="515" frameX="-131" frameY="-215" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0024" x="1981" y="1933" width="561" height="515" frameX="-131" frameY="-216" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0025" x="1180" y="2005" width="561" height="515" frameX="-131" frameY="-216" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0026" x="1" y="2034" width="562" height="515" frameX="-130" frameY="-216" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0027" x="1982" y="518" width="565" height="515" frameX="-127" frameY="-216" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0028" x="1981" y="1416" width="571" height="515" frameX="-121" frameY="-216" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0029" x="1342" y="1" width="576" height="515" frameX="-116" frameY="-216" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0030" x="1920" y="1" width="571" height="515" frameX="-121" frameY="-216" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0031" x="2544" y="2367" width="307" height="515" frameX="-385" frameY="-216" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0032" x="2853" y="2367" width="307" height="515" frameX="-385" frameY="-216" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0033" x="2544" y="2367" width="307" height="515" frameX="-385" frameY="-216" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0034" x="2853" y="2367" width="307" height="515" frameX="-385" frameY="-216" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0035" x="2544" y="2367" width="307" height="515" frameX="-385" frameY="-216" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0036" x="2853" y="2367" width="307" height="515" frameX="-385" frameY="-216" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0037" x="2544" y="2367" width="307" height="515" frameX="-385" frameY="-216" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0038" x="2853" y="2367" width="307" height="515" frameX="-385" frameY="-216" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0039" x="2544" y="2367" width="307" height="515" frameX="-385" frameY="-216" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0040" x="2853" y="2367" width="307" height="515" frameX="-385" frameY="-216" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0041" x="2544" y="2367" width="307" height="515" frameX="-385" frameY="-216" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0042" x="2853" y="2367" width="307" height="515" frameX="-385" frameY="-216" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0043" x="2544" y="2367" width="307" height="515" frameX="-385" frameY="-216" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0044" x="2853" y="2367" width="307" height="515" frameX="-385" frameY="-216" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0045" x="2544" y="2367" width="307" height="515" frameX="-385" frameY="-216" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0046" x="2853" y="2367" width="307" height="515" frameX="-385" frameY="-216" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0047" x="2544" y="2367" width="307" height="515" frameX="-385" frameY="-216" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0048" x="2853" y="2367" width="307" height="515" frameX="-385" frameY="-216" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0049" x="2544" y="2367" width="307" height="515" frameX="-385" frameY="-216" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0050" x="2853" y="2367" width="307" height="515" frameX="-385" frameY="-216" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0051" x="2544" y="2367" width="307" height="515" frameX="-385" frameY="-216" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0052" x="2853" y="2367" width="307" height="515" frameX="-385" frameY="-216" frameWidth="705" frameHeight="731"/>
+	<SubTexture name="marvinbite/bite0053" x="2544" y="2367" width="307" height="515" frameX="-385" frameY="-216" frameWidth="705" frameHeight="731"/>
+</TextureAtlas>

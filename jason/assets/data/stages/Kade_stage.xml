@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/evil/" name="Kade_stage">
+	<sprite antialiasing="false" x="-431.063394463245" sprite="red_sectionback" y="-230.487731728411" type="none" scale="1.05813100830146" name="back"/>
+	<sprite antialiasing="false" x="-375.079984158818" sprite="red_sectionshadows" y="-218.652235668628" type="none" scale="1.12872911647597" name="shadows"/>
+	<girlfriend/>
+	<boyfriend/>
+	<dad/>
+</stage>

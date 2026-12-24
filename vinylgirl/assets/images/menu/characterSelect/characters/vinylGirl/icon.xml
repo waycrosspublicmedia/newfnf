@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="VGCHARICON.png">
+	<!-- Created with Adobe Animate version 22.0.0.93 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="vg icon0000" x="1" y="1" width="99" height="77" frameX="-4" frameY="-4" frameWidth="105" frameHeight="81"/>
+	<SubTexture name="vg icon0001" x="1" y="1" width="99" height="77" frameX="-4" frameY="-4" frameWidth="105" frameHeight="81"/>
+	<SubTexture name="vg icon0002" x="102" y="1" width="105" height="71" frameX="0" frameY="-9" frameWidth="105" frameHeight="81"/>
+	<SubTexture name="vg icon0003" x="102" y="1" width="105" height="71" frameX="0" frameY="-9" frameWidth="105" frameHeight="81"/>
+	<SubTexture name="vg icon0004" x="1" y="80" width="97" height="79" frameX="-5" frameY="0" frameWidth="105" frameHeight="81"/>
+	<SubTexture name="vg icon0005" x="1" y="80" width="97" height="79" frameX="-5" frameY="0" frameWidth="105" frameHeight="81"/>
+	<SubTexture name="vg icon0006" x="100" y="80" width="99" height="76" frameX="-4" frameY="-3" frameWidth="105" frameHeight="81"/>
+	<SubTexture name="vg icon0007" x="100" y="80" width="99" height="76" frameX="-4" frameY="-3" frameWidth="105" frameHeight="81"/>
+</TextureAtlas>

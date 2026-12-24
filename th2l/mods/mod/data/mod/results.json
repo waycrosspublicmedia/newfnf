@@ -1,0 +1,18 @@
+{
+    "goods": 20,
+    "bads": 5,
+    "misses": 2,
+    "dmgGiven": 1500,
+    "dmgTaken": 800,
+    "combo": 10,
+    "singerHp": 100,
+    "sTotalHp": 150,
+    "fighterHp": 90,
+    "fTotalHp": 120,
+    "singerPoints": 300,
+    "fighterPoints": 250,
+    "singerCoins": 50,
+    "fighterCoins": 75,
+    "rank": "A",
+    "doAnim": "victory"
+}

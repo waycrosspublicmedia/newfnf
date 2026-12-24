@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="fg_buildings.png">
+	<!-- Created with Adobe Animate version 22.0.5.191 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="fg_buildings instance 10000" x="5" y="5" width="3417" height="779"/>
+	<SubTexture name="fg_buildings instance 10001" x="3427" y="5" width="3417" height="779"/>
+	<SubTexture name="fg_buildings instance 10002" x="5" y="789" width="3417" height="779"/>
+	<SubTexture name="fg_buildings instance 10003" x="3427" y="789" width="3417" height="779"/>
+	<SubTexture name="fg_buildings instance 10004" x="5" y="1573" width="3417" height="779"/>
+	<SubTexture name="fg_buildings instance 10005" x="3427" y="1573" width="3417" height="779"/>
+	<SubTexture name="fg_buildings instance 10006" x="5" y="2357" width="3417" height="779"/>
+	<SubTexture name="fg_buildings instance 10007" x="3427" y="2357" width="3417" height="779"/>
+	<SubTexture name="fg_buildings instance 10008" x="5" y="3141" width="3417" height="779"/>
+	<SubTexture name="fg_buildings instance 10009" x="3427" y="3141" width="3417" height="779"/>
+	<SubTexture name="fg_buildings instance 10010" x="5" y="3925" width="3417" height="779"/>
+	<SubTexture name="fg_buildings instance 10011" x="3427" y="3925" width="3417" height="779"/>
+	<SubTexture name="fg_buildings instance 10012" x="5" y="4709" width="3417" height="779"/>
+	<SubTexture name="fg_buildings instance 10013" x="3427" y="4709" width="3417" height="779"/>
+	<SubTexture name="fg_buildings instance 10014" x="5" y="5493" width="3417" height="779"/>
+	<SubTexture name="fg_buildings instance 10015" x="3427" y="5493" width="3417" height="779"/>
+	<SubTexture name="fg_buildings instance 10016" x="5" y="6277" width="3417" height="779"/>
+	<SubTexture name="fg_buildings instance 10017" x="3427" y="6277" width="3417" height="779"/>
+	<SubTexture name="fg_buildings instance 10018" x="5" y="7061" width="3417" height="779"/>
+	<SubTexture name="fg_buildings instance 10019" x="3427" y="7061" width="3417" height="779"/>
+</TextureAtlas>

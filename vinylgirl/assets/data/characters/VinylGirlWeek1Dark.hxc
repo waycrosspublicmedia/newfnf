@@ -1,0 +1,65 @@
+class VinylGirlWeek1Dark extends CharacterInfoBase
+{
+
+	public function new(){
+		super();
+
+		info.name = "vinylGirl";
+		info.spritePath = "week1/vgRockDark";
+		info.frameLoadType = setSparrow();
+		
+		info.iconName = "vg";
+		info.focusOffset.set(100, -60);
+		info.deathCharacter = "VinylGirlDead";
+		info.resultsCharacter = "VinylGirlResults";
+		info.healthColor = 0xFFD22F56;
+
+		addByPrefix("idleLeft", offset(0, 0), "Idle Left", 24, loop(true, -4), false, false);
+		addByPrefix("idleRight", offset(-8, 0), "Idle Right", 24, loop(true, -4), false, false);
+		
+		addByPrefix("singUP", offset(20, 26), "Sing Up", 24, loop(true, -4), false, false);
+		addByPrefix("singRIGHT", offset(-84, -17), "Sing Right", 24, loop(true, -4), false, false);
+		addByPrefix("singDOWN", offset(-7, -68), "Sing Down", 24, loop(true, -4), false, false);
+		addByPrefix("singLEFT", offset(83, -3), "Sing Left", 24, loop(true, -4), false, false);
+
+		addByPrefix("singUPmiss", offset(20, 24), "Miss Up", 24, loop(true, -4), false, false);
+		addByPrefix("singRIGHTmiss", offset(-79, -21), "Miss Right", 24, loop(true, -4), false, false);
+		addByPrefix("singDOWNmiss", offset(-7, -67), "Miss Down", 24, loop(true, -4), false, false);
+		addByPrefix("singLEFTmiss", offset(103, 7), "Miss Left", 24, loop(true, -4), false, false);
+		
+		addByPrefix("scared", offset(-11, -48), "Scared", 24, loop(true, 0), false, false);
+
+		info.idleSequence = ["idleLeft", "idleRight"];
+
+		addExtraData("scale", 0.9);
+
+		info.functions.create = create;
+
+		addAction("flashOn", flashOn);
+		addAction("flashOff", flashOff);
+		addAction("flashFade", flashFade);
+	}
+
+	var flash:Character;
+
+	function create(character:Character):Void{
+		flash = new Character(0, 0, "VinylGirlWeek1", characterReference.isPlayer, characterReference.isGirlfriend, characterReference.debugMode);
+		flash.noLogic = true;
+		character.attachCharacter(flash, [withPlayAnim]);
+		addToCharacter(flash);
+	}
+
+	function flashOn(character:Character):Void{
+		character.getSprite().alpha = 0;
+	}
+
+	function flashOff(character:Character):Void{
+		character.getSprite().alpha = 1;
+	}
+
+	function flashFade(character:Character):Void{
+		character.getSprite().alpha = 0;
+		playstate.tweenManager.tween(character.getSprite(), {alpha: 1}, 1.5);
+	}
+
+}

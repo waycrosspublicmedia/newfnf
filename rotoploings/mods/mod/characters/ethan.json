@@ -1,0 +1,74 @@
+{
+	"animations": [
+		{
+			"offsets": [110, 0],
+			"loop": false,
+			"fps": 12,
+			"anim": "idle",
+			"indices": [],
+			"name": "idle"
+		},
+		{
+			"offsets": [110, -1],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "down"
+		},
+		{
+			"offsets": [110, 0],
+			"loop": false,
+			"fps": 12,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "left"
+		},
+		{
+			"offsets": [110, -1],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "right"
+		},
+		{
+			"offsets": [110, -1],
+			"loop": false,
+			"fps": 12,
+			"anim": "singUP",
+			"indices": [],
+			"name": "up"
+		},
+		{
+			"loop": false,
+			"offsets": [110, 0],
+			"anim": "transformacion",
+			"fps": 12,
+			"name": "transformation",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/ETHAN_FUNKINDAY",
+	"position": [-130, -20],
+	"dance_every_num_beats": 2,
+	"player_camera_position": [
+		0,
+		0
+	],
+	"healthicon": "ethan",
+	"swap_sing_sides": false,
+	"vslice_sustains": false,
+	"flip_x": true,
+	"healthbar_colors": [114, 151, 198],
+	"camera_position": [160, 90],
+	"player_position": [
+		0,
+		0
+	],
+	"sing_duration": 5,
+	"scale": 1.3,
+	"_editor_isPlayer": true
+}

@@ -1,0 +1,13 @@
+<!DOCTYPE codename-engine-character>
+<character x="-60" sprite="aethos/phase2/jerry" scale="1.1" camx="-100" camy="-170" color="#A17A37" applyStageMatrix="true">
+	<anim name="idle" anim="jerp2 idle" x="-498.59" y="-345.56" loop="true"/>
+	<anim name="singLEFT" anim="jerp2 left" x="483.23" y="-437.83"/>
+	<anim name="singDOWN" anim="Duplicate Items Folder/jerp2 down" x="-121.83" y="188.39"/>
+	<anim name="singUP" anim="jerp2 up" x="-254.71" y="-291.01"/>
+	<anim name="singRIGHT" anim="Duplicate Items Folder/jerp2 right copy" x="-194.49" y="187.25"/>
+	<anim name="singLEFT-loop" anim="jerp2 left" x="483.23" y="-437.83" indices="11"/>
+	<anim name="singDOWN-loop" anim="Duplicate Items Folder/jerp2 down" x="-121.83" y="188.39" indices="11"/>
+	<anim name="singUP-loop" anim="jerp2 up" x="-254.71" y="-291.01" indices="11"/>
+	<anim name="singRIGHT-loop" anim="Duplicate Items Folder/jerp2 right copy" x="-194.49" y="187.25" indices="11"/>
+	<anim name="deed" anim="jerp2deedisdone" x="-499.18" y="-346.27" indices="0..26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26"/>
+</character>

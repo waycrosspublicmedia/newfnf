@@ -1,0 +1,5 @@
+<!DOCTYPE codename-engine-character>
+<character x="100" y="150" sprite="matt" scale="1.2" icon="eddicons" gameOverChar="riddlebf" isGF="false">
+	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="true"/>
+	<anim name="animidle" anim="animidle" x="0" y="0" fps="24" loop="false"/>
+</character>

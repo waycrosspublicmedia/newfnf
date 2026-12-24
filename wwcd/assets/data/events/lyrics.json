@@ -1,0 +1,9 @@
+{
+	"params": [
+		{
+			"name": "what you want dat boi to say",
+			"type": "String",
+			"defaultValue": "after uhh"
+		}
+	]
+}

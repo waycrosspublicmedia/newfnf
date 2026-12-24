@@ -15,8 +15,8 @@ vec2 curve(vec2 uv)
 {
 	uv = (uv - 0.5) * 2.0;
 	uv *= 1.1;	
-	uv.x *= 1.0 + pow((abs(uv.y) / 5.0), 2.0);
-	uv.y *= 1.0 + pow((abs(uv.x) / 4.0), 2.0);
+	uv.x *= 1.0 + (uv.y * uv.y / 25.0);
+	uv.y *= 1.0 + (uv.x * uv.x / 16.0);
 	uv  = (uv / 2.0) + 0.5;
 	uv =  uv *0.92 + 0.04;
 	return uv;
@@ -28,12 +28,8 @@ void mainImage( out vec4 fragColor, in vec2 fragCoord )
     vec2 uv = fragCoord.xy / iResolution.xy;
 	uv = curve( uv );
     
-    vec3 col;
-
-    // Chromatic
-    col.r = texture(iChannel0,vec2(uv.x,uv.y)).x;
-    col.g = texture(iChannel0,vec2(uv.x,uv.y)).y;
-    col.b = texture(iChannel0,vec2(uv.x,uv.y)).z;
+    vec4 sourceColor = texture(iChannel0,uv);
+    vec3 col = sourceColor.rgb;
 
     col *= step(0.0, uv.x) * step(0.0, uv.y);
     col *= 1.0 - step(1.0, uv.x) * 1.0 - step(1.0, uv.y);
@@ -45,7 +41,7 @@ void mainImage( out vec4 fragColor, in vec2 fragCoord )
 
     col *= 0.99+0.01*sin(110.0*iTime);
 
-    fragColor = vec4(col,texture(iChannel0, uv).a);
+    fragColor = vec4(col,sourceColor.a);
 }
 
 void main() {

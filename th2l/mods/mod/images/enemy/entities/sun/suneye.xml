@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="suneye.png">
+<SubTexture name="anim0000" x="0" y="164" width="147" height="50" frameX="-112" frameY="-182" frameWidth="370" frameHeight="370" />
+<SubTexture name="anim0001" x="255" y="50" width="126" height="48" frameX="-123" frameY="-176" frameWidth="370" frameHeight="370" />
+<SubTexture name="anim0002" x="0" y="96" width="129" height="68" frameX="-121" frameY="-158" frameWidth="370" frameHeight="370" />
+<SubTexture name="anim0003" x="0" y="0" width="129" height="96" frameX="-121" frameY="-139" frameWidth="370" frameHeight="370" />
+<SubTexture name="anim0004" x="129" y="0" width="126" height="85" frameX="-123" frameY="-144" frameWidth="370" frameHeight="370" />
+<SubTexture name="idle0000" x="255" y="0" width="147" height="50" frameX="-113" frameY="-184" frameWidth="370" frameHeight="370" />
+<SubTexture name="idle0001" x="0" y="164" width="147" height="50" frameX="-112" frameY="-182" frameWidth="370" frameHeight="370" />
+</TextureAtlas>

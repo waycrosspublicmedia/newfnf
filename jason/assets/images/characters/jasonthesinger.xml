@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="jasonthesinger.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="D0000" x="6917" y="2321" width="508" height="578" frameX="-18" frameY="-10" frameWidth="528" frameHeight="588"/>
+	<SubTexture name="D0001" x="5357" y="2321" width="528" height="588"/>
+	<SubTexture name="D0002" x="5357" y="2321" width="528" height="588"/>
+	<SubTexture name="I0000" x="5357" y="2911" width="387" height="644"/>
+	<SubTexture name="L0000" x="5887" y="2321" width="506" height="592" frameX="0" frameY="-5" frameWidth="506" frameHeight="597"/>
+	<SubTexture name="L0001" x="2" y="2322" width="487" height="594" frameX="-18" frameY="0" frameWidth="506" frameHeight="597"/>
+	<SubTexture name="L0002" x="2" y="2322" width="487" height="594" frameX="-18" frameY="0" frameWidth="506" frameHeight="597"/>
+	<SubTexture name="R0000" x="6395" y="2321" width="520" height="572" frameX="0" frameY="-1" frameWidth="520" frameHeight="574"/>
+	<SubTexture name="R0001" x="6395" y="2895" width="491" height="574" frameX="-19" frameY="0" frameWidth="520" frameHeight="574"/>
+	<SubTexture name="R0002" x="6395" y="2895" width="491" height="574" frameX="-19" frameY="0" frameWidth="520" frameHeight="574"/>
+	<SubTexture name="U0000" x="491" y="2322" width="399" height="707" frameX="-12" frameY="0" frameWidth="417" frameHeight="708"/>
+	<SubTexture name="U0001" x="7427" y="2321" width="417" height="694" frameX="0" frameY="-14" frameWidth="417" frameHeight="708"/>
+	<SubTexture name="U0002" x="7427" y="2321" width="417" height="694" frameX="0" frameY="-14" frameWidth="417" frameHeight="708"/>
+	<SubTexture name="die0000" x="2" y="2" width="891" height="772" frameX="0" frameY="0" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0001" x="895" y="2" width="891" height="771" frameX="0" frameY="-9" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0002" x="1788" y="2" width="891" height="771" frameX="0" frameY="-19" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0003" x="3571" y="2321" width="891" height="770" frameX="0" frameY="-29" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0004" x="2681" y="2" width="891" height="771" frameX="0" frameY="-38" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0005" x="3574" y="2" width="891" height="771" frameX="0" frameY="-48" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0006" x="4464" y="2321" width="891" height="770" frameX="0" frameY="-58" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0007" x="4467" y="2" width="891" height="771" frameX="0" frameY="-67" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0008" x="5360" y="2" width="891" height="771" frameX="0" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0009" x="6253" y="2" width="891" height="771" frameX="0" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0010" x="7146" y="2" width="891" height="771" frameX="0" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0011" x="895" y="775" width="891" height="771" frameX="0" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0012" x="1788" y="775" width="891" height="771" frameX="0" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0013" x="2681" y="775" width="891" height="771" frameX="0" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0014" x="3574" y="775" width="891" height="771" frameX="0" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0015" x="4467" y="775" width="891" height="771" frameX="0" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0016" x="5360" y="775" width="891" height="771" frameX="0" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0017" x="6253" y="775" width="891" height="771" frameX="0" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0018" x="7146" y="775" width="891" height="771" frameX="0" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0019" x="2" y="776" width="891" height="771" frameX="0" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0020" x="895" y="1548" width="891" height="771" frameX="0" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0021" x="1788" y="1548" width="891" height="771" frameX="0" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0022" x="2681" y="1548" width="891" height="771" frameX="0" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0023" x="3574" y="1548" width="891" height="771" frameX="0" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0024" x="4467" y="1548" width="891" height="771" frameX="0" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0025" x="5360" y="1548" width="891" height="771" frameX="0" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0026" x="6253" y="1548" width="891" height="771" frameX="0" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0027" x="7146" y="1548" width="891" height="771" frameX="0" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0028" x="2" y="1549" width="891" height="771" frameX="0" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0029" x="2" y="1549" width="891" height="771" frameX="-1" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0030" x="895" y="2321" width="890" height="771" frameX="-1" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0031" x="895" y="2321" width="890" height="771" frameX="-1" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0032" x="5746" y="2915" width="507" height="174" frameX="-82" frameY="-612" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0033" x="5746" y="2915" width="507" height="174" frameX="-82" frameY="-612" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0034" x="5746" y="2915" width="507" height="174" frameX="-82" frameY="-612" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0035" x="895" y="2321" width="890" height="771" frameX="-1" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0036" x="895" y="2321" width="890" height="771" frameX="-1" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0037" x="895" y="2321" width="890" height="771" frameX="-1" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0038" x="5746" y="2915" width="507" height="174" frameX="-82" frameY="-612" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0039" x="5746" y="2915" width="507" height="174" frameX="-82" frameY="-612" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0040" x="5746" y="2915" width="507" height="174" frameX="-82" frameY="-612" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0041" x="895" y="2321" width="890" height="771" frameX="-1" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0042" x="895" y="2321" width="890" height="771" frameX="-1" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0043" x="5746" y="2915" width="507" height="174" frameX="-82" frameY="-612" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0044" x="5746" y="2915" width="507" height="174" frameX="-82" frameY="-612" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0045" x="895" y="2321" width="890" height="771" frameX="-1" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0046" x="895" y="2321" width="890" height="771" frameX="-1" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0047" x="7275" y="3017" width="507" height="174" frameX="-82" frameY="-612" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0048" x="7275" y="3017" width="507" height="174" frameX="-82" frameY="-612" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0049" x="1787" y="2321" width="890" height="771" frameX="-1" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0050" x="2" y="2" width="0" height="0" frameX="999" frameY="606" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0051" x="2679" y="2321" width="890" height="771" frameX="-1" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0052" x="2" y="2" width="0" height="0" frameX="999" frameY="606" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0053" x="1787" y="2321" width="890" height="771" frameX="-1" frameY="-77" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0054" x="7275" y="3017" width="507" height="174" frameX="-82" frameY="-612" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0055" x="7275" y="3017" width="507" height="174" frameX="-82" frameY="-612" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0056" x="2" y="2" width="0" height="0" frameX="999" frameY="606" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0057" x="2" y="2" width="0" height="0" frameX="999" frameY="606" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0058" x="2" y="2" width="0" height="0" frameX="999" frameY="606" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0059" x="7275" y="3017" width="507" height="174" frameX="-82" frameY="-612" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0060" x="7275" y="3017" width="507" height="174" frameX="-82" frameY="-612" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0061" x="2" y="2" width="0" height="0" frameX="999" frameY="606" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0062" x="2" y="2" width="0" height="0" frameX="999" frameY="606" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0063" x="7275" y="3017" width="507" height="174" frameX="-82" frameY="-612" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0064" x="7275" y="3017" width="507" height="174" frameX="-82" frameY="-612" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0065" x="2" y="2" width="0" height="0" frameX="999" frameY="606" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0066" x="2" y="2" width="0" height="0" frameX="999" frameY="606" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0067" x="7275" y="3017" width="507" height="174" frameX="-82" frameY="-612" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0068" x="2" y="2" width="0" height="0" frameX="999" frameY="606" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0069" x="7275" y="3017" width="507" height="174" frameX="-82" frameY="-612" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0070" x="2" y="2" width="0" height="0" frameX="999" frameY="606" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0071" x="7275" y="3017" width="507" height="174" frameX="-82" frameY="-612" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="die0072" x="2" y="2" width="0" height="0" frameX="999" frameY="606" frameWidth="891" frameHeight="848"/>
+	<SubTexture name="scream0000" x="6888" y="2901" width="385" height="658"/>
+</TextureAtlas>

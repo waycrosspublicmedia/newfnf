@@ -18,7 +18,10 @@ vec3 hsv2rgb(vec3 c) {
 }
 
 float rand(vec2 n) {
-    return fract(sin(cos(dot(n, vec2(12.9898, 12.1414)))) * 83758.5453);
+    // Arithmetic hash avoids two transcendental operations per noise corner.
+    vec3 p = fract(vec3(n.xyx) * 0.1031);
+    p += dot(p, p.yzx + 33.33);
+    return fract((p.x + p.y) * p.z);
 }
 
 float noise(vec2 n) {
@@ -29,12 +32,12 @@ float noise(vec2 n) {
 
 float fbm(vec2 n) {
     float total = 0.0, amplitude = 1.0;
-    for (int i = 0; i < 5; i++) {
+    for (int i = 0; i < 3; i++) {
         total += noise(n) * amplitude;
         n += n * 1.7;
         amplitude *= 0.47;
     }
-    return total;
+    return total * 1.09026; // Preserve the five-octave brightness range.
 }
 
 void main() {

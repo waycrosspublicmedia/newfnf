@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="DonutHealth.png">
+<SubTexture name="10000" x="0" y="0" width="139" height="130" frameX="0" frameY="0" frameWidth="129" frameHeight="120" />
+<SubTexture name="20000" x="139" y="0" width="139" height="130" frameX="0" frameY="0" frameWidth="129" frameHeight="120" />
+<SubTexture name="30000" x="0" y="130" width="139" height="130" frameX="0" frameY="0" frameWidth="129" frameHeight="120" />
+<SubTexture name="40000" x="139" y="130" width="139" height="130" frameX="0" frameY="0" frameWidth="129" frameHeight="120" />
+<SubTexture name="50000" x="278" y="0" width="139" height="130" frameX="0" frameY="0" frameWidth="129" frameHeight="120" />
+</TextureAtlas>

@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="desktop.png">
+	<!-- Created with Adobe Animate version 22.0.5.191 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="desk instance 10000" x="5" y="5" width="1280" height="720"/>
+	<SubTexture name="desk instance 10001" x="1290" y="5" width="1280" height="720"/>
+	<SubTexture name="desk instance 10002" x="2575" y="5" width="1280" height="720"/>
+	<SubTexture name="desk instance 10003" x="5" y="730" width="1280" height="720"/>
+</TextureAtlas>

@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="soultails" icon="face" color="#0043C0">
+	<anim name="idle" anim="soultailsposes idle0" x="0" y="0" fps="12" loop="true"/>
+	<anim name="singLEFT" anim="soultailsposes left0" x="-31" y="-4" fps="12" loop="false"/>
+	<anim name="singDOWN" anim="soultailsposes down0" x="3" y="26" fps="12" loop="false"/>
+	<anim name="singUP" anim="soultailsposes up0" x="0" y="-13" fps="12" loop="false"/>
+	<anim name="singRIGHT" anim="soultailsposes right0" x="23" y="-5" fps="12" loop="false"/>
+	<anim name="emerge" anim="tails emerge idle0" x="0" y="0" fps="12" loop="false"/>
+</character>

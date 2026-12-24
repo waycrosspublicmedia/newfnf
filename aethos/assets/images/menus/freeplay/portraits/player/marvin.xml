@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TextureAtlas imagePath="marvin.png" width="1065" height="3479">
+	<SubTexture name="idle0000" x="6" y="1172" width="1044" height="1158" frameX="-4" frameY="-0" frameWidth="1053" frameHeight="1162"/>
+	<SubTexture name="idle0001" x="6" y="1172" width="1044" height="1158" frameX="-4" frameY="-0" frameWidth="1053" frameHeight="1162"/>
+	<SubTexture name="idle0002" x="6" y="1172" width="1044" height="1158" frameX="-4" frameY="-0" frameWidth="1053" frameHeight="1162"/>
+	<SubTexture name="idle0003" x="6" y="1172" width="1044" height="1158" frameX="-4" frameY="-0" frameWidth="1053" frameHeight="1162"/>
+	<SubTexture name="idle0004" x="6" y="1172" width="1044" height="1158" frameX="-4" frameY="-0" frameWidth="1053" frameHeight="1162"/>
+	<SubTexture name="idle0005" x="6" y="2335" width="1053" height="1138" frameX="-0" frameY="-2" frameWidth="1053" frameHeight="1162"/>
+	<SubTexture name="idle0006" x="6" y="2335" width="1053" height="1138" frameX="-0" frameY="-2" frameWidth="1053" frameHeight="1162"/>
+	<SubTexture name="idle0007" x="6" y="2335" width="1053" height="1138" frameX="-0" frameY="-2" frameWidth="1053" frameHeight="1162"/>
+	<SubTexture name="idle0008" x="6" y="2335" width="1053" height="1138" frameX="-0" frameY="-2" frameWidth="1053" frameHeight="1162"/>
+	<SubTexture name="idle0009" x="6" y="2335" width="1053" height="1138" frameX="-0" frameY="-2" frameWidth="1053" frameHeight="1162"/>
+	<SubTexture name="idle0010" x="6" y="6" width="1041" height="1161" frameX="-7" frameY="-1" frameWidth="1053" frameHeight="1162"/>
+	<SubTexture name="idle0011" x="6" y="6" width="1041" height="1161" frameX="-7" frameY="-1" frameWidth="1053" frameHeight="1162"/>
+	<SubTexture name="idle0012" x="6" y="6" width="1041" height="1161" frameX="-7" frameY="-1" frameWidth="1053" frameHeight="1162"/>
+	<SubTexture name="idle0013" x="6" y="6" width="1041" height="1161" frameX="-7" frameY="-1" frameWidth="1053" frameHeight="1162"/>
+	<SubTexture name="idle0014" x="6" y="6" width="1041" height="1161" frameX="-7" frameY="-1" frameWidth="1053" frameHeight="1162"/>
+</TextureAtlas>

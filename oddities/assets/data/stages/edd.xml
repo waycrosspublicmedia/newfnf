@@ -1,0 +1,7 @@
+<!DOCTYPE codename-engine-stage>
+<stage name="edd" zoom="0.5">
+	<dad x="-900" y="100" camxoffset="100" scale="0.8"/>
+	<boyfriend camyoffset="-60" camxoffset="-100" x="270" y="220" scale="1"/>
+	<gf x="-130" y="200" scale="1"/>
+	<combo x="298.5" y="-30"/>
+</stage>

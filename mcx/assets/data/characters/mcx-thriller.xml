@@ -1,0 +1,11 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="mcxthrillerfit" scale="0.45" camx="550" camy="550" icon="mcxthrill" color="#0043C0">
+	<anim name="idle" anim="mcxthrillerfit idle0" x="0" y="0" fps="12" loop="false"/>
+	<anim name="singLEFT" anim="mcxthrillerfit left0" x="-8" y="-1" fps="12" loop="false"/>
+	<anim name="singDOWN" anim="mcxthrillerfit down0" x="-35" y="-20" fps="12" loop="false"/>
+	<anim name="singUP" anim="mcxthrillerfit up0" x="-20" y="30" fps="12" loop="false"/>
+	<anim name="singRIGHT" anim="mcxthrillerfit right0" x="-4" y="-3" fps="12" loop="false"/>
+	<anim name="idle-loop" anim="mcxthrillerfit loop idle0" x="0" y="0" fps="12" loop="true"/>
+	<anim name="goodbye" anim="thrilleroutfitcamera look at cam" x="-10" y="6" fps="12" loop="false"/>
+	<anim name="goodbye-loop" anim="thrilleroutfitcamera look at cam" x="-10" y="6" fps="12" loop="true" indices="2"/>
+</character>

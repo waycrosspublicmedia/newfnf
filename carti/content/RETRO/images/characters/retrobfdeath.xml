@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="retrobfdeath.png">
+	<!-- Created with Adobe Animate version 21.0.5.40714 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="explod0000" x="10" y="10" width="960" height="540"/>
+	<SubTexture name="explod0001" x="10" y="10" width="960" height="540"/>
+	<SubTexture name="explod0002" x="980" y="10" width="960" height="540"/>
+	<SubTexture name="explod0003" x="1950" y="10" width="960" height="540"/>
+	<SubTexture name="explod0004" x="2920" y="10" width="960" height="540"/>
+	<SubTexture name="explod0005" x="3890" y="10" width="960" height="540"/>
+	<SubTexture name="explod0006" x="4860" y="10" width="960" height="540"/>
+	<SubTexture name="explod0007" x="5830" y="10" width="960" height="540"/>
+	<SubTexture name="explod0008" x="6800" y="10" width="960" height="540"/>
+	<SubTexture name="explod0009" x="10" y="560" width="960" height="540"/>
+	<SubTexture name="explod0010" x="980" y="560" width="960" height="540"/>
+	<SubTexture name="explod0011" x="1950" y="560" width="960" height="540"/>
+	<SubTexture name="explod0012" x="2920" y="560" width="960" height="540"/>
+	<SubTexture name="explod0013" x="3890" y="560" width="960" height="540"/>
+	<SubTexture name="explod0014" x="4860" y="560" width="960" height="540"/>
+	<SubTexture name="explod0015" x="5830" y="560" width="960" height="540"/>
+	<SubTexture name="explod0016" x="6800" y="560" width="960" height="540"/>
+	<SubTexture name="explod0017" x="10" y="1110" width="960" height="540"/>
+	<SubTexture name="explod0018" x="980" y="1110" width="960" height="540"/>
+	<SubTexture name="explod0019" x="1950" y="1110" width="960" height="540"/>
+	<SubTexture name="explod0020" x="2920" y="1110" width="960" height="540"/>
+	<SubTexture name="explod0021" x="3890" y="1110" width="960" height="540"/>
+	<SubTexture name="explod0022" x="4860" y="1110" width="960" height="540"/>
+	<SubTexture name="explod0023" x="5830" y="1110" width="960" height="540"/>
+	<SubTexture name="explod0024" x="6800" y="1110" width="960" height="540"/>
+	<SubTexture name="explod0025" x="10" y="1660" width="960" height="540"/>
+	<SubTexture name="explod0026" x="980" y="1660" width="960" height="540"/>
+	<SubTexture name="explod0027" x="1950" y="1660" width="960" height="540"/>
+	<SubTexture name="explod0028" x="2920" y="1660" width="960" height="540"/>
+	<SubTexture name="explod0029" x="3890" y="1660" width="960" height="540"/>
+	<SubTexture name="explod0030" x="3890" y="1660" width="960" height="540"/>
+	<SubTexture name="explod0031" x="3890" y="1660" width="960" height="540"/>
+	<SubTexture name="explod0032" x="3890" y="1660" width="960" height="540"/>
+	<SubTexture name="explod0033" x="3890" y="1660" width="960" height="540"/>
+	<SubTexture name="explod0034" x="3890" y="1660" width="960" height="540"/>
+</TextureAtlas>

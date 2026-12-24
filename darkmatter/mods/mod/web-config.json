@@ -1,0 +1,12 @@
+{
+  "name": "Dark Matter Eclipse",
+  "storyMode": true,
+  "titleImage": true,
+  "loadingImage": true,
+  "portCredit": "Ported by Diesmos Games - Build 13 - 2026-12-23 15:51",
+  "menuAssets": [],
+  "songs": [
+    "mid-summer",
+    "lost-in-speculation"
+  ]
+}

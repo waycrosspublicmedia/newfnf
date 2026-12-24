@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="warningNEWNOTE.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="warn0000" x="1528" y="944" width="764" height="472" frameX="2" frameY="2" frameWidth="760" frameHeight="468"/>
+	<SubTexture name="warn0001" x="1528" y="944" width="764" height="472" frameX="2" frameY="2" frameWidth="760" frameHeight="468"/>
+	<SubTexture name="warn0002" x="1528" y="944" width="764" height="472" frameX="2" frameY="2" frameWidth="760" frameHeight="468"/>
+	<SubTexture name="warn0003" x="764" y="1416" width="764" height="472" frameX="2" frameY="2" frameWidth="760" frameHeight="468"/>
+	<SubTexture name="warn0004" x="0" y="472" width="764" height="472" frameX="2" frameY="2" frameWidth="760" frameHeight="468"/>
+	<SubTexture name="warn0005" x="0" y="0" width="764" height="472" frameX="2" frameY="2" frameWidth="760" frameHeight="468"/>
+	<SubTexture name="warn0006" x="764" y="0" width="764" height="472" frameX="2" frameY="2" frameWidth="760" frameHeight="468"/>
+	<SubTexture name="warn0007" x="764" y="472" width="764" height="472" frameX="2" frameY="2" frameWidth="760" frameHeight="468"/>
+	<SubTexture name="warn0008" x="0" y="944" width="764" height="472" frameX="2" frameY="2" frameWidth="760" frameHeight="468"/>
+	<SubTexture name="warn0009" x="1528" y="472" width="764" height="472" frameX="2" frameY="2" frameWidth="760" frameHeight="468"/>
+	<SubTexture name="warn0010" x="764" y="944" width="764" height="472" frameX="2" frameY="2" frameWidth="760" frameHeight="468"/>
+	<SubTexture name="warn0011" x="0" y="1416" width="764" height="472" frameX="0" frameY="0" frameWidth="762" frameHeight="470"/>
+	<SubTexture name="warn0012" x="1528" y="0" width="764" height="472" frameX="0" frameY="0" frameWidth="762" frameHeight="470"/>
+	<SubTexture name="warn0013" x="1528" y="0" width="764" height="472" frameX="0" frameY="0" frameWidth="762" frameHeight="470"/>
+	<SubTexture name="warn0014" x="1528" y="0" width="764" height="472" frameX="0" frameY="0" frameWidth="762" frameHeight="470"/>
+	<SubTexture name="warn0015" x="1528" y="0" width="764" height="472" frameX="0" frameY="0" frameWidth="762" frameHeight="470"/>
+	<SubTexture name="warn0016" x="1528" y="0" width="764" height="472" frameX="0" frameY="0" frameWidth="762" frameHeight="470"/>
+	<SubTexture name="warn0017" x="1528" y="0" width="764" height="472" frameX="0" frameY="0" frameWidth="762" frameHeight="470"/>
+	<SubTexture name="warn0018" x="1528" y="0" width="764" height="472" frameX="0" frameY="0" frameWidth="762" frameHeight="470"/>
+	<SubTexture name="warn0019" x="1528" y="0" width="764" height="472" frameX="0" frameY="0" frameWidth="762" frameHeight="470"/>
+	<SubTexture name="warn0020" x="1528" y="0" width="764" height="472" frameX="0" frameY="0" frameWidth="762" frameHeight="470"/>
+	<SubTexture name="warn0021" x="1528" y="0" width="764" height="472" frameX="0" frameY="0" frameWidth="762" frameHeight="470"/>
+	<SubTexture name="warn0022" x="1528" y="0" width="764" height="472" frameX="0" frameY="0" frameWidth="762" frameHeight="470"/>
+	<SubTexture name="warn0023" x="1528" y="0" width="764" height="472" frameX="0" frameY="0" frameWidth="762" frameHeight="470"/>
+	<SubTexture name="warn0024" x="1528" y="0" width="764" height="472" frameX="0" frameY="0" frameWidth="762" frameHeight="470"/>
+</TextureAtlas>

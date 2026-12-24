@@ -1,0 +1,26 @@
+{
+	"storyName": "ytes",
+	"hideFreeplay": false,
+	"weekBackground": "",
+	"difficulties": "Easy, Normal",
+	"weekBefore": "",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"bf",
+		""
+	],
+	"songs": [
+		[
+			"Tri-torial",
+			"hell",
+			[
+				146,
+				113,
+				253
+			]
+		]
+	],
+	"hideStoryMode": false,
+	"weekName": "VOLTEX"
+}

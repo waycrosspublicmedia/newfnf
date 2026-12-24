@@ -1,0 +1,32 @@
+﻿{"ATLAS": {"SPRITES":[ 
+{"SPRITE" : {"name": "0000","x":1488,"y":1,"w":1316,"h":876,"rotated": false}},
+{"SPRITE" : {"name": "0001","x":1,"y":1,"w":1485,"h":830,"rotated": false}},
+{"SPRITE" : {"name": "0002","x":2806,"y":1,"w":465,"h":933,"rotated": false}},
+{"SPRITE" : {"name": "0003","x":469,"y":1244,"w":342,"h":202,"rotated": false}},
+{"SPRITE" : {"name": "0004","x":3068,"y":1206,"w":234,"h":410,"rotated": true}},
+{"SPRITE" : {"name": "0005","x":940,"y":1242,"w":418,"h":212,"rotated": false}},
+{"SPRITE" : {"name": "0006","x":3068,"y":957,"w":392,"h":247,"rotated": false}},
+{"SPRITE" : {"name": "0007","x":3462,"y":957,"w":247,"h":392,"rotated": true}},
+{"SPRITE" : {"name": "0008","x":3948,"y":1,"w":50,"h":48,"rotated": false}},
+{"SPRITE" : {"name": "0009","x":940,"y":833,"w":458,"h":407,"rotated": false}},
+{"SPRITE" : {"name": "0010","x":1,"y":833,"w":466,"h":425,"rotated": false}},
+{"SPRITE" : {"name": "0011","x":469,"y":833,"w":469,"h":409,"rotated": false}},
+{"SPRITE" : {"name": "0012","x":4000,"y":1,"w":50,"h":48,"rotated": false}},
+{"SPRITE" : {"name": "0013","x":3761,"y":1,"w":185,"h":720,"rotated": true}},
+{"SPRITE" : {"name": "0014","x":3761,"y":723,"w":185,"h":720,"rotated": true}},
+{"SPRITE" : {"name": "0015","x":3273,"y":1,"w":486,"h":476,"rotated": false}},
+{"SPRITE" : {"name": "0016","x":3273,"y":479,"w":486,"h":476,"rotated": false}},
+{"SPRITE" : {"name": "0017","x":1846,"y":879,"w":442,"h":404,"rotated": false}},
+{"SPRITE" : {"name": "0018","x":1400,"y":879,"w":444,"h":414,"rotated": false}},
+{"SPRITE" : {"name": "0019","x":2290,"y":879,"w":387,"h":424,"rotated": false}},
+{"SPRITE" : {"name": "0020","x":2679,"y":936,"w":387,"h":424,"rotated": false}}
+]},
+"meta": {
+"app": "Adobe Animate",
+"version": "22.0.0.93",
+"image": "spritemap1.png",
+"format": "RGBA8888",
+"size": {"w":4051,"h":1617},
+"resolution": "1"
+}
+}

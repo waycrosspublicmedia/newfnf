@@ -1,0 +1,15 @@
+<!DOCTYPE codename-engine-stage>
+<stage startCamPosY="300" folder="stages/marge/" zoom="0.9" startCamPosX="300">
+	<sprite scrolly="0.9" x="204" y="-152" sprite="OutsideWindow" scale="1.2" scrollx="0.9" name="OutsideWindow"/>
+	<sprite x="-1300" name="BGBase" sprite="BGBase" y="-644"/>
+	<sprite x="-822" name="Bottom_Counter" sprite="Bottom_Counter" y="89"/>
+	<sprite x="47" name="Table" sprite="Table" y="285"/>
+	<sprite x="-841" name="Up_top_cabinets" sprite="Up_top_cabinets" y="-490"/>
+	<gf scrolly="1" x="435" scrollx="1" y="172"/>
+	<dad x="-92" y="47"/>
+	<bf x="914" camyoffset="-50" y="121"/>
+	<combo x="946" y="118"/>
+	<sprite x="468" name="LampAbove" sprite="LampAbove" y="-486"/>
+	<sprite x="-448" name="lamplight" sprite="LampLight" y="-840"/>
+	<sprite x="94" name="windowlight" sprite="LightWindow" y="-249"/>
+</stage>

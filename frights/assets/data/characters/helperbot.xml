@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character scale="1.33" icon="sprite-icon">
+	<anim name="idle" anim="idle0" x="-7.09" y="-1.87"/>
+	<anim name="singLEFT" anim="left0" x="121.81" y="-24.92"/>
+	<anim name="singDOWN" anim="down0" x="-7.3" y="-74.35"/>
+	<anim name="singUP" anim="up0" x="6" y="24"/>
+	<anim name="singRIGHT" anim="right0" x="-61.13" y="-8.48"/>
+	<anim name="singLEFT-alt" anim="left alt pose" x="138.75" y="-35.45"/>
+	<anim name="singDOWN-alt" anim="downalt" x="75.89" y="-72.1"/>
+	<anim name="singUP-alt" anim="upalt" x="64.89" y="23.75"/>
+	<anim name="singRIGHT-alt" anim="rightalt" x="-46.96" y="-14.08"/>
+</character>

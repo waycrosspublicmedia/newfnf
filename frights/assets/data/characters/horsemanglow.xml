@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="125" y="-150" camx="-175" scale="1.5">
+	<anim name="idle" anim="glowidle" x="-5.72"/>
+	<anim name="singDOWN" anim="glowup" x="5.35" y="-30.05" indices="4..0"/>
+	<anim name="singRIGHT" anim="glowright" x="-33.34" y="11.33"/>
+	<anim name="singLEFT" anim="glowleft" x="46.04" y="-1.96"/>
+	<anim name="singUP" anim="glowup" x="-4.53" y="80.9"/>
+</character>

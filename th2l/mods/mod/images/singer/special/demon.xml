@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="demon.png">
+<SubTexture name="idle0000" x="1620" y="421" width="292" height="418" frameX="-116" frameY="-45" frameWidth="540" frameHeight="500" />
+<SubTexture name="idle0001" x="1620" y="839" width="298" height="417" frameX="-110" frameY="-46" frameWidth="540" frameHeight="500" />
+<SubTexture name="anim0000" x="1620" y="0" width="302" height="421" frameX="-119" frameY="-47" frameWidth="540" frameHeight="500" />
+<SubTexture name="anim0001" x="1074" y="1000" width="299" height="432" frameX="-132" frameY="-40" frameWidth="540" frameHeight="500" />
+<SubTexture name="ready0000" x="464" y="1000" width="305" height="436" frameX="-131" frameY="-38" frameWidth="540" frameHeight="500" />
+<SubTexture name="ready0001" x="769" y="1000" width="305" height="436" frameX="-129" frameY="-38" frameWidth="540" frameHeight="500" />
+<SubTexture name="end0000" x="1080" y="500" width="540" height="500" frameX="0" frameY="0" frameWidth="540" frameHeight="500" />
+</TextureAtlas>

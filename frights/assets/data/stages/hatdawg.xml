@@ -1,0 +1,25 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/hat dawg/" name="hatdawg" zoom="0.65">
+	<sprite x="-245.635106865464" scroll="0.5" sprite="sky" y="-304.50587879113" type="none" name="sky"/>
+    <sprite x="-245.635106865464" scroll="0.5" sprite="pico/sky" y="-304.50587879113" type="none" name="skyPico"/>
+	<sprite x="-158.859941464427" scroll="0.6" sprite="volcano" y="-106.284784516623" type="none" name="volcano"/>
+	<sprite x="1748.13416367519" scroll="0.6" sprite="towerbg" y="-214.057333604154" type="none" name="towerbg"/>
+	<sprite x="512.563943983188" scroll="0.7" sprite="buildingback" y="58.13725093224" type="none" name="buildingback"/>
+	<sprite x="-175" scroll="0.75" sprite="hills2" y="109" type="none" name="hills2"/>
+	<sprite x="-134" scroll="0.85" sprite="hills1" y="68" type="none" name="hills1"/>
+	<sprite type="none" sprite="ground" name="ground"/>
+	<sprite x="1191.18406226675" sprite="backelevator" y="97.2500886084311" type="none" name="backelevator"/>
+	<girlfriend scale="0.55" x="1196.63491092153" scroll="1" y="163.243257620798"/>
+	<sprite x="1212.41661232402" sprite="doorleft" y="111.598815831273" type="none" name="doorleft"/>
+	<sprite x="1363" sprite="doorright" y="111.6" type="none" name="doorright"/>
+	<sprite x="1139.2153586358" sprite="elevatorfront" y="-448.642951299446" type="none" name="elevatorfront"/>
+	<dad scale="0.7" x="736" y="370" camxoffset="100"/>
+	<boyfriend scale="0.7" x="1650" camxoffset="-150" y="385"/>
+	<sprite x="-276.999310189557" sprite="bushfgleft" y="586.54284167951" type="none" name="bushfgleft"/>
+	<sprite x="1837.12092528369" sprite="bushfgright" y="675.285419640483" type="none" name="bushfgright"/>
+	<combo x="1150" y="500"/>
+	<sprite type="none" sprite="AddLayer" name="addLayer" y="-200"/>
+    <sprite type="none" sprite="pico/AddLayer" name="addLayerPico" y="-200"/>
+	<sprite type="none" sprite="MultiplyLayer" y="616" name="multiplyLayer"/>
+    <sprite type="none" sprite="pico/MultiplyLayer" y="616" name="multiplyLayerPico"/>
+</stage>

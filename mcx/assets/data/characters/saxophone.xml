@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="saxophone" icon="sprite-icon">
+	<anim name="idle" anim="saxophone idle0" x="0" y="0" fps="12" loop="true"/>
+	<anim name="singRIGHT" anim="saxophone right0" x="-8" y="2" fps="12" loop="false"/>
+	<anim name="singLEFT" anim="saxophone left0" x="-4" y="-5" fps="12" loop="false"/>
+	<anim name="singUP" anim="saxophone up0" x="-6" y="2" fps="12" loop="false"/>
+	<anim name="singDOWN" anim="saxophone down0" x="-8" y="-5" fps="12" loop="false"/>
+</character>

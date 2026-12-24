@@ -1,0 +1,20 @@
+{
+	"customValues": {},
+	"color": "#000000",
+	"artist": "Slingmingo",
+	"opponentModeAllowed": false,
+	"portraits": [
+		"jerry",
+		"marvin"
+	],
+	"icon": "jerryp1",
+	"difficulties": [
+		"normal"
+	],
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "Aethos",
+	"beatsPerMeasure": 4,
+	"needsVoices": false,
+	"bpm": 175
+}

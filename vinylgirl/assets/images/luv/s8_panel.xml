@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="panelS8.png">
+	<!-- Created with Adobe Animate version 22.0.0.93 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Idle instance 10000" x="1" y="1" width="433" height="416"/>
+	<SubTexture name="Idle instance 10001" x="1" y="1" width="433" height="416"/>
+	<SubTexture name="Idle instance 10002" x="1" y="1" width="433" height="416"/>
+	<SubTexture name="Idle instance 10003" x="1" y="1" width="433" height="416"/>
+	<SubTexture name="Idle instance 10004" x="1" y="1" width="433" height="416"/>
+	<SubTexture name="Idle instance 10005" x="436" y="1" width="433" height="416"/>
+	<SubTexture name="Idle instance 10006" x="436" y="1" width="433" height="416"/>
+	<SubTexture name="Idle instance 10007" x="436" y="1" width="433" height="416"/>
+	<SubTexture name="Idle instance 10008" x="436" y="1" width="433" height="416"/>
+	<SubTexture name="Idle instance 10009" x="436" y="1" width="433" height="416"/>
+	<SubTexture name="Sing Down instance 10000" x="871" y="1" width="433" height="416"/>
+	<SubTexture name="Sing Down instance 10001" x="871" y="1" width="433" height="416"/>
+	<SubTexture name="Sing Down instance 10002" x="1306" y="1" width="433" height="416"/>
+	<SubTexture name="Sing Down instance 10003" x="1306" y="1" width="433" height="416"/>
+	<SubTexture name="Sing Down instance 10004" x="1306" y="1" width="433" height="416"/>
+	<SubTexture name="Sing Down instance 10005" x="1306" y="1" width="433" height="416"/>
+	<SubTexture name="Sing Down instance 10006" x="1306" y="1" width="433" height="416"/>
+	<SubTexture name="Sing Down instance 10007" x="1306" y="1" width="433" height="416"/>
+	<SubTexture name="Sing Down instance 10008" x="1306" y="1" width="433" height="416"/>
+	<SubTexture name="Sing Down instance 10009" x="1306" y="1" width="433" height="416"/>
+	<SubTexture name="Sing Left instance 10000" x="1" y="419" width="433" height="416"/>
+	<SubTexture name="Sing Left instance 10001" x="1" y="419" width="433" height="416"/>
+	<SubTexture name="Sing Left instance 10002" x="436" y="419" width="433" height="416"/>
+	<SubTexture name="Sing Left instance 10003" x="436" y="419" width="433" height="416"/>
+	<SubTexture name="Sing Left instance 10004" x="436" y="419" width="433" height="416"/>
+	<SubTexture name="Sing Left instance 10005" x="436" y="419" width="433" height="416"/>
+	<SubTexture name="Sing Left instance 10006" x="436" y="419" width="433" height="416"/>
+	<SubTexture name="Sing Left instance 10007" x="436" y="419" width="433" height="416"/>
+	<SubTexture name="Sing Left instance 10008" x="436" y="419" width="433" height="416"/>
+	<SubTexture name="Sing Left instance 10009" x="436" y="419" width="433" height="416"/>
+	<SubTexture name="Sing Right instance 10000" x="871" y="419" width="433" height="416"/>
+	<SubTexture name="Sing Right instance 10001" x="871" y="419" width="433" height="416"/>
+	<SubTexture name="Sing Right instance 10002" x="1306" y="419" width="433" height="416"/>
+	<SubTexture name="Sing Right instance 10003" x="1306" y="419" width="433" height="416"/>
+	<SubTexture name="Sing Right instance 10004" x="1306" y="419" width="433" height="416"/>
+	<SubTexture name="Sing Right instance 10005" x="1306" y="419" width="433" height="416"/>
+	<SubTexture name="Sing Right instance 10006" x="1306" y="419" width="433" height="416"/>
+	<SubTexture name="Sing Right instance 10007" x="1306" y="419" width="433" height="416"/>
+	<SubTexture name="Sing Right instance 10008" x="1306" y="419" width="433" height="416"/>
+	<SubTexture name="Sing Right instance 10009" x="1306" y="419" width="433" height="416"/>
+	<SubTexture name="Sing Up instance 10000" x="1" y="837" width="433" height="416"/>
+	<SubTexture name="Sing Up instance 10001" x="1" y="837" width="433" height="416"/>
+	<SubTexture name="Sing Up instance 10002" x="436" y="837" width="433" height="416"/>
+	<SubTexture name="Sing Up instance 10003" x="436" y="837" width="433" height="416"/>
+	<SubTexture name="Sing Up instance 10004" x="436" y="837" width="433" height="416"/>
+	<SubTexture name="Sing Up instance 10005" x="436" y="837" width="433" height="416"/>
+	<SubTexture name="Sing Up instance 10006" x="436" y="837" width="433" height="416"/>
+	<SubTexture name="Sing Up instance 10007" x="436" y="837" width="433" height="416"/>
+	<SubTexture name="Sing Up instance 10008" x="436" y="837" width="433" height="416"/>
+	<SubTexture name="Sing Up instance 10009" x="436" y="837" width="433" height="416"/>
+</TextureAtlas>

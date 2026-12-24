@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="shieldnote.png">
+<SubTexture name="purple0000" x="0" y="0" width="80" height="94" frameX="0" frameY="0" frameWidth="80" frameHeight="94" />
+<SubTexture name="blue0000" x="0" y="0" width="80" height="94" frameX="0" frameY="0" frameWidth="80" frameHeight="94" />
+<SubTexture name="green0000" x="0" y="0" width="80" height="94" frameX="0" frameY="0" frameWidth="80" frameHeight="94" />
+<SubTexture name="red0000" x="0" y="0" width="80" height="94" frameX="0" frameY="0" frameWidth="80" frameHeight="94" />
+<SubTexture name="purple hold piece0000" x="0" y="0" width="80" height="94" frameX="0" frameY="0" frameWidth="80" frameHeight="94" />
+<SubTexture name="pruple end hold0000" x="0" y="0" width="80" height="94" frameX="0" frameY="0" frameWidth="80" frameHeight="94" />
+<SubTexture name="blue hold piece0000" x="0" y="0" width="80" height="94" frameX="0" frameY="0" frameWidth="80" frameHeight="94" />
+<SubTexture name="blue hold end0000" x="0" y="0" width="80" height="94" frameX="0" frameY="0" frameWidth="80" frameHeight="94" />
+<SubTexture name="green hold piece0000" x="0" y="0" width="80" height="94" frameX="0" frameY="0" frameWidth="80" frameHeight="94" />
+<SubTexture name="green hold end0000" x="0" y="0" width="80" height="94" frameX="0" frameY="0" frameWidth="80" frameHeight="94" />
+<SubTexture name="right hold piece0000" x="0" y="0" width="80" height="94" frameX="0" frameY="0" frameWidth="80" frameHeight="94" />
+<SubTexture name="red hold end0000" x="0" y="0" width="80" height="94" frameX="0" frameY="0" frameWidth="80" frameHeight="94" />
+</TextureAtlas>

@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="shard.png">
+<SubTexture name="idle0000" x="0" y="0" width="32" height="64" frameX="-18" frameY="-3" frameWidth="70" frameHeight="70" />
+<SubTexture name="idle0001" x="65" y="0" width="33" height="63" frameX="-17" frameY="-3" frameWidth="70" frameHeight="70" />
+<SubTexture name="idle0002" x="32" y="0" width="33" height="64" frameX="-17" frameY="-3" frameWidth="70" frameHeight="70" />
+</TextureAtlas>

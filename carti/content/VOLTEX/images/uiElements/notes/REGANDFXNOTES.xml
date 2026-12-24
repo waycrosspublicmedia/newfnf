@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="REGANDFXNOTES.png">
+	<!-- Created with Adobe Animate version 20.0.3.25487 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="FX NOTE0000" x="2" y="2" width="330" height="40"/>
+	<SubTexture name="FX NOTE HOLD BAR0000" x="2" y="46" width="313" height="16"/>
+	<SubTexture name="FX NOTE HOLD END0000" x="2" y="66" width="313" height="16"/>
+</TextureAtlas>

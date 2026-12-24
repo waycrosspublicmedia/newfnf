@@ -1,0 +1,35 @@
+{
+	"color": "#000000",
+	"customValues": {
+		"customName": "cOrnered",
+		"titleCardSubtext": "* by Skie/pause(0.5)/\n* ft. Mar Mar",
+		"credits": {
+			"CHART": "FROSTIC",
+			"BACKGROUND": "HLOARTS",
+			"SPRITES": "SAMUEL PASTEL, CHUF, YEEZUS (HORRORSPINN)",
+			"SONG": "SKIE, MAR MAR"
+		},
+		"gameover": {
+			"isMonster": false,
+			"quote": "I know you can do it, BOYFRIEND!",
+			"song": "cornered",
+			"sound": "gf"
+		},
+		"stats": "* SANS 55 ATK 46 DEF\n* He looks weirdly relaxed.\n* You hear him talking to himself.",
+		"characterX": null
+	},
+	"opponentModeAllowed": false,
+	"icon": "face",
+	"difficulties": [
+		"hard"
+	],
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "Cornered",
+	"beatsPerMeasure": 4,
+	"needsVoices": true,
+	"variants": [
+		"final hours"
+	],
+	"bpm": 120
+}

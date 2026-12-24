@@ -1,0 +1,17 @@
+{
+	"opponentModeAllowed": false,
+	"icon": "nyan",
+	"difficulties": [
+		"HARD"
+	],
+	"parsedColor": -6513508,
+	"customValues": {},
+	"color": "#9C9C9C",
+	"name": "nyan",
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "nyan",
+	"beatsPerMeasure": 4,
+	"needsVoices": true,
+	"bpm": 185
+}

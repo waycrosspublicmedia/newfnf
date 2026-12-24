@@ -1,0 +1,17 @@
+{
+	"name": "punk",
+	"expressions": {
+		"normal": "Normal"
+	},
+	"position": [
+		400,
+		-550
+	],
+	"scale": 0.2,
+	"sounds": [
+		"pixelText"
+	],
+	"soundChance": 100,
+	"soundPath": "sounds/",
+	"bakedScale": 0.2
+}

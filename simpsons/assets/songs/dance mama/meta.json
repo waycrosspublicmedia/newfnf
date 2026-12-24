@@ -1,0 +1,15 @@
+{
+	"customValues": {},
+	"color": "#FFCC32",
+	"opponentModeAllowed": true,
+	"difficulties": [
+		"Hard"
+	],
+	"icon": "marge",
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"displayName": "Dance Mama",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 124
+}

@@ -1,0 +1,24 @@
+<!DOCTYPE codename-engine-character>
+<character x="-60" y="30" sprite="aethos/phase2/marvin" scale="1.1" flipX="true" camx="-200" camy="150" isPlayer="true" icon="marvinp2" color="#974142" applyStageMatrix="true" centercam="true" postStageMatrixApply="true">
+	<anim name="idle" anim="marvp2idle" x="-226.83" y="-341.05" loop="true"/>
+	<anim name="singLEFT" anim="marvp2left" x="-610.05" y="-351.43"/>
+	<anim name="singDOWN" anim="marvp2down" x="-253.35" y="-448.11"/>
+	<anim name="singUP" anim="marvp2up" x="-217.71" y="-235.32"/>
+	<anim name="singRIGHT" anim="marvp2right" x="-610.55" y="-353.44"/>
+	<anim name="singLEFT-loop" anim="marvp2left" x="-610.05" y="-351.43" indices="8..15"/>
+	<anim name="singDOWN-loop" anim="marvp2down" x="-253.35" y="-448.11" indices="8..15"/>
+	<anim name="singUP-loop" anim="marvp2up" x="-217.71" y="-235.32" indices="8..15"/>
+	<anim name="singRIGHT-loop" anim="marvp2right" x="-610.55" y="-353.44" indices="8..15"/>
+	<anim name="idle-alt" anim="marvp2idle bit" x="-241.82" y="-340.91" loop="true"/>
+	<anim name="singUP-alt" anim="marvp2up bit" x="-227.09" y="-235.82"/>
+	<anim name="singDOWN-alt" anim="marvp2down bit" x="-252.36" y="-447.64"/>
+	<anim name="singRIGHT-alt" anim="marvp2right bit" x="-610.55" y="-354.36"/>
+	<anim name="singLEFT-alt" anim="marvp2left bit" x="-611" y="-351.73"/>
+	<anim name="singUP-alt-loop" anim="marvp2up bit" x="-227.09" y="-235.82" indices="9..15"/>
+	<anim name="singDOWN-alt-loop" anim="marvp2down bit" x="-252.36" y="-447.64" indices="8..15"/>
+	<anim name="singRIGHT-alt-loop" anim="marvp2right bit" x="-610.55" y="-354.36" indices="9..15"/>
+	<anim name="singLEFT-alt-loop" anim="marvp2left bit" x="-611" y="-351.73" indices="8..15"/>
+	<anim name="firstDeath" anim="marvp2die" x="-237" y="-341"/>
+	<anim name="deathLoop" anim="marvp2die" x="-237" y="-341" loop="true" indices="22..29"/>
+	<anim name="deathConfirm" anim="marvp2die" x="-237" y="-341" loop="true" indices="22..29"/>
+</character>

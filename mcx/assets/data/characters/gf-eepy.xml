@@ -1,0 +1,4 @@
+<!DOCTYPE codename-engine-character>
+<character x="100" y="275" sprite="MobianGFSunNew" scale="0.4" icon="gf" color="#A5004D" isGF="true">
+	<anim name="idle" anim="MobianGFSunNew MobianGF idle0" x="0" y="0" fps="24" loop="true"/>
+</character>

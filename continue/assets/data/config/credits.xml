@@ -1,0 +1,24 @@
+<!DOCTYPE codename-mod-credits>
+<menu name="Fan-Playable Credits" desc="The credits for Continue V2 Fan-Playable!">
+	<credit name="TRFerret" desc="Made this whole thing playable! Programmer, charter, made the Green Hill and Marble Zone stages, and the two sprite edits of Fake Pendrive" icon="ferret" size="100" url="https://bsky.app/profile/trferret.bsky.social"/>
+	<credit name="ProjectHAnimation" desc="Made the game over art, evil menu, options and credits menu backgrounds" icon="project" size="100" url="https://projecthanimation.newgrounds.com/"/>
+	<credit name="Bonniefivenight" desc="Made the Discord RPC gameplay icons and gave the idea of the global lightning flashes during the Marble Zone section" icon="bonnie" size="100" url="https://bsky.app/profile/bonerfnaf.bsky.social"/>
+</menu>
+
+<menu name="Continue Credits" desc="The credits behind the song Continue V2!">
+	<credit name="FNF VS Sonic.exe" desc="FNF Mod that Continue originates from, check out the GameJolt page!" icon="scaryyy" size="100" url="https://gamejolt.com/games/vssonicexe/909133"/>
+
+	<credit name="krystalklean" desc="Continue V2 Composer" icon="krystal" size="100" url="https://x.com/krystalklean234"/>
+	<credit name="tiled" desc="Continue V2 Vocals" icon="tiled" size="100" url="https://x.com/tiledmind_art"/>
+	<credit name="Mani" desc="Continue V2 Lyrics Section VA" icon="mani" size="100" url="https://x.com/ManipulatorTime"/>
+	<credit name="NexusVGM" desc="Continue V2 Beginning Instrumental and Continue V1 Composer" icon="nexus" size="100" url="https://x.com/NexusNOTVGM"/>
+</menu>
+
+<menu name="Special Thanks" desc="Special thanks for special people :)">
+	<credit name="SEGA" desc="wow i wonder why they're here (sonic the hedgehog)" icon="" size="100" url="https://www.sega.com/"/>
+	<credit name="vibingleaf" desc="El Pendrive Azul take that Continue is based off of" icon="vibingleaf" size="100" url="https://x.com/vibingleaf"/>
+	<credit name="Glitchead0" desc="Made the note quantization script" icon="glitchead0" size="100" url="https://x.com/Glitcheado0_"/>
+	<credit name="bctix" desc="Made the lyrics script" icon="bctix" size="100" url="https://github.com/bctix"/>
+	<credit name="GiannaHart" desc="Gave the idea of the global lightning flashes during the Marble Zone section" icon=" " size="100" url="https://x.com/giaisall"/>
+	<credit name="SnowTheFox" desc="Inspiration to make this mod" icon="snow" size="100" url="https://x.com/SnowTheFox122"/>
+</menu>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="GATE_OPEN_NORMAL.png" width="4600" height="1102">
+	<SubTexture name="GATE OPEN NORMAL instance 10000" x="1973" y="1" width="649" height="360" frameX="-317" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN NORMAL instance 10001" x="1973" y="1" width="649" height="360" frameX="-317" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN NORMAL instance 10002" x="1973" y="1" width="649" height="360" frameX="-317" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN NORMAL instance 10003" x="1973" y="1" width="649" height="360" frameX="-317" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN NORMAL instance 10004" x="1973" y="1" width="649" height="360" frameX="-317" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN NORMAL instance 10005" x="1973" y="1" width="649" height="360" frameX="-317" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN NORMAL instance 10006" x="1065" y="371" width="649" height="360" frameX="-317" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN NORMAL instance 10007" x="1638" y="741" width="649" height="360" frameX="-317" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN NORMAL instance 10008" x="1724" y="371" width="649" height="360" frameX="-317" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN NORMAL instance 10009" x="2297" y="741" width="649" height="360" frameX="-317" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN NORMAL instance 10010" x="2632" y="1" width="649" height="360" frameX="-317" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN NORMAL instance 10011" x="2383" y="371" width="649" height="360" frameX="-317" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN NORMAL instance 10012" x="2956" y="741" width="649" height="360" frameX="-317" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN NORMAL instance 10013" x="3291" y="1" width="649" height="360" frameX="-317" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN NORMAL instance 10014" x="3042" y="371" width="649" height="360" frameX="-317" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN NORMAL instance 10015" x="3615" y="741" width="649" height="360" frameX="-317" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN NORMAL instance 10016" x="3950" y="1" width="649" height="360" frameX="-317" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN NORMAL instance 10017" x="1973" y="1" width="649" height="360" frameX="-317" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN NORMAL instance 10018" x="3701" y="371" width="640" height="360" frameX="-322" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN NORMAL instance 10019" x="1297" y="1" width="666" height="360" frameX="-309" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN NORMAL instance 10020" x="884" y="741" width="744" height="360" frameX="-270" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN NORMAL instance 10021" x="1" y="741" width="873" height="360" frameX="-206" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN NORMAL instance 10022" x="1" y="371" width="1054" height="360" frameX="-115" frameY="-0" frameWidth="1287" frameHeight="360"/>
+	<SubTexture name="GATE OPEN NORMAL instance 10023" x="1" y="1" width="1286" height="360" frameX="-0" frameY="-0" frameWidth="1287" frameHeight="360"/>
+</TextureAtlas>

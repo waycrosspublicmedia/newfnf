@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="gf.png">
+<SubTexture name="idle0000" x="821" y="500" width="408" height="487" frameX="-59" frameY="-12" frameWidth="540" frameHeight="500" />
+<SubTexture name="idle0001" x="985" y="0" width="409" height="489" frameX="-56" frameY="-11" frameWidth="540" frameHeight="500" />
+<SubTexture name="1dir0000" x="2212" y="0" width="455" height="396" frameX="-5" frameY="-104" frameWidth="540" frameHeight="500" />
+<SubTexture name="1dir0001" x="1698" y="1462" width="445" height="408" frameX="-10" frameY="-92" frameWidth="540" frameHeight="500" />
+<SubTexture name="3dir0000" x="839" y="988" width="442" height="462" frameX="-86" frameY="-38" frameWidth="540" frameHeight="500" />
+<SubTexture name="3dir0001" x="403" y="988" width="436" height="464" frameX="-86" frameY="-36" frameWidth="540" frameHeight="500" />
+<SubTexture name="0dir0000" x="0" y="1462" width="449" height="458" frameX="0" frameY="-42" frameWidth="540" frameHeight="500" />
+<SubTexture name="0dir0001" x="1281" y="988" width="437" height="462" frameX="-8" frameY="-38" frameWidth="540" frameHeight="500" />
+<SubTexture name="2dir0000" x="0" y="0" width="484" height="500" frameX="-15" frameY="0" frameWidth="540" frameHeight="500" />
+<SubTexture name="2dir0001" x="484" y="0" width="501" height="499" frameX="-6" frameY="-1" frameWidth="540" frameHeight="500" />
+<SubTexture name="miss0000" x="0" y="500" width="411" height="488" frameX="-56" frameY="-11" frameWidth="540" frameHeight="500" />
+<SubTexture name="miss0001" x="411" y="500" width="410" height="488" frameX="-55" frameY="-11" frameWidth="540" frameHeight="500" />
+<SubTexture name="miss0002" x="1394" y="0" width="408" height="485" frameX="-58" frameY="-14" frameWidth="540" frameHeight="500" />
+<SubTexture name="block0000" x="0" y="988" width="403" height="474" frameX="-69" frameY="-26" frameWidth="540" frameHeight="500" />
+<SubTexture name="block0001" x="1394" y="485" width="394" height="484" frameX="-68" frameY="-16" frameWidth="540" frameHeight="500" />
+<SubTexture name="hurt0000" x="1802" y="0" width="410" height="460" frameX="-41" frameY="-40" frameWidth="540" frameHeight="500" />
+<SubTexture name="hurt0001" x="449" y="1462" width="426" height="453" frameX="-39" frameY="-47" frameWidth="540" frameHeight="500" />
+<SubTexture name="taunt0000" x="1285" y="1462" width="413" height="433" frameX="-79" frameY="-67" frameWidth="540" frameHeight="500" />
+<SubTexture name="taunt0001" x="875" y="1462" width="410" height="435" frameX="-81" frameY="-65" frameWidth="540" frameHeight="500" />
+<SubTexture name="turn0000" x="1802" y="908" width="408" height="446" frameX="-65" frameY="-54" frameWidth="540" frameHeight="500" />
+<SubTexture name="turn0001" x="1802" y="460" width="407" height="448" frameX="-63" frameY="-52" frameWidth="540" frameHeight="500" />
+</TextureAtlas>

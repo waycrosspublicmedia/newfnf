@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Cedric.png">
+<SubTexture name="Cedric idle0000" x="1555" y="1512" width="520" height="685" frameX="-257" frameY="-201" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="Cedric idle0001" x="1027" y="1512" width="528" height="690" frameX="-250" frameY="-196" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="Cedric idle0002" x="0" y="1512" width="536" height="703" frameX="-243" frameY="-182" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="Cedric idle0003" x="1845" y="0" width="531" height="706" frameX="-244" frameY="-179" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="Cedric idle0004" x="996" y="785" width="526" height="708" frameX="-246" frameY="-177" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="Cedric left0000" x="536" y="1512" width="491" height="695" frameX="-59" frameY="-198" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="Cedric left0001" x="1845" y="706" width="479" height="705" frameX="-77" frameY="-187" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="Cedric down0000" x="2376" y="0" width="465" height="685" frameX="-312" frameY="-202" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="Cedric down0001" x="2841" y="1348" width="496" height="667" frameX="-293" frameY="-219" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="Cedric up0000" x="430" y="0" width="473" height="738" frameX="-230" frameY="-124" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="Cedric up0001" x="903" y="0" width="471" height="732" frameX="-238" frameY="-129" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="Cedric right0000" x="1065" y="2215" width="552" height="664" frameX="-368" frameY="-232" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="Cedric right0001" x="2841" y="0" width="525" height="674" frameX="-357" frameY="-221" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="Cedric leftmiss0000" x="0" y="785" width="517" height="727" frameX="-32" frameY="-166" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="Cedric leftmiss0001" x="517" y="785" width="479" height="723" frameX="-77" frameY="-169" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="Cedric downmiss0000" x="1617" y="2215" width="552" height="639" frameX="-267" frameY="-248" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="Cedric downmiss0001" x="0" y="2215" width="496" height="667" frameX="-293" frameY="-219" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="Cedric upmiss0000" x="0" y="0" width="430" height="785" frameX="-264" frameY="-77" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="Cedric upmiss0001" x="1374" y="0" width="471" height="732" frameX="-238" frameY="-129" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="Cedric rightmiss0000" x="496" y="2215" width="569" height="667" frameX="-364" frameY="-229" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="Cedric rightmiss0001" x="2841" y="674" width="525" height="674" frameX="-357" frameY="-221" frameWidth="1000" frameHeight="1000" />
+</TextureAtlas>

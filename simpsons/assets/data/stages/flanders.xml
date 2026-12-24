@@ -1,0 +1,19 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/flanders/" zoom="0.5">
+	<sprite x="-572" name="WindowsBehind" sprite="WindowsBehind" y="-1021"/>
+	<sprite x="-2242" name="BG" sprite="BG" y="-1852"/>
+	<sprite x="-686" name="bglight" sprite="Light_on_BG" y="-962"/>
+	<sprite x="1318" y="-323" sprite="Rod" name="Rod"/>
+	<sprite x="-341" y="-159" sprite="Todd" name="Todd"/>
+	<sprite x="521" name="LoveJoy" sprite="LoveJoy" y="-444"/>
+	<sprite x="113" name="stage_props" sprite="stage_props" y="-198"/>
+	<gf scrolly="1" x="509" scrollx="1" y="35"/>
+	<dad x="-129" camyoffset="50" y="123"/>
+	<bf x="1052" camyoffset="50" y="157"/>
+	<combo x="538" y="549"/>
+	<sprite x="1679" name="Seats_Right" sprite="Seats_Right" y="558"/>
+	<sprite x="-3293" name="Seats_Left" sprite="Seats_Left" y="552"/>
+	<sprite x="401" name="rightlight" sprite="RightLight" y="-2073"/>
+	<sprite x="-1742" name="leftlight" sprite="LeftLight" y="-2096"/>
+	<sprite x="-1300" name="midlight" sprite="MiddleLight" y="-1296"/>
+</stage>

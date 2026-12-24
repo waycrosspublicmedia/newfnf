@@ -1,0 +1,28 @@
+{
+	"name": "choclo",
+	"expressions": {
+		"surprised": "Surprised",
+		"bruh": "Bruh",
+		"hehe": "Hehe",
+		"thinking": "Thinking",
+		"tripple point": "Tripple Point",
+		"blink": "Blink",
+		"star": "Star",
+		"yeah": "Yeah",
+		"sigh": "Sigh",
+		"bleh": "Bleh",
+		"heart": "Heart",
+		"narrator": "Narrator"
+	},
+	"position": [
+		-530,
+		-460
+	],
+	"scale": 0.2,
+	"sounds": [
+		"pixelText"
+	],
+	"soundChance": 100,
+	"soundPath": "sounds/",
+	"bakedScale": 0.2
+}

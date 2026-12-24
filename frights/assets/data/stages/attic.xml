@@ -1,0 +1,15 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/attic/" name="attic" zoom="0.4">
+    <sprite antialiasing="true" x="-2385" scroll="0.75" sprite="BG" y="-1165" scale="1.35" name="BG"/>
+    <sprite antialiasing="true" x="2645" sprite="LampBG" y="-1167" scale="1.35" name="LampBG"/>
+    <sprite antialiasing="true" x="282" scroll="0.85" sprite="bench" y="-724" scale="1.35" name="bench"/>
+    <sprite antialiasing="true" x="1790" scroll="0.8" sprite="ladderandplank" y="-834" scale="1.35" name="ladderandplank"/>
+    <sprite antialiasing="true" x="-2312" sprite="Table" y="208" scale="1.35" name="Table"/>
+    <sprite antialiasing="true" x="-838" sprite="balls" y="141" scale="1.35" name="balls"/>
+    <girlfriend x="533" y="-80" scrollx="1"/>
+    <dad x="-95" y="158"/>
+    <boyfriend x="1168" y="328"/>
+    <sprite antialiasing="true" x="-2162" sprite="FGPart" y="1015" scale="1.35" name="FGPart"/>
+    <sprite antialiasing="true" x="2268" sprite="LightBG" y="-1114" scale="1.35" name="LightBG"/>
+    <sprite antialiasing="true" x="-1904" sprite="LightFG" y="-776" scale="1.35" name="LightFG"/>
+</stage>

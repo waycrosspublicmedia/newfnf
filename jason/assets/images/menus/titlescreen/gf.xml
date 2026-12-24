@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="gf.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="gfDance instance 10000" x="378" y="0" width="368" height="656" frameX="0" frameY="0" frameWidth="378" frameHeight="657"/>
+	<SubTexture name="gfDance instance 10001" x="736" y="656" width="373" height="647" frameX="0" frameY="-10" frameWidth="378" frameHeight="657"/>
+	<SubTexture name="gfDance instance 10002" x="746" y="0" width="373" height="647" frameX="0" frameY="-10" frameWidth="378" frameHeight="657"/>
+	<SubTexture name="gfDance instance 10003" x="0" y="0" width="378" height="639" frameX="0" frameY="-18" frameWidth="378" frameHeight="657"/>
+	<SubTexture name="gfDance instance 10004" x="1109" y="647" width="373" height="647" frameX="0" frameY="-10" frameWidth="378" frameHeight="657"/>
+	<SubTexture name="gfDance instance 10005" x="1119" y="0" width="373" height="647" frameX="0" frameY="-10" frameWidth="378" frameHeight="657"/>
+	<SubTexture name="gfDance instance 10006" x="0" y="639" width="368" height="656" frameX="0" frameY="0" frameWidth="378" frameHeight="657"/>
+	<SubTexture name="gfDance instance 10007" x="368" y="656" width="368" height="656" frameX="0" frameY="0" frameWidth="378" frameHeight="657"/>
+</TextureAtlas>

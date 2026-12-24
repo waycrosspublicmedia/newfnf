@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="ELLEN_assets.png">
+	<!-- Created with Adobe Animate version 21.0.7.42652 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="idle_beat0000" x="0" y="0" width="309" height="381" frameX="0" frameY="-13" frameWidth="339" frameHeight="394"/>
+	<SubTexture name="idle_beat0001" x="0" y="0" width="309" height="381" frameX="0" frameY="-13" frameWidth="339" frameHeight="394"/>
+	<SubTexture name="idle_beat0002" x="309" y="0" width="293" height="390" frameX="-12" frameY="-4" frameWidth="339" frameHeight="394"/>
+	<SubTexture name="idle_beat0003" x="309" y="0" width="293" height="390" frameX="-12" frameY="-4" frameWidth="339" frameHeight="394"/>
+	<SubTexture name="idle_beat0004" x="602" y="0" width="297" height="394" frameX="-12" frameY="0" frameWidth="339" frameHeight="394"/>
+	<SubTexture name="idle_beat0005" x="602" y="0" width="297" height="394" frameX="-12" frameY="0" frameWidth="339" frameHeight="394"/>
+	<SubTexture name="idle_beat0006" x="602" y="0" width="297" height="394" frameX="-12" frameY="0" frameWidth="339" frameHeight="394"/>
+	<SubTexture name="idle_beat0007" x="602" y="0" width="297" height="394" frameX="-12" frameY="0" frameWidth="339" frameHeight="394"/>
+	<SubTexture name="idle_beat0008" x="602" y="0" width="297" height="394" frameX="-12" frameY="0" frameWidth="339" frameHeight="394"/>
+	<SubTexture name="idle_beat0009" x="602" y="0" width="297" height="394" frameX="-12" frameY="0" frameWidth="339" frameHeight="394"/>
+	<SubTexture name="idle_beat0010" x="0" y="394" width="310" height="381" frameX="-29" frameY="-13" frameWidth="339" frameHeight="394"/>
+	<SubTexture name="idle_beat0011" x="0" y="394" width="310" height="381" frameX="-29" frameY="-13" frameWidth="339" frameHeight="394"/>
+	<SubTexture name="idle_beat0012" x="310" y="394" width="294" height="390" frameX="-33" frameY="-4" frameWidth="339" frameHeight="394"/>
+	<SubTexture name="idle_beat0013" x="310" y="394" width="294" height="390" frameX="-33" frameY="-4" frameWidth="339" frameHeight="394"/>
+	<SubTexture name="idle_beat0014" x="604" y="394" width="298" height="394" frameX="-29" frameY="0" frameWidth="339" frameHeight="394"/>
+	<SubTexture name="idle_beat0015" x="604" y="394" width="298" height="394" frameX="-29" frameY="0" frameWidth="339" frameHeight="394"/>
+	<SubTexture name="idle_beat0016" x="604" y="394" width="298" height="394" frameX="-29" frameY="0" frameWidth="339" frameHeight="394"/>
+	<SubTexture name="idle_beat0017" x="604" y="394" width="298" height="394" frameX="-29" frameY="0" frameWidth="339" frameHeight="394"/>
+	<SubTexture name="idle_beat0018" x="604" y="394" width="298" height="394" frameX="-29" frameY="0" frameWidth="339" frameHeight="394"/>
+	<SubTexture name="idle_beat0019" x="604" y="394" width="298" height="394" frameX="-29" frameY="0" frameWidth="339" frameHeight="394"/>
+</TextureAtlas>

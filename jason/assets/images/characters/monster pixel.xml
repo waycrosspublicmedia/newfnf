@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="monster pixel.png">
+<SubTexture name="monster pixel Idle0000" x="487" y="460" width="247" height="376" frameX="-143" frameY="-132" frameWidth="600" frameHeight="600" />
+<SubTexture name="monster pixel Idle0001" x="0" y="845" width="251" height="350" frameX="-133" frameY="-161" frameWidth="600" frameHeight="600" />
+<SubTexture name="monster pixel Idle0002" x="0" y="460" width="238" height="385" frameX="-136" frameY="-120" frameWidth="600" frameHeight="600" />
+<SubTexture name="monster pixel Idle0003" x="738" y="0" width="232" height="390" frameX="-144" frameY="-115" frameWidth="600" frameHeight="600" />
+<SubTexture name="monster pixel Up0000" x="0" y="0" width="236" height="460" frameX="-150" frameY="-35" frameWidth="600" frameHeight="600" />
+<SubTexture name="monster pixel Up0001" x="236" y="0" width="249" height="426" frameX="-140" frameY="-94" frameWidth="600" frameHeight="600" />
+<SubTexture name="monster pixel Right0000" x="970" y="0" width="333" height="357" frameX="-158" frameY="-158" frameWidth="600" frameHeight="600" />
+<SubTexture name="monster pixel Right0001" x="970" y="357" width="282" height="352" frameX="-175" frameY="-167" frameWidth="600" frameHeight="600" />
+<SubTexture name="monster pixel Down0000" x="516" y="845" width="281" height="280" frameX="-127" frameY="-244" frameWidth="600" frameHeight="600" />
+<SubTexture name="monster pixel Down0001" x="251" y="845" width="265" height="283" frameX="-134" frameY="-207" frameWidth="600" frameHeight="600" />
+<SubTexture name="monster pixel Left0000" x="485" y="0" width="253" height="395" frameX="-93" frameY="-108" frameWidth="600" frameHeight="600" />
+<SubTexture name="monster pixel Left0001" x="238" y="460" width="249" height="384" frameX="-111" frameY="-118" frameWidth="600" frameHeight="600" />
+</TextureAtlas>

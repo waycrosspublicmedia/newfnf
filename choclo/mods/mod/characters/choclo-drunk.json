@@ -1,0 +1,123 @@
+{
+	"animations": [
+		{
+			"anim": "idle",
+			"name": "drunkchoclo_IDLE",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singLEFT",
+			"name": "drunkchoclo_LEFT0",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				71,
+				3
+			]
+		},
+		{
+			"anim": "singDOWN",
+			"name": "drunkchoclo_DOWN0",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-1,
+				-61
+			]
+		},
+		{
+			"anim": "singUP",
+			"name": "drunkchoclo_UP0",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-25,
+				46
+			]
+		},
+		{
+			"anim": "singRIGHT",
+			"name": "drunkchoclo_RIGHT0",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-79,
+				-26
+			]
+		},
+		{
+			"anim": "singLEFTmiss",
+			"name": "drunkchoclo_LEFTMISS",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				65,
+				3
+			]
+		},
+		{
+			"anim": "singDOWNmiss",
+			"name": "drunkchoclo_DOWNMISS",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-9,
+				-74
+			]
+		},
+		{
+			"anim": "singUPmiss",
+			"name": "drunkchoclo_UPMISS",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-35,
+				48
+			]
+		},
+		{
+			"anim": "singRIGHTmiss",
+			"name": "drunkchoclo_RIGHTMISS",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-126,
+				-29
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/ChocloDrunk",
+	"position": [
+		0,
+		-643
+	],
+	"healthicon": "choclo",
+	"flip_x": true,
+	"healthbar_colors": [
+		155,
+		40,
+		45
+	],
+	"camera_position": [
+		320,
+		-250
+	],
+	"sing_duration": 4,
+	"scale": 1,
+	"vocals_file": ""
+}

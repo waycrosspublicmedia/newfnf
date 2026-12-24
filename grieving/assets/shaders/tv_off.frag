@@ -9,43 +9,50 @@ uniform float iTime;
 
 // end of ShadertoyToFlixel header
 
-vec4 FADE_COLOR = vec4(0.0, 0.0, 0.0, 1.0);
-float BUFFER = 2.0;
-float SCALE_SPEED = 1.5;
+vec4 FADE_COLOR = vec4(0.0, 0.0, 0.0, 1.0f);
+float BUFFER = 2.0f;
+float SCALE_SPEED = 1.5f;
 
 void mainImage( out vec4 fragColor, in vec2 fragCoord )
 {
-    float onePixelScale = (iResolution.y - 1.0) / iResolution.y;
+    float onePixelScale = (iResolution.y - 1.0f) / iResolution.y;
     
-    float time = mod(iTime * 4.0, 1.0 / SCALE_SPEED + 1.0 + BUFFER * 2.0);
-    time = clamp(time- BUFFER, 0.0, 1.0 / SCALE_SPEED + 1.0);
+    float time = mod(iTime * 4.0f, 1.0f / SCALE_SPEED + 1.0f + BUFFER * 2.0f);
+    time = clamp(time- BUFFER, 0.0, 1.0f / SCALE_SPEED + 1.0f);
     
-    float scaleTime = clamp(time * SCALE_SPEED, 0.0, onePixelScale);
-    float fadeTime = clamp(time - onePixelScale / SCALE_SPEED, 0.0, 1.0);
+    // The original stage keeps this pass attached at rest. Preserve the idle
+    // image and edge crop while avoiding transition arithmetic for every pixel.
+    if (time == 0.0) {
+        vec2 idleUV = fragCoord.xy / iResolution.xy;
+        fragColor = (idleUV.y <= 0.0 || idleUV.y >= 1.0) ? FADE_COLOR : texture(iChannel0, idleUV);
+        return;
+    }
+    float scaleTime = clamp(time * SCALE_SPEED, 0.0f, onePixelScale);
+    float fadeTime = clamp(time - onePixelScale / SCALE_SPEED, 0.0f, 1.0f);
         
 	vec2 uv = fragCoord.xy / iResolution.xy;
     vec2 scaledUV = vec2(
-        (uv.x - 0.5) * (1.0 - scaleTime) + 0.5,
-        (uv.y - 0.5) / (1.0 - scaleTime) + 0.5
+        (uv.x - 0.5f) * (1.0f - scaleTime) + 0.5f,
+        (uv.y - 0.5f) / (1.0f - scaleTime) + 0.5f
     );
     
 	vec4 textureColor = texture(iChannel0, scaledUV) + vec4(scaleTime, scaleTime, scaleTime, 0);
-    float fadeOutLevel = 1.0 - fadeTime;
+    float fadeOutLevel = 1.0f - fadeTime;
     float cropPixel = min(
         clamp(
             sign(
-                abs(scaleTime / 2.0 - 0.5) 
-                - abs(uv.y - 0.5)
+                abs(scaleTime / 2.0f - 0.5) 
+                - abs(uv.y - 0.5f)
             )
-            , 0.0, 1.0
+            , 0.0f, 1.0f
         ), 
         clamp(
             sign(
-                1.0 - fadeTime
-                - abs(uv.x - 0.5)
+                1.0f - fadeTime
+                - abs(uv.x - 0.5f)
             ),
-            0.0, 
-            1.0
+            0.0f, 
+            1.0f
         )
     );
     

@@ -1,0 +1,12 @@
+{
+	"config":[
+		{
+			"name": "Vinyl Girl Skin",
+			"type": "list",
+			"properties": {
+				"values": ["Default", "Stock", "Rockstar", "Thrilling", "Streetwear", "Popstar", "Combat Bot", "Raincoat", "Random"],
+				"defaultIndex": 0
+			}
+		}
+	]
+}

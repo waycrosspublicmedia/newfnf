@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-character>
+<character x="-20" y="105" scale="0.8" antialiasing="false" camx="-150" camy="60" icon="jasonthegamer" color="#FF0000" centercam="true">
+	<anim name="idle" anim="I" y="1"/>
+	<anim name="singDOWN" anim="D" x="143.5" y="-58" fps="13"/>
+	<anim name="singRIGHT" anim="R" x="12.25" y="-63.25" fps="13"/>
+	<anim name="singLEFT" anim="L" x="224.5" y="-46.75" fps="13"/>
+	<anim name="singUP" anim="U" x="40" y="64.5" fps="13"/>
+	<anim name="death" anim="die" x="102.5" y="128.75"/>
+	<anim name="scream" anim="scream" x="-1.25" y="15" fps="1"/>
+</character>

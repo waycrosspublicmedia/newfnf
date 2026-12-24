@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="hp.png">
+<SubTexture name="idle0000" x="0" y="0" width="60" height="54" frameX="-5" frameY="-10" frameWidth="70" frameHeight="70" />
+<SubTexture name="idle0001" x="60" y="0" width="57" height="54" frameX="-6" frameY="-11" frameWidth="70" frameHeight="70" />
+<SubTexture name="2idle0002" x="0" y="54" width="60" height="54" frameX="-5" frameY="-10" frameWidth="70" frameHeight="70" />
+<SubTexture name="2idle0003" x="60" y="54" width="57" height="54" frameX="-6" frameY="-11" frameWidth="70" frameHeight="70" />
+</TextureAtlas>

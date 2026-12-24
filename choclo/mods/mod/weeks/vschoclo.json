@@ -1,0 +1,45 @@
+{
+	"songs": [
+		[
+			"Miatwo",
+			"choclo",
+			[
+				155,
+				40,
+				45
+			]
+		],
+		[
+			"Unnamed",
+			"choclo",
+			[
+				155,
+				40,
+				45
+			]
+		],
+		[
+			"KickBack",
+			"choclo",
+			[
+				155,
+				40,
+				45
+			]
+		]
+	],
+	"weekCharacters": [
+		"",
+		"bf",
+		"gf"
+	],
+	"weekBackground": "stage",
+	"weekBefore": "",
+	"storyName": "vs. Choclo",
+	"weekName": "vs. Choclo",
+	"startUnlocked": true,
+	"hiddenUntilUnlocked": false,
+	"hideStoryMode": false,
+	"hideFreeplay": false,
+	"difficulties": "Easy, Normal, Hard"
+}

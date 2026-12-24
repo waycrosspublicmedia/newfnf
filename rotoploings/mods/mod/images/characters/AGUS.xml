@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="AGUS.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="idle0000" x="5070" y="1614" width="937" height="1542" frameX="-276" frameY="-302" frameWidth="1411" frameHeight="1940"/>
+	<SubTexture name="down0000" x="4097" y="1625" width="889" height="1466" frameX="-279" frameY="-378" frameWidth="1411" frameHeight="1940"/>
+	<SubTexture name="down0001" x="3108" y="3092" width="872" height="1485" frameX="-295" frameY="-360" frameWidth="1411" frameHeight="1940"/>
+	<SubTexture name="right0000" x="6031" y="1498" width="992" height="1543" frameX="-299" frameY="-301" frameWidth="1411" frameHeight="1940"/>
+	<SubTexture name="right0001" x="6031" y="3041" width="957" height="1533" frameX="-296" frameY="-312" frameWidth="1411" frameHeight="1940"/>
+	<SubTexture name="left0000" x="2971" y="1544" width="1119" height="1548" frameX="-92" frameY="-296" frameWidth="1411" frameHeight="1940"/>
+	<SubTexture name="left0001" x="2971" y="0" width="1126" height="1544" frameX="-111" frameY="-301" frameWidth="1411" frameHeight="1940"/>
+	<SubTexture name="up0000" x="4097" y="0" width="973" height="1625" frameX="-279" frameY="-228" frameWidth="1411" frameHeight="1940"/>
+	<SubTexture name="up0001" x="5070" y="0" width="961" height="1614" frameX="-298" frameY="-240" frameWidth="1411" frameHeight="1940"/>
+	<SubTexture name="miss0000" x="2074" y="3092" width="1034" height="1493" frameX="-130" frameY="-141" frameWidth="1267" frameHeight="1703"/>
+	<SubTexture name="miss0001" x="0" y="3092" width="1040" height="1499" frameX="-139" frameY="-136" frameWidth="1267" frameHeight="1703"/>
+	<SubTexture name="miss0002" x="1040" y="3092" width="1034" height="1498" frameX="-139" frameY="-137" frameWidth="1267" frameHeight="1703"/>
+	<SubTexture name="miss0003" x="6031" y="0" width="1024" height="1498" frameX="-139" frameY="-137" frameWidth="1267" frameHeight="1703"/>
+	<SubTexture name="miss0004" x="0" y="4591" width="895" height="1498" frameX="-139" frameY="-137" frameWidth="1267" frameHeight="1703"/>
+	<SubTexture name="altright0000" x="1621" y="0" width="1350" height="1543" frameX="-84" frameY="-195" frameWidth="1572" frameHeight="1779"/>
+	<SubTexture name="altright0001" x="1621" y="1543" width="1299" height="1533" frameX="-97" frameY="-206" frameWidth="1572" frameHeight="1779"/>
+	<SubTexture name="altleft0000" x="0" y="1544" width="1613" height="1548" frameX="-32" frameY="-232" frameWidth="1813" frameHeight="1884"/>
+	<SubTexture name="altleft0001" x="0" y="0" width="1621" height="1544" frameX="-50" frameY="-237" frameWidth="1813" frameHeight="1884"/>
+	<SubTexture name="taunt0000" x="1692" y="4591" width="797" height="949" frameX="-104" frameY="-205" frameWidth="1031" frameHeight="1341"/>
+	<SubTexture name="10000" x="895" y="4591" width="797" height="949" frameX="-66" frameY="-59" frameWidth="978" frameHeight="1036"/>
+	<SubTexture name="loop0000" x="3980" y="3092" width="797" height="949" frameX="-66" frameY="-59" frameWidth="978" frameHeight="1036"/>
+	<SubTexture name="confirm0000" x="5070" y="3156" width="816" height="949" frameX="-66" frameY="-59" frameWidth="978" frameHeight="1036"/>
+</TextureAtlas>

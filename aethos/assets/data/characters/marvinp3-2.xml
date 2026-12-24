@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="aethos/phase3/marvin2" flipX="true" camx="150" camy="550" isPlayer="true" icon="marvinp2" color="#FF0000">
+	<anim name="idle" anim="p3p2idle instance" loop="true"/>
+	<anim name="singLEFT" anim="p3p2left instance" x="10" y="2"/>
+	<anim name="singDOWN" anim="p3p2down instance" x="2" y="-14"/>
+	<anim name="singUP" anim="p3p2up instance" x="1" y="4"/>
+	<anim name="singRIGHT" anim="p3p2right instance" x="-8" y="-4"/>
+	<anim name="singLEFT-loop" anim="p3p2left instance 1" x="10" y="2" loop="true" indices="4..11"/>
+	<anim name="singDOWN-loop" anim="p3p2down instance 1" x="2" y="-14" loop="true" indices="4..11"/>
+	<anim name="singUP-loop" anim="p3p2up instance 1" x="1" y="4" loop="true" indices="4..11"/>
+	<anim name="singRIGHT-loop" anim="p3p2right instance 1" x="-8" y="-4" loop="true" indices="4..11"/>
+</character>

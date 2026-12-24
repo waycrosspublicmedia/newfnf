@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="mia.png">
+<SubTexture name="idle0000" x="0" y="0" width="693" height="533" frameX="-64" frameY="-21" frameWidth="780" frameHeight="550" />
+<SubTexture name="idle0001" x="693" y="0" width="695" height="533" frameX="-62" frameY="-21" frameWidth="780" frameHeight="550" />
+<SubTexture name="anim0000" x="0" y="533" width="503" height="530" frameX="-39" frameY="-24" frameWidth="780" frameHeight="550" />
+<SubTexture name="anim0001" x="503" y="533" width="502" height="529" frameX="-39" frameY="-25" frameWidth="780" frameHeight="550" />
+<SubTexture name="shut0000" x="1388" y="0" width="501" height="513" frameX="-46" frameY="-41" frameWidth="780" frameHeight="550" />
+<SubTexture name="shut0001" x="1388" y="513" width="498" height="512" frameX="-47" frameY="-42" frameWidth="780" frameHeight="550" />
+</TextureAtlas>

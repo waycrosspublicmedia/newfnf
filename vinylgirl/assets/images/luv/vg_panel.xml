@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="vgPanelFull.png">
+	<!-- Created with Adobe Animate version 22.0.0.93 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Idle instance 10000" x="1" y="1" width="447" height="429"/>
+	<SubTexture name="Idle instance 10001" x="1" y="1" width="447" height="429"/>
+	<SubTexture name="Idle instance 10002" x="1" y="1" width="447" height="429"/>
+	<SubTexture name="Idle instance 10003" x="1" y="1" width="447" height="429"/>
+	<SubTexture name="Idle instance 10004" x="1" y="1" width="447" height="429"/>
+	<SubTexture name="Idle instance 10005" x="450" y="1" width="447" height="429"/>
+	<SubTexture name="Idle instance 10006" x="450" y="1" width="447" height="429"/>
+	<SubTexture name="Idle instance 10007" x="450" y="1" width="447" height="429"/>
+	<SubTexture name="Idle instance 10008" x="450" y="1" width="447" height="429"/>
+	<SubTexture name="Idle instance 10009" x="450" y="1" width="447" height="429"/>
+	<SubTexture name="Miss Down instance 10000" x="899" y="1" width="448" height="429" frameX="0" frameY="0" frameWidth="448" frameHeight="433"/>
+	<SubTexture name="Miss Down instance 10001" x="1349" y="1" width="432" height="424" frameX="-9" frameY="-9" frameWidth="448" frameHeight="433"/>
+	<SubTexture name="Miss Down instance 10002" x="1349" y="1" width="432" height="424" frameX="-9" frameY="-9" frameWidth="448" frameHeight="433"/>
+	<SubTexture name="Miss Down instance 10003" x="1783" y="1" width="432" height="424" frameX="-9" frameY="-9" frameWidth="448" frameHeight="433"/>
+	<SubTexture name="Miss Down instance 10004" x="1783" y="1" width="432" height="424" frameX="-9" frameY="-9" frameWidth="448" frameHeight="433"/>
+	<SubTexture name="Miss Left instance 10000" x="2217" y="1" width="448" height="429" frameX="0" frameY="0" frameWidth="448" frameHeight="433"/>
+	<SubTexture name="Miss Left instance 10001" x="2667" y="1" width="432" height="424" frameX="-9" frameY="-9" frameWidth="448" frameHeight="433"/>
+	<SubTexture name="Miss Left instance 10002" x="2667" y="1" width="432" height="424" frameX="-9" frameY="-9" frameWidth="448" frameHeight="433"/>
+	<SubTexture name="Miss Left instance 10003" x="3101" y="1" width="432" height="424" frameX="-9" frameY="-9" frameWidth="448" frameHeight="433"/>
+	<SubTexture name="Miss Left instance 10004" x="3101" y="1" width="432" height="424" frameX="-9" frameY="-9" frameWidth="448" frameHeight="433"/>
+	<SubTexture name="Miss Right instance 10000" x="3535" y="1" width="448" height="429" frameX="0" frameY="0" frameWidth="448" frameHeight="433"/>
+	<SubTexture name="Miss Right instance 10001" x="1" y="432" width="432" height="424" frameX="-9" frameY="-9" frameWidth="448" frameHeight="433"/>
+	<SubTexture name="Miss Right instance 10002" x="1" y="432" width="432" height="424" frameX="-9" frameY="-9" frameWidth="448" frameHeight="433"/>
+	<SubTexture name="Miss Right instance 10003" x="435" y="432" width="432" height="424" frameX="-9" frameY="-9" frameWidth="448" frameHeight="433"/>
+	<SubTexture name="Miss Right instance 10004" x="435" y="432" width="432" height="424" frameX="-9" frameY="-9" frameWidth="448" frameHeight="433"/>
+	<SubTexture name="Miss Up instance 10000" x="869" y="432" width="448" height="429" frameX="0" frameY="0" frameWidth="448" frameHeight="433"/>
+	<SubTexture name="Miss Up instance 10001" x="1319" y="432" width="432" height="424" frameX="-9" frameY="-9" frameWidth="448" frameHeight="433"/>
+	<SubTexture name="Miss Up instance 10002" x="1319" y="432" width="432" height="424" frameX="-9" frameY="-9" frameWidth="448" frameHeight="433"/>
+	<SubTexture name="Miss Up instance 10003" x="1753" y="432" width="432" height="424" frameX="-9" frameY="-9" frameWidth="448" frameHeight="433"/>
+	<SubTexture name="Miss Up instance 10004" x="1753" y="432" width="432" height="424" frameX="-9" frameY="-9" frameWidth="448" frameHeight="433"/>
+	<SubTexture name="Sing Down instance 10000" x="899" y="1" width="448" height="429" frameX="0" frameY="0" frameWidth="448" frameHeight="433"/>
+	<SubTexture name="Sing Down instance 10001" x="899" y="1" width="448" height="429" frameX="0" frameY="0" frameWidth="448" frameHeight="433"/>
+	<SubTexture name="Sing Down instance 10002" x="2187" y="432" width="447" height="429"/>
+	<SubTexture name="Sing Left instance 10000" x="2217" y="1" width="448" height="429" frameX="0" frameY="0" frameWidth="448" frameHeight="433"/>
+	<SubTexture name="Sing Left instance 10001" x="2217" y="1" width="448" height="429" frameX="0" frameY="0" frameWidth="448" frameHeight="433"/>
+	<SubTexture name="Sing Left instance 10002" x="2636" y="432" width="447" height="429"/>
+	<SubTexture name="Sing Right instance 10000" x="3535" y="1" width="448" height="429" frameX="0" frameY="0" frameWidth="448" frameHeight="433"/>
+	<SubTexture name="Sing Right instance 10001" x="3535" y="1" width="448" height="429" frameX="0" frameY="0" frameWidth="448" frameHeight="433"/>
+	<SubTexture name="Sing Right instance 10002" x="3085" y="432" width="447" height="429"/>
+	<SubTexture name="Sing Up instance 10000" x="869" y="432" width="448" height="429" frameX="0" frameY="0" frameWidth="448" frameHeight="433"/>
+	<SubTexture name="Sing Up instance 10001" x="869" y="432" width="448" height="429" frameX="0" frameY="0" frameWidth="448" frameHeight="433"/>
+	<SubTexture name="Sing Up instance 10002" x="3534" y="432" width="447" height="429"/>
+</TextureAtlas>

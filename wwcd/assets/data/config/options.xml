@@ -1,0 +1,6 @@
+<menu name="WWCD Options" desc="Modify mod options here">
+
+    <checkbox id="lyricSubs" name="Lyric Subtitles" desc="Turns on/off lyric-section captions." />
+    <checkbox id="resetWWCD" name="Reset Mod Progress" desc="Press ACCEPT to reset the mods progression. (Songs will be locked!)" />
+    <checkbox id="resetSoccer" name="Reset Soccer Scores" desc="Press ACCEPT to reset your Soccer Minigame high scores." />
+</menu>

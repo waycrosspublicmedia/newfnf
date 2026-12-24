@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="LaForce_Mezzo.png">
+	<!-- Created with Adobe Animate version 22.0.0.93 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Idle instance 10000" x="1" y="1" width="264" height="385"/>
+	<SubTexture name="Idle instance 10001" x="1" y="1" width="264" height="385"/>
+	<SubTexture name="Idle instance 10002" x="1" y="1" width="264" height="385"/>
+	<SubTexture name="Idle instance 10003" x="267" y="1" width="264" height="385"/>
+	<SubTexture name="Idle instance 10004" x="267" y="1" width="264" height="385"/>
+	<SubTexture name="Idle instance 10005" x="267" y="1" width="264" height="385"/>
+	<SubTexture name="Sing Down instance 10000" x="533" y="1" width="279" height="351" frameX="-4" frameY="-1" frameWidth="283" frameHeight="352"/>
+	<SubTexture name="Sing Down instance 10001" x="533" y="1" width="279" height="351" frameX="-4" frameY="-1" frameWidth="283" frameHeight="352"/>
+	<SubTexture name="Sing Down instance 10002" x="533" y="1" width="279" height="351" frameX="-4" frameY="-1" frameWidth="283" frameHeight="352"/>
+	<SubTexture name="Sing Down instance 10003" x="814" y="1" width="276" height="352" frameX="0" frameY="0" frameWidth="283" frameHeight="352"/>
+	<SubTexture name="Sing Down instance 10004" x="814" y="1" width="276" height="352" frameX="0" frameY="0" frameWidth="283" frameHeight="352"/>
+	<SubTexture name="Sing Down instance 10005" x="814" y="1" width="276" height="352" frameX="0" frameY="0" frameWidth="283" frameHeight="352"/>
+	<SubTexture name="Sing Down instance 10006" x="1092" y="1" width="276" height="352" frameX="0" frameY="0" frameWidth="283" frameHeight="352"/>
+	<SubTexture name="Sing Down instance 10007" x="1092" y="1" width="276" height="352" frameX="0" frameY="0" frameWidth="283" frameHeight="352"/>
+	<SubTexture name="Sing Down instance 10008" x="1092" y="1" width="276" height="352" frameX="0" frameY="0" frameWidth="283" frameHeight="352"/>
+	<SubTexture name="Sing Left instance 10000" x="1370" y="1" width="281" height="361" frameX="0" frameY="-1" frameWidth="285" frameHeight="362"/>
+	<SubTexture name="Sing Left instance 10001" x="1370" y="1" width="281" height="361" frameX="0" frameY="-1" frameWidth="285" frameHeight="362"/>
+	<SubTexture name="Sing Left instance 10002" x="1370" y="1" width="281" height="361" frameX="0" frameY="-1" frameWidth="285" frameHeight="362"/>
+	<SubTexture name="Sing Left instance 10003" x="1653" y="1" width="276" height="362" frameX="-9" frameY="0" frameWidth="285" frameHeight="362"/>
+	<SubTexture name="Sing Left instance 10004" x="1653" y="1" width="276" height="362" frameX="-9" frameY="0" frameWidth="285" frameHeight="362"/>
+	<SubTexture name="Sing Left instance 10005" x="1653" y="1" width="276" height="362" frameX="-9" frameY="0" frameWidth="285" frameHeight="362"/>
+	<SubTexture name="Sing Left instance 10006" x="1" y="388" width="276" height="362" frameX="-9" frameY="0" frameWidth="285" frameHeight="362"/>
+	<SubTexture name="Sing Left instance 10007" x="1" y="388" width="276" height="362" frameX="-9" frameY="0" frameWidth="285" frameHeight="362"/>
+	<SubTexture name="Sing Left instance 10008" x="1" y="388" width="276" height="362" frameX="-9" frameY="0" frameWidth="285" frameHeight="362"/>
+	<SubTexture name="Sing Right instance 10000" x="279" y="388" width="247" height="362" frameX="-4" frameY="0" frameWidth="251" frameHeight="362"/>
+	<SubTexture name="Sing Right instance 10001" x="279" y="388" width="247" height="362" frameX="-4" frameY="0" frameWidth="251" frameHeight="362"/>
+	<SubTexture name="Sing Right instance 10002" x="279" y="388" width="247" height="362" frameX="-4" frameY="0" frameWidth="251" frameHeight="362"/>
+	<SubTexture name="Sing Right instance 10003" x="528" y="388" width="246" height="361" frameX="0" frameY="-1" frameWidth="251" frameHeight="362"/>
+	<SubTexture name="Sing Right instance 10004" x="528" y="388" width="246" height="361" frameX="0" frameY="-1" frameWidth="251" frameHeight="362"/>
+	<SubTexture name="Sing Right instance 10005" x="528" y="388" width="246" height="361" frameX="0" frameY="-1" frameWidth="251" frameHeight="362"/>
+	<SubTexture name="Sing Right instance 10006" x="776" y="388" width="246" height="361" frameX="0" frameY="-1" frameWidth="251" frameHeight="362"/>
+	<SubTexture name="Sing Right instance 10007" x="776" y="388" width="246" height="361" frameX="0" frameY="-1" frameWidth="251" frameHeight="362"/>
+	<SubTexture name="Sing Right instance 10008" x="776" y="388" width="246" height="361" frameX="0" frameY="-1" frameWidth="251" frameHeight="362"/>
+	<SubTexture name="Sing Up instance 10000" x="1024" y="388" width="299" height="395" frameX="0" frameY="0" frameWidth="304" frameHeight="395"/>
+	<SubTexture name="Sing Up instance 10001" x="1024" y="388" width="299" height="395" frameX="0" frameY="0" frameWidth="304" frameHeight="395"/>
+	<SubTexture name="Sing Up instance 10002" x="1024" y="388" width="299" height="395" frameX="0" frameY="0" frameWidth="304" frameHeight="395"/>
+	<SubTexture name="Sing Up instance 10003" x="1325" y="388" width="295" height="395" frameX="-9" frameY="0" frameWidth="304" frameHeight="395"/>
+	<SubTexture name="Sing Up instance 10004" x="1325" y="388" width="295" height="395" frameX="-9" frameY="0" frameWidth="304" frameHeight="395"/>
+	<SubTexture name="Sing Up instance 10005" x="1325" y="388" width="295" height="395" frameX="-9" frameY="0" frameWidth="304" frameHeight="395"/>
+	<SubTexture name="Sing Up instance 10006" x="1622" y="388" width="295" height="395" frameX="-9" frameY="0" frameWidth="304" frameHeight="395"/>
+	<SubTexture name="Sing Up instance 10007" x="1622" y="388" width="295" height="395" frameX="-9" frameY="0" frameWidth="304" frameHeight="395"/>
+	<SubTexture name="Sing Up instance 10008" x="1622" y="388" width="295" height="395" frameX="-9" frameY="0" frameWidth="304" frameHeight="395"/>
+</TextureAtlas>

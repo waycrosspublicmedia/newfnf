@@ -1,0 +1,14 @@
+{
+	"params": [
+		{
+			"name": "Duration",
+			"type": "Float(0, 99, 1, 4)",
+			"defaultValue": 1
+	  	},
+		{
+			"name": "Y Position",
+			"type": "Float(0, 99999, 1, 4)",
+			"defaultValue": 50
+	  	}
+	]
+}

@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="carlosthesinger.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="D0000" x="2" y="2" width="565" height="596" frameX="0" frameY="-3" frameWidth="565" frameHeight="600"/>
+	<SubTexture name="D0001" x="2" y="600" width="555" height="600" frameX="-4" frameY="0" frameWidth="565" frameHeight="600"/>
+	<SubTexture name="D0002" x="2" y="600" width="555" height="600" frameX="-4" frameY="0" frameWidth="565" frameHeight="600"/>
+	<SubTexture name="I0000" x="1241" y="599" width="314" height="695"/>
+	<SubTexture name="L0000" x="559" y="600" width="555" height="577" frameX="0" frameY="-9" frameWidth="566" frameHeight="590"/>
+	<SubTexture name="L0001" x="2" y="1202" width="563" height="590" frameX="-3" frameY="0" frameWidth="566" frameHeight="590"/>
+	<SubTexture name="L0002" x="2" y="1202" width="563" height="590" frameX="-3" frameY="0" frameWidth="566" frameHeight="590"/>
+	<SubTexture name="R0000" x="985" y="2" width="407" height="595" frameX="-12" frameY="0" frameWidth="419" frameHeight="595"/>
+	<SubTexture name="R0001" x="569" y="2" width="414" height="594" frameX="0" frameY="-1" frameWidth="419" frameHeight="595"/>
+	<SubTexture name="R0002" x="569" y="2" width="414" height="594" frameX="0" frameY="-1" frameWidth="419" frameHeight="595"/>
+	<SubTexture name="U0000" x="914" y="1179" width="325" height="742" frameX="-16" frameY="0" frameWidth="345" frameHeight="742"/>
+	<SubTexture name="U0001" x="567" y="1179" width="345" height="728" frameX="0" frameY="-10" frameWidth="345" frameHeight="742"/>
+	<SubTexture name="U0002" x="567" y="1179" width="345" height="728" frameX="0" frameY="-10" frameWidth="345" frameHeight="742"/>
+</TextureAtlas>

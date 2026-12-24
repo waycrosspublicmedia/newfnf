@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="hp_bar.png">
+	<!-- Created with Adobe Animate version 22.0.5.191 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="hp_bar instance 10000" x="3" y="3" width="111" height="116"/>
+	<SubTexture name="hp_bar instance 10001" x="120" y="3" width="111" height="116"/>
+</TextureAtlas>

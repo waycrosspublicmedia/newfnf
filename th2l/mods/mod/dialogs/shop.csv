@@ -1,0 +1,65 @@
+sep=;
+ID;EN;ES;IT;PT-BR;JP
+ITEM;Item;Objeto;Oggetto;Objeto;---
+name_2;Healer;Curativo;
+name_3;Offensive;Ofensivo;
+name_4;Defensive;Defensivo;
+name_5;Assistant;Auxiliar;
+desc;Description;Descripción;Descrizione;Descrição;
+price;Price;Costo;Costo;Custo;---
+type;Type;Tipo;Tipo;Tipo;---
+iname1;Cookie;Galleta;Biscotto;Biscoito;---
+iname2;Cake;Pastel;Torta;Bolo;---
+iname3;Lemon Ice Cream;Helado de Limón;Gelato al Limone;Sorvete de Limão;---
+iname4;Pear Juice;Jugo de Pera;Succo di Pera;Suco de Pera;---
+iname5;Chilli;Jalapeño;Peperoncino;Pimenta-jalapenho;---
+iname6;Peppermint;Menta;Menta;Menta;---
+iname7;Soda;Energizante;Energizzante;Energizante;---
+iname8;Microphone;Micrófono;Microfono;Microfone;---
+iname9;Poison;Veneno;Pozione di Veleno;Poção de Veneno;---
+iname10;Shield;Escudo;Scudo Protettivo;Escudo Protetor;---
+item1;This cookie will cure you a little, i made it just for you!;¡Esta galleta te sanará un poco, la hice solo para ti!;Questo biscotto ti guarirà un po', l'ho fatto apposta per te!;Este biscoitinho vai te curar um pouco, eu fiz só para você!;
+item2;This cake will leave you completely satisfied!;¡Este pastel te dejará totalmente satisfecho!;Questa torta ti lascerà completamente soddisfatto!;Este bolo vai te deixar completamente satisfeito!;
+item4;Drink it, it will save your life when you can't take it anymore!;¡Bébelo, te salvará cuando no aguantes más!;Bevilo, ti salverà la vita quando non ne potrai più!;Bebe! Isso vai salvar tua vida quando você não aguentar mais!;
+item3;Lemon ice cream will heal both of you slowly, I recommend it!;El helado de limón sanará a ambos lentamente, ¡lo recomiendo!;Il gelato al limone guarirà entrambi lentamente, te lo consiglio!;Sorvete de Limão vai curar vocês lentamente, eu recomendo!;
+item5;Want to watch them burn? Use this and go crazy!;¿Quieres verlos arder? ¡Usa esto y vuélvete loco!;Vuoi vederli bruciare? Usa questo e scatenati!;Quer ver o circo pegar fogo? Use isso e se divirta!;
+item6;If they overwhelm you, you can give them this mint and stun them for a while;Si te molestan mucho, ¡puedes darle esta menta y detenerlos un rato!;Se ti sopraffanno, puoi dargli questa menta e stordirli per un po';Se eles te dominarem, é só dar essa hortelã pra eles e os atordoar por um tempinho.;
+item7;This soda is going to make you feel much stronger, just... Don't drink too much-;Este energizante te hará sentir muy fuerte, solo... no bebas demasiado-;Questa soda ti farà sentire molto più forte, solo... non berne troppa-;Este refri vai te fazer se sentir muito mais forte... só... não bebe tanto, tá?;
+item8;Sing and sing until they are painfully stunned!;¡Canta y canta hasta aturdirlos!;Canta e canta finché non saranno dolorosamente storditi!;Cante e cante, até eles estarem dolorosamente atordoados!;
+item9;Oh, so you're interested in potions, Huh? This one is deadly!;Oh, así que te interesan las pociones, ¿eh?... ¡Esta es mortífera!;Oh, quindi ti interessano le pozioni, eh? Questa è letale!;Oh, você tá com interesse em poções... Radical!;
+item10;A protective shield, to make you feel safer!;Un escudo protector, ¡para asegurarte!;Uno scudo protettivo, per farti sentire più al sicuro!;Um escudo protetor, vai te fazer se sentir mais seguro!;
+;;;;;
+welc1;Welcome!;¡Bienvenido!~;Benvenuto!;Bem vindo!;
+welc2;Hey! How's it going? ;Hey! ¿Cómo vas?;Come va?;Opa! Como vai?
+welc3;Hello, what can i do for you today?;Hola, ¿Qué puedo hacer por ti hoy?;
+welc4;Welcome back!;¡Bienvenido otra vez!;
+welc5;Haiii!;¡Holiii!;
+welc6;Welcome back!;¡Bienvenido otra vez!;
+welc7;Hello, what can i do for you today?;Hola, ¿Qué puedo hacer por ti hoy?;
+;;;;;
+farewell1;May luck be with you!;Muchas de las suertes hermanos;
+farewell2;Don't give up!;¡Mucha suerte, que no te muerdan los pies afuera!;
+farewell3;Bye bye!;¡Adiooos, nunca te rindas, besos!~;
+farewell4;See you next time!;¡Hasta luego, byee!;
+farewell5;I hope you make it!;¡Chau chauu!~;
+;;;;;
+PURCHASED_0;Thanks a lot!!!;¡¡¡Muchas gracias!!!;Grazie mille!!!;Muito obrigada!!!;
+PURCHASED_1;Yayy!!!;¡¡¡Yayy!!!;Evviva!!!;Oba!!!;
+PURCHASED_2;Use it carefully!;¡Úsalo con cuidado!;Usalo con cautela, eh!;Use com cuidado!;
+PURCHASED_3;Mhmmm!;¡Mhmmm!;Mhmmm!;Uhumm!;
+PURCHASED_4;Nice!;¡Bien!;Bene!;Boa!;
+;;;;;
+AFK_0;I remember baking lots of cookies for my sister S-Strawbella…;Recuerdo que cocinaba un montón de galletas para mi hermana S-Strawbella...;Ricordo di aver preparato un sacco di biscotti per mia sorella S-Strawbella...;Eu me lembro de assar muitos biscoitinhos com minha irmã, S-Strawbella...;
+AFK_1;Do you think I should sell more type of ice cream?;¿Crees que debería vender otros sabores de helado?;Dovrei vendere più tipi di gelato, secondo te?;Você acha que eu deveria vender mais sabores de sorvete?;
+AFK_2;My classmates have told me about terrifying stories about Erazors! Have you seen any?;Mis compañeros me han contado historias terroríficas acerca de esos Erazors... ¿has visto a alguno?;I miei compagni di classe mi hanno raccontato storie terrificanti sugli Erazor! Ne hai mai visto uno?;Meus colegas me disseram histórias aterrorizantes sobre Erazors. Já viu alguma?;
+AFK_3;If it glows yellow, put your book. If it glows blue, put your arm. Did you understand? 'Cause I don't either...;Si brilla amarillo, pon tu libro. Y si brilla azúl, pon tu brazo. ¿Lo entendiste? Porque yo tampoco...;Se brilla di giallo, metti il libro. Se brilla di blu, metti il braccio. Hai capito? Perché neanch'io...;Se brilhar em amarelo, coloque teu livro. Se brilhar em azul, coloque teu braço. Sacou? Porque eu admito que nem eu.;
+AFK_4;I wonder what it would be like to have powers... Could I shoot lightning just by thinking about it?;Me pregunto cómo se sentiría tener poderes... ¿Podría yo disparar rayos de luz con solo pensarlo?;Mi chiedo come sarebbe avere poteri elementali... Potrei sparare fulmini solo pensandoci?;Eu imagino como seria ter poderes elementais... Será que eu atiraria raios só de pensar nisso?;
+AFK_5;You should adopt a pet! Besides being cute, they are very beneficial!;¡Deberías adoptar una mascota! Además de ser tiernos, ¡son muy beneficiosos!;Dovresti adottare un animale domestico! Oltre ad essere carini, sono molto utili!;Você deveria adotar um bichinho. Além de serem fofos, eles ainda ajudam bastante!;
+;;;;;
+BUY;Buy;Comprar;Compra;Comprar;
+fighter;Fighter;Luchador;Combattente;Lutador;
+singer;Singer;Cantante;Cantante;Cantor;
+TYPE_1;Healing;Curativo;Curativo;Curativo;---
+TYPE_2;Offensive;Ofensivo;Offensivo;Ofensivo;---
+TYPE_3;Defensive;Defensivo;Difensivo;Defensivo;---
+TYPE_4;Assistant;Auxiliar;Ausiliario;Auxiliar;---

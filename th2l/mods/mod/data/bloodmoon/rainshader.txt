@@ -1,0 +1,65 @@
+--[[
+    for psych 0.7.3
+    updated shader for 0.5.2 base game
+]]
+luaDebugMode = true;
+function get(p)
+    return getProperty('camGame.'..p);
+end
+
+-- returns {r = val, g = val, b = val} in range of [0.0, 1.0]
+function hex2rgb(hex)
+    return {
+        r = tonumber("0x"..hex:sub(1, 2)) / 255,
+        g = tonumber("0x"..hex:sub(3, 4)) / 255,
+        b = tonumber("0x"..hex:sub(5, 6)) / 255
+    };
+end
+
+-- manipulate this for blazin'?
+local timeScale = 1.0;
+
+function onCreatePost()
+    initLuaShader('rain', 100);
+    makeLuaSprite('rainShaderSpr');
+    setSpriteShader('rainShaderSpr', 'rain');
+
+    setShaderFloatArray('rainShaderSpr', 'uScreenResolution', {screenWidth, screenHeight});
+    setShaderFloat('rainShaderSpr', 'uTime', 0);
+    setShaderFloat('rainShaderSpr', 'uScale', screenHeight / 200);
+    local col = hex2rgb('FF0000'); -- a8adb5 for erect stage
+    --setShaderFloatArray('rainShaderSpr', 'uFrameBounds', {0, 0, screenWidth, screenHeight});
+    setShaderFloatArray('rainShaderSpr', 'uRainColor', {col.r, col.g, col.b});
+    setShaderBool('rainShaderSpr', 'uSpriteMode', false);
+    -- 0.5 is constant for the last song, Blazin'
+    -- for other songs (they change as the song progresses):
+    -- Darnell: 0 - 0.1
+    -- Lit Up: 0.1 - 0.2
+    -- 2Hot: 0.2 - 0.4
+    setShaderFloat('rainShaderSpr', 'uIntensity', 2);
+
+    runHaxeCode([[
+        var obj = game.getLuaObject('rainShaderSpr');
+        game.camGame.filters = [new ShaderFilter(obj.shader)];
+        return;
+    ]]);
+end
+
+local time = 0;
+function onUpdatePost(e)
+    time = time + e * timeScale;
+    setShaderFloatArray('rainShaderSpr', 'uCameraBounds',
+        {get('scroll.x') + get('viewMarginX'), -- left
+        get('scroll.y') + get('viewMarginY'), -- top
+        get('scroll.x') + (get('width') - get('viewMarginX')), -- right
+        get('scroll.y') + (get('height') - get('viewMarginY'))} -- bottom
+    );
+    setShaderFloat('rainShaderSpr', 'uTime', time);
+end
+
+function onGameOver()
+    runHaxeCode([[
+        game.camGame.filters = [];
+        return;
+    ]]);
+end

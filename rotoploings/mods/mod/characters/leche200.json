@@ -1,0 +1,82 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [-10, 77],
+			"anim": "idle",
+			"fps": 2,
+			"name": "idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-27, 138],
+			"anim": "singDOWN",
+			"fps": 12,
+			"name": "down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-9, 75],
+			"anim": "singLEFT",
+			"fps": 12,
+			"name": "left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-7, 77],
+			"anim": "singRIGHT",
+			"fps": 12,
+			"name": "right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-10, 75],
+			"anim": "singUP",
+			"fps": 12,
+			"name": "up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-3, 77],
+			"anim": "singRIGHT-alt",
+			"fps": 12,
+			"name": "altright",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [60, 80],
+			"anim": "die",
+			"fps": 6,
+			"name": "DIE",
+			"indices": []
+		}
+	],
+	"vocals_file": "Leo",
+	"no_antialiasing": false,
+	"image": "characters/leche200",
+	"position": [-520, -130],
+	"dance_every_num_beats": 2,
+	"player_camera_position": [
+		0,
+		0
+	],
+	"healthicon": "bf",
+	"swap_sing_sides": false,
+	"vslice_sustains": true,
+	"flip_x": false,
+	"healthbar_colors": [99, 193, 92],
+	"camera_position": [150, 130],
+	"player_position": [
+		0,
+		0
+	],
+	"sing_duration": 6.1,
+	"scale": 0.75,
+	"_editor_isPlayer": false
+}

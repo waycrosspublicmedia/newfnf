@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/mansion/" name="mansion" zoom="0.45">
+	<sprite x="-1546" sprite="sky" y="-1505" type="none" name="sky"/>
+	<sprite x="-1846" sprite="ground" y="-265" type="none" name="ground"/>
+	<sprite x="-346" sprite="manorfull" y="-951" type="none" name="manor"/>
+	<sprite x="-2114" sprite="trees_sides" y="-935" type="none" name="trees"/>
+	<sprite x="-1025" sprite="fencing" y="240" type="none" name="fence"/>
+	<girlfriend scale="0.75" x="703" scroll="1" y="139"/>
+	<dad scale="0.75" x="295" y="325"/>
+	<boyfriend scale="0.75" x="1047" y="297"/>
+	<sprite x="-1539" sprite="subtractLayer" y="-697" alpha="0.17" name="subtract"/>
+</stage>

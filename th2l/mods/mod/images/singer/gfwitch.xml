@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="gfwitch.png">
+<SubTexture name="idle0000" x="1001" y="0" width="517" height="515" frameX="-28" frameY="-47" frameWidth="620" frameHeight="560" />
+<SubTexture name="idle0001" x="510" y="544" width="520" height="513" frameX="-27" frameY="-49" frameWidth="620" frameHeight="560" />
+<SubTexture name="1dir0000" x="519" y="1560" width="554" height="438" frameX="-35" frameY="-124" frameWidth="620" frameHeight="560" />
+<SubTexture name="1dir0001" x="1073" y="1560" width="553" height="432" frameX="-35" frameY="-130" frameWidth="620" frameHeight="560" />
+<SubTexture name="3dir0000" x="0" y="1560" width="519" height="480" frameX="-95" frameY="-82" frameWidth="620" frameHeight="560" />
+<SubTexture name="3dir0001" x="2033" y="486" width="509" height="484" frameX="-95" frameY="-78" frameWidth="620" frameHeight="560" />
+<SubTexture name="0dir0000" x="2033" y="0" width="509" height="486" frameX="-2" frameY="-76" frameWidth="620" frameHeight="560" />
+<SubTexture name="0dir0001" x="920" y="1058" width="481" height="499" frameX="-22" frameY="-63" frameWidth="620" frameHeight="560" />
+<SubTexture name="2dir0000" x="0" y="0" width="493" height="544" frameX="-45" frameY="-18" frameWidth="620" frameHeight="560" />
+<SubTexture name="2dir0001" x="493" y="0" width="508" height="539" frameX="-42" frameY="-23" frameWidth="620" frameHeight="560" />
+<SubTexture name="block0000" x="0" y="1058" width="448" height="502" frameX="-85" frameY="-60" frameWidth="620" frameHeight="560" />
+<SubTexture name="block0001" x="1401" y="1058" width="454" height="495" frameX="-88" frameY="-67" frameWidth="620" frameHeight="560" />
+<SubTexture name="hurt0000" x="448" y="1058" width="472" height="500" frameX="-90" frameY="-62" frameWidth="620" frameHeight="560" />
+<SubTexture name="hurt0001" x="1030" y="544" width="470" height="511" frameX="-87" frameY="-51" frameWidth="620" frameHeight="560" />
+<SubTexture name="miss0000" x="1518" y="513" width="513" height="512" frameX="-28" frameY="-50" frameWidth="620" frameHeight="560" />
+<SubTexture name="miss0001" x="0" y="544" width="510" height="514" frameX="-29" frameY="-48" frameWidth="620" frameHeight="560" />
+<SubTexture name="miss0002" x="1518" y="0" width="515" height="513" frameX="-26" frameY="-49" frameWidth="620" frameHeight="560" />
+</TextureAtlas>

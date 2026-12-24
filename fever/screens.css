@@ -1,0 +1,17 @@
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#000;color:#fbeef6;font-family:system-ui,sans-serif;touch-action:none;-webkit-user-select:none;user-select:none}
+#openfl-content{position:absolute;inset:0}
+#start{position:fixed;inset:0;display:grid;place-items:center;background:radial-gradient(circle at 30% 20%,#3a1531,#120b18 70%);z-index:20}
+.boot-card{width:min(600px,92vw);max-height:96vh;overflow:auto;padding:32px;background:#1d1224ee;border:2px solid #d22f56;border-radius:16px;box-shadow:0 10px 40px #0008}
+.boot-card small{color:#f59ab4;letter-spacing:2px}.boot-card h1{font-size:clamp(30px,7vw,46px);margin:8px 0}.boot-card p{color:#d7bfd0}
+.boot-options{display:grid;gap:12px;margin:22px 0}.boot-options label{display:flex;gap:10px;align-items:center;font-size:17px}
+select{font-size:16px;padding:6px 8px;border-radius:6px;background:#2c1a35;color:#fff;border:1px solid #d22f56}
+input[type=checkbox]{width:20px;height:20px;accent-color:#d22f56}
+button{width:100%;padding:16px;background:#d22f56;color:#fff;border:0;border-radius:8px;font-size:24px;font-weight:700;cursor:pointer}button:disabled{opacity:.6;cursor:default}
+.load-track{height:6px;background:#0b060e;margin-top:18px;border-radius:3px;overflow:hidden}#boot-bar{height:100%;background:#f59ab4;width:0;transition:width .2s}
+#progress{font-size:14px;margin-top:10px;color:#cdb3c4}
+#web-loading{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;padding:18px;z-index:15;pointer-events:none}
+.web-loading-box{background:#000c;border:1px solid #d22f56;border-radius:10px;padding:10px 16px;min-width:min(420px,90vw)}
+.web-loading-text{font:14px system-ui,sans-serif;margin-bottom:8px}.web-loading-track{height:5px;background:#333;border-radius:3px;overflow:hidden}.web-loading-bar{height:100%;width:0;background:#f59ab4}
+#error{position:fixed;inset:0;background:#210d16;color:#fff;z-index:99;white-space:pre-wrap;padding:20px;overflow:auto;font-size:13px}
+[hidden]{display:none!important}
+.web-video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000;z-index:5}

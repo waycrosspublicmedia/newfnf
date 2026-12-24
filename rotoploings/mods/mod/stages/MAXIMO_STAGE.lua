@@ -1,0 +1,110 @@
+function onCreate()
+    makeLuaSprite('sprite3', 'bgs/Maximo/phase 1/cielo', -1176, -1382)
+    setScrollFactor('sprite3', 0.2, 0.2)
+    scaleObject('sprite3', 1, 1)
+    setProperty('sprite3.antialiasing', true)
+    addLuaSprite('sprite3', false)
+
+    makeLuaSprite('sprite2', 'bgs/Maximo/phase 1/colinas', -1292, 302)
+    setScrollFactor('sprite2', 0.6, 0.6)
+    scaleObject('sprite2', 1.3, 1.3)
+    setProperty('sprite2.antialiasing', true)
+    addLuaSprite('sprite2', false)
+
+    makeLuaSprite('sprite1', 'bgs/Maximo/phase 1/floor', -1333, 549)
+    setScrollFactor('sprite1', 1, 1)
+    scaleObject('sprite1', 1.3, 1.3)
+    setProperty('sprite1.antialiasing', true)
+    addLuaSprite('sprite1', false)
+
+    makeLuaSprite('segundafase1', 'bgs/Maximo/phase 2/cielo_2', -1874, -1575)
+    setScrollFactor('segundafase1', 0.2, 0.2)
+    scaleObject('segundafase1', 1.3, 1.3)
+    setProperty('segundafase1.antialiasing', true)
+    setProperty('segundafase1.visible', false)
+    addLuaSprite('segundafase1', false)
+
+    makeLuaSprite('segundafase2', 'bgs/Maximo/phase 2/colinas_2', -1106, -626)
+    setScrollFactor('segundafase2', 0.6, 0.6)
+    scaleObject('segundafase2', 1.3, 1.3)
+    setProperty('segundafase2.antialiasing', true)
+    setProperty('segundafase2.visible', false)
+    addLuaSprite('segundafase2', false)
+
+    makeAnimatedLuaSprite('ojo1', 'bgs/Maximo/phase 2/EYESINOS', 520, 525)
+    addAnimationByPrefix('ojo1', 'idle', 'EYES', 24, true)
+    setScrollFactor('ojo1', 0.9, 0.9)
+    scaleObject('ojo1', 0.9, 0.9)
+    setProperty('ojo1.angle', 350)
+    setProperty('ojo1.antialiasing', true)
+    addLuaSprite('ojo1', false)
+
+    makeLuaSprite('segundafase3', 'bgs/Maximo/phase 2/pasto_2', -1370, 135)
+    setScrollFactor('segundafase3', 1, 1)
+    scaleObject('segundafase3', 1.3, 1.3)
+    setProperty('segundafase3.antialiasing', true)
+    setProperty('segundafase3.visible', false)
+    addLuaSprite('segundafase3', false)
+
+    makeAnimatedLuaSprite('ojo8', 'bgs/Maximo/phase 2/EYESINOS', -34, -356)
+    addAnimationByPrefix('ojo8', 'idle', 'EYES', 24, true)
+    setScrollFactor('ojo8', 0.8, 0.8)
+    scaleObject('ojo8', 1, 1)
+    setProperty('ojo8.antialiasing', true)
+    addLuaSprite('ojo8', false)
+
+    makeAnimatedLuaSprite('ojo7', 'bgs/Maximo/phase 2/EYESINOS', -537, 22)
+    addAnimationByPrefix('ojo7', 'idle', 'EYES', 24, true)
+    setScrollFactor('ojo7', 0.8, 0.8)
+    scaleObject('ojo7', 1, 1)
+    setProperty('ojo7.antialiasing', true)
+    addLuaSprite('ojo7', false)
+
+    makeAnimatedLuaSprite('ojo6', 'bgs/Maximo/phase 2/EYESINOS', 529, 60)
+    addAnimationByPrefix('ojo6', 'idle', 'EYES', 24, true)
+    setScrollFactor('ojo6', 0.75, 0.75)
+    scaleObject('ojo6', 1, 1)
+    setProperty('ojo6.angle', 30)
+    setProperty('ojo6.antialiasing', true)
+    addLuaSprite('ojo6', false)
+
+    makeAnimatedLuaSprite('ojo5', 'bgs/Maximo/phase 2/EYESINOS', -402, 590)
+    addAnimationByPrefix('ojo5', 'idle', 'EYES', 24, true)
+    setScrollFactor('ojo5', 1.05, 1.05)
+    scaleObject('ojo5', 0.8, 0.8)
+    setProperty('ojo5.angle', 20)
+    setProperty('ojo5.antialiasing', true)
+    addLuaSprite('ojo5', false)
+
+    makeAnimatedLuaSprite('ojo4', 'bgs/Maximo/phase 2/EYESINOS', -510, -435)
+    addAnimationByPrefix('ojo4', 'idle', 'EYES', 24, true)
+    setScrollFactor('ojo4', 0.9, 0.9)
+    scaleObject('ojo4', 1.2, 1.2)
+    setProperty('ojo4.angle', 20)
+    setProperty('ojo4.antialiasing', true)
+    addLuaSprite('ojo4', false)
+
+    makeAnimatedLuaSprite('ojo3', 'bgs/Maximo/phase 2/EYESINOS', 0, 818)
+    addAnimationByPrefix('ojo3', 'idle', 'EYES', 24, true)
+    setScrollFactor('ojo3', 1.1, 1.1)
+    scaleObject('ojo3', 1.2, 1.2)
+    setProperty('ojo3.antialiasing', true)
+    addLuaSprite('ojo3', false)
+
+    makeAnimatedLuaSprite('ojo2', 'bgs/Maximo/phase 2/EYESINOS', 473, -400)
+    addAnimationByPrefix('ojo2', 'idle', 'EYES', 24, true)
+    setScrollFactor('ojo2', 0.9, 0.9)
+    scaleObject('ojo2', 1.2, 1.2)
+    setProperty('ojo2.angle', 10)
+    setProperty('ojo2.antialiasing', true)
+    addLuaSprite('ojo2', false)
+
+    setProperty('gf.alpha', 0)
+end
+
+function onCountdownStarted()
+    setPropertyFromGroup('opponentStrums', 0, 'x', -9999);
+    setPropertyFromGroup('opponentStrums', 1, 'x', -9999);
+    setPropertyFromGroup('opponentStrums', 2, 'x', -9999);
+    setPropertyFromGroup('opponentStrums', 3, 'x', -9999);
+end

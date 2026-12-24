@@ -1,0 +1,13 @@
+<!DOCTYPE codename-engine-character>
+<character x="70" y="43" sprite="../characters/cornered/CorneredSansWorried" camx="87" camy="-70" icon="../icons/cornered-sans" color="#20247F" holdTime="6.1">
+	<anim name="idle" anim="idleoptimized"/>
+	<anim name="singLEFT" anim="leftWORRY" x="230" y="95"/>
+	<anim name="singDOWN" anim="downWORRY" x="79" y="-118"/>
+	<anim name="singUP" anim="upWORRY" x="212" y="97"/>
+	<anim name="singRIGHT" anim="rightWORRY" x="210" y="97"/>
+	<anim name="worry" anim="WorryBegin" x="211.3" y="98" indices="2,2,2..12"/>
+	<anim name="worry-loop" anim="WorryBegin" x="211.3" y="98" loop="true" indices="12"/>
+	<anim name="laugh-start" anim="laugh" x="211.3" y="98"/>
+	<anim name="laugh" anim="loop" x="211.3" y="98"/>
+	<anim name="laugh-loop" anim="loop" x="211.3" y="98" indices="3"/>
+</character>

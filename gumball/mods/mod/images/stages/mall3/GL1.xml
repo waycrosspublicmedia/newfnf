@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="GL1.png">
+<SubTexture name="GL10000" x="244" y="0" width="232" height="339" frameX="-1349" frameY="-453" frameWidth="2920" frameHeight="1380" />
+<SubTexture name="GL10001" x="244" y="0" width="232" height="339" frameX="-1349" frameY="-453" frameWidth="2920" frameHeight="1380" />
+<SubTexture name="GL10002" x="244" y="0" width="232" height="339" frameX="-1349" frameY="-453" frameWidth="2920" frameHeight="1380" />
+<SubTexture name="GL10003" x="0" y="0" width="244" height="367" frameX="-1346" frameY="-448" frameWidth="2920" frameHeight="1380" />
+<SubTexture name="GL10004" x="0" y="0" width="244" height="367" frameX="-1346" frameY="-448" frameWidth="2920" frameHeight="1380" />
+<SubTexture name="GL10005" x="0" y="0" width="244" height="367" frameX="-1346" frameY="-448" frameWidth="2920" frameHeight="1380" />
+<SubTexture name="GL10006" x="252" y="367" width="216" height="234" frameX="-1351" frameY="-476" frameWidth="2920" frameHeight="1380" />
+<SubTexture name="GL10007" x="252" y="367" width="216" height="234" frameX="-1351" frameY="-476" frameWidth="2920" frameHeight="1380" />
+<SubTexture name="GL10008" x="252" y="367" width="216" height="234" frameX="-1351" frameY="-476" frameWidth="2920" frameHeight="1380" />
+<SubTexture name="GL10009" x="0" y="367" width="252" height="244" frameX="-1327" frameY="-460" frameWidth="2920" frameHeight="1380" />
+<SubTexture name="GL10010" x="0" y="367" width="252" height="244" frameX="-1327" frameY="-460" frameWidth="2920" frameHeight="1380" />
+<SubTexture name="GL10011" x="0" y="367" width="252" height="244" frameX="-1327" frameY="-460" frameWidth="2920" frameHeight="1380" />
+<SubTexture name="GL10012" x="468" y="367" width="220" height="215" frameX="-1343" frameY="-479" frameWidth="2920" frameHeight="1380" />
+<SubTexture name="GL10013" x="468" y="367" width="220" height="215" frameX="-1343" frameY="-479" frameWidth="2920" frameHeight="1380" />
+<SubTexture name="GL10014" x="468" y="367" width="220" height="215" frameX="-1343" frameY="-479" frameWidth="2920" frameHeight="1380" />
+<SubTexture name="GL10015" x="476" y="0" width="256" height="273" frameX="-1327" frameY="-457" frameWidth="2920" frameHeight="1380" />
+<SubTexture name="GL10016" x="476" y="0" width="256" height="273" frameX="-1327" frameY="-457" frameWidth="2920" frameHeight="1380" />
+<SubTexture name="GL10017" x="476" y="0" width="256" height="273" frameX="-1327" frameY="-457" frameWidth="2920" frameHeight="1380" />
+</TextureAtlas>

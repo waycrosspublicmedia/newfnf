@@ -1,0 +1,96 @@
+import flixel.FlxG;
+import flixel.tweens.FlxEase;
+import flixel.FlxSprite;
+import flixel.math.FlxPoint;
+import flixel.FlxObject;
+
+class MezzoLaForce extends CharacterInfoBase
+{
+
+	public function new(){
+		super();
+
+		info.name = "mezzo-laForce";
+		info.spritePath = "laForce/mezzo";
+		info.frameLoadType = setSparrow();
+		
+		info.iconName = "mezzo";
+		info.healthColor = 0xFFD5BAD5;
+
+		addByPrefix("idle", offset(0, 0), "Idle", 24, loop(true, 0), false, false);
+		addByPrefix("singUP", offset(36, 9), "Sing Up", 24, loop(true, -6), false, false);
+		addByPrefix("singRIGHT", offset(-6, -23), "Sing Right", 24, loop(true, -6), false, false);
+		addByPrefix("singDOWN", offset(-1, -30), "Sing Down", 24, loop(true, -6), false, false);
+		addByPrefix("singLEFT", offset(30, -23), "Sing Left", 24, loop(true, -6), false, false);
+
+		info.functions.create = create;
+		info.functions.postCreate = postCreate;
+		info.functions.update = update;
+		info.functions.frame = frame;
+	}
+
+	var cape:FlxSprite;
+	var capeBasePos:FlxPoint = new FlxPoint(840 - 100, 375 - 0);
+
+	var heart:FlxSprite = new FlxSprite(0, 0);
+	var heartOffset:FlxPoint = new FlxPoint(0, 0);
+	var heartTime:Float = 0;
+
+	function create(character:Character):Void{
+		cape = new FlxSprite(capeBasePos.x, capeBasePos.y);
+		cape.frames = Paths.getSparrowAtlas("laForce/mezzoCape");
+		cape.antialiasing = true;
+		cape.scrollFactor.set(0.7, 0.7);
+		cape.animation.addByPrefix("idle", "", 24, true);
+		cape.animation.play("idle");
+		if(!character.debugMode){
+			playstate.gfLayer.add(cape);
+		}
+	}
+
+	function postCreate(character:Character):Void{
+		heart.frames = Paths.getSparrowAtlas("laForce/mezzoHeart");
+		heart.antialiasing = true;
+		heart.animation.addByPrefix("idle", "", 24, true);
+		heart.animation.play("idle");
+		addToCharacter(heart);
+	}
+	
+	function update(character:Character, elapsed:Float):Void{
+		heartTime += elapsed;
+		heart.setPosition(character.x + heartOffset.x, character.y + heartOffset.y + (Math.sin(heartTime*3)*6));
+	}
+
+	function frame(character:Character, animation:String, frame:Int):Void{
+		switch(animation){
+			case "singUP":
+				//cape.setPosition(capeBasePos.x - 2, capeBasePos.y - 4);
+				if(frame < 3){ heartOffset.set(185, 30); }
+				else{ heartOffset.set(190, 30); }
+				heart.visible = true;
+
+			case "singDOWN":
+				//cape.setPosition(capeBasePos.x + 2, capeBasePos.y + 4);
+				if(frame < 3){ heartOffset.set(15, 170); }
+				else{ heartOffset.set(5, 170); }
+				heart.visible = true;
+
+			case "singLEFT":
+				//cape.setPosition(capeBasePos.x - 4, capeBasePos.y);
+				if(frame < 3){ heartOffset.set(-15, 150); }
+				else{ heartOffset.set(-10, 150); }
+				heart.visible = true;
+
+			case "singRIGHT":
+				//cape.setPosition(capeBasePos.x + 4, capeBasePos.y + 2);
+				if(frame < 3){ heartOffset.set(15, 180); }
+				else{ heartOffset.set(10, 180); }
+				heart.visible = true;
+
+			default:
+				//cape.setPosition(capeBasePos.x, capeBasePos.y);
+				heart.visible = false;
+		}
+	}
+
+}

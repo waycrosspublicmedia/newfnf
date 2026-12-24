@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="bf.png">
+	
+	
+	<SubTexture name="What 0000" x="0" y="26" width="296" height="296" />
+	<SubTexture name="Happy 0000" x="320" y="26" width="296" height="296" />
+	<SubTexture name="Bruh 0000" x="610" y="26" width="296" height="296" />
+	<SubTexture name="Normal 0000" x="917" y="26" width="329" height="296" />
+	<SubTexture name="Super Happy 0000" x="1264" y="26" width="329" height="296" />
+	<SubTexture name="Kill 0000" x="1620" y="26" width="329" height="296" />
+</TextureAtlas>

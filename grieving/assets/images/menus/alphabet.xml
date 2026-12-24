@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <TextureAtlas imagePath="alphabet.png">
 	<!-- Created with Adobe Animate version 21.0.1.37179 -->
 	<!-- http://www.adobe.com/products/animate.html -->
@@ -14,10 +14,10 @@
 	<SubTexture name="%0001" x="167" y="2" width="46" height="52"/>
 	<SubTexture name="%0002" x="215" y="2" width="45" height="52" frameX="0" frameY="0" frameWidth="46" frameHeight="52"/>
 	<SubTexture name="%0003" x="215" y="2" width="45" height="52" frameX="0" frameY="0" frameWidth="46" frameHeight="52"/>
-	<SubTexture name="&0000" x="262" y="2" width="36" height="58" pivotX="0" pivotY="0"/>
-	<SubTexture name="&0001" x="262" y="2" width="36" height="58"/>
-	<SubTexture name="&0002" x="300" y="2" width="36" height="58"/>
-	<SubTexture name="&0003" x="300" y="2" width="36" height="58"/>
+	<SubTexture name="&amp;0000" x="262" y="2" width="36" height="58" pivotX="0" pivotY="0"/>
+	<SubTexture name="&amp;0001" x="262" y="2" width="36" height="58"/>
+	<SubTexture name="&amp;0002" x="300" y="2" width="36" height="58"/>
+	<SubTexture name="&amp;0003" x="300" y="2" width="36" height="58"/>
 	<SubTexture name="(0000" x="338" y="2" width="26" height="57" pivotX="0" pivotY="0.15"/>
 	<SubTexture name="(0001" x="338" y="2" width="26" height="57"/>
 	<SubTexture name="(0002" x="366" y="2" width="26" height="56" frameX="0" frameY="0" frameWidth="26" frameHeight="57"/>
@@ -86,18 +86,18 @@
 	<SubTexture name=";0001" x="539" y="68" width="15" height="44"/>
 	<SubTexture name=";0002" x="556" y="68" width="15" height="44"/>
 	<SubTexture name=";0003" x="556" y="68" width="15" height="44"/>
-	<SubTexture name="<0000" x="573" y="68" width="38" height="56" pivotX="0" pivotY="0"/>
-	<SubTexture name="<0001" x="573" y="68" width="38" height="56"/>
-	<SubTexture name="<0002" x="613" y="68" width="38" height="55" frameX="0" frameY="0" frameWidth="38" frameHeight="56"/>
-	<SubTexture name="<0003" x="613" y="68" width="38" height="55" frameX="0" frameY="0" frameWidth="38" frameHeight="56"/>
+	<SubTexture name="&lt;0000" x="573" y="68" width="38" height="56" pivotX="0" pivotY="0"/>
+	<SubTexture name="&lt;0001" x="573" y="68" width="38" height="56"/>
+	<SubTexture name="&lt;0002" x="613" y="68" width="38" height="55" frameX="0" frameY="0" frameWidth="38" frameHeight="56"/>
+	<SubTexture name="&lt;0003" x="613" y="68" width="38" height="55" frameX="0" frameY="0" frameWidth="38" frameHeight="56"/>
 	<SubTexture name="=0000" x="653" y="68" width="39" height="29" pivotX="0" pivotY="0"/>
 	<SubTexture name="=0001" x="653" y="68" width="39" height="29"/>
 	<SubTexture name="=0002" x="694" y="68" width="39" height="29"/>
 	<SubTexture name="=0003" x="694" y="68" width="39" height="29"/>
-	<SubTexture name=">0000" x="735" y="68" width="38" height="61" pivotX="0" pivotY="0"/>
-	<SubTexture name=">0001" x="735" y="68" width="38" height="61"/>
-	<SubTexture name=">0002" x="775" y="68" width="38" height="61"/>
-	<SubTexture name=">0003" x="775" y="68" width="38" height="61"/>
+	<SubTexture name="&gt;0000" x="735" y="68" width="38" height="61" pivotX="0" pivotY="0"/>
+	<SubTexture name="&gt;0001" x="735" y="68" width="38" height="61"/>
+	<SubTexture name="&gt;0002" x="775" y="68" width="38" height="61"/>
+	<SubTexture name="&gt;0003" x="775" y="68" width="38" height="61"/>
 	<SubTexture name="@0000" x="815" y="68" width="51" height="56" pivotX="0.3" pivotY="0" frameX="0" frameY="0" frameWidth="52" frameHeight="56"/>
 	<SubTexture name="@0001" x="815" y="68" width="51" height="56" frameX="0" frameY="0" frameWidth="52" frameHeight="56"/>
 	<SubTexture name="@0002" x="868" y="68" width="52" height="56"/>

@@ -1,0 +1,57 @@
+{
+	"animations": [
+		{
+			"anim": "firstDeath",
+			"name": "punk dies",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				60,
+				119
+			]
+		},
+		{
+			"anim": "deathLoop",
+			"name": "punk dead loop",
+			"fps": 24,
+			"loop": true,
+			"indices": [],
+			"offsets": [
+				17,
+				124
+			]
+		},
+		{
+			"anim": "deathConfirm",
+			"name": "punk dead confirm",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				17,
+				213
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/punk",
+	"position": [
+		0,
+		-661
+	],
+	"healthicon": "punk",
+	"flip_x": true,
+	"healthbar_colors": [
+		60,
+		60,
+		80
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 1,
+	"vocals_file": ""
+}

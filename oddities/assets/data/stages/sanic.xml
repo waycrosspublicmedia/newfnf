@@ -1,0 +1,7 @@
+<!DOCTYPE codename-engine-stage>
+<stage name="sanic" zoom="0.6">
+	<gf x="200" y="-230" camxoffset="100" scale="0.9"/>
+	<dad x="-750" y="-100" camxoffset="100" scale="1.2"/>
+	<boyfriend camxoffset="-100" x="550" y="-150"/>
+	<combo x="298.5" y="-30"/>
+</stage>

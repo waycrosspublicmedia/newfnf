@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="icons.png">
+<SubTexture name="bf0000" x="0" y="202" width="126" height="82" frameX="-3" frameY="-24" frameWidth="132" frameHeight="132" />
+<SubTexture name="gf0000" x="0" y="103" width="118" height="99" frameX="-8" frameY="-15" frameWidth="132" frameHeight="132" />
+<SubTexture name="seiko0000" x="0" y="0" width="96" height="103" frameX="-19" frameY="-14" frameWidth="132" frameHeight="132" />
+<SubTexture name="miku0000" x="215" y="0" width="120" height="97" frameX="-5" frameY="-16" frameWidth="132" frameHeight="132" />
+<SubTexture name="mei0000" x="96" y="0" width="119" height="100" frameX="-4" frameY="-12" frameWidth="132" frameHeight="132" />
+</TextureAtlas>

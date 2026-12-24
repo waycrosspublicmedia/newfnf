@@ -1,0 +1,12 @@
+function onEndSong()
+	if (isStoryMode and songName == 'Lost in Speculation') or not isStoryMode then
+		if songName ~= "main-menu" then
+runHaxeCode([[
+import backend.Highscore;
+Highscore.saveScore(PlayState.SONG.song, game.songScore, 0, game.ratingPercent);
+]])
+			loadSong('mainmenu')
+return Function_Stop
+		end
+	end
+end

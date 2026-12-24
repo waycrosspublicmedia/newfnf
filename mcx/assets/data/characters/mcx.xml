@@ -1,0 +1,11 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="sonicexe2" icon="mcx" color="#0044C0">
+	<anim name="idle" anim="sonicexe idle0" x="0" y="0" fps="12" loop="false"/>
+	<anim name="singLEFT" anim="sonicexe left0" x="-8" y="-1" fps="12" loop="false"/>
+	<anim name="singDOWN" anim="sonicexe down0" x="-35" y="-20" fps="12" loop="false"/>
+	<anim name="singUP" anim="sonicexe up0" x="-20" y="30" fps="12" loop="false"/>
+	<anim name="singRIGHT" anim="sonicexe right0" x="-4" y="-3" fps="12" loop="false"/>
+	<anim name="sonicexe laugh" anim="sonicexe laugh0" x="-30" y="0" fps="12" loop="false"/>
+	<anim name="sonicexe laugh-loop" anim="sonicexe laugh0" x="-30" y="0" fps="12" loop="true" indices="1"/>
+	<anim name="idle-loop" anim="sonicexe loop idle0" x="0" y="0" fps="12" loop="true"/>
+</character>

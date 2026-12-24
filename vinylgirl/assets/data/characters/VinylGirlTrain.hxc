@@ -1,0 +1,32 @@
+class VinylGirlTrain extends CharacterInfoBase
+{
+
+	public function new(){
+		super();
+
+		info.name = "vinylGirl-train";
+		info.spritePath = "luv/vg";
+		info.frameLoadType = setSparrow();
+		
+		info.iconName = "vg";
+		info.facesLeft = true;
+		info.deathCharacter = "VinylGirlDead";
+		info.resultsCharacter = "VinylGirlResults";
+		info.healthColor = 0xFFD22F56;
+
+		addByPrefix("idle", offset(0, 0), "Idle", 24, loop(false, 0), false, false);
+
+		addByPrefix("singUP", offset(0, 23), "Sing Up", 24, loop(false, 0), false, false);
+		addByPrefix("singRIGHT", offset(-2, 0), "Sing Right", 24, loop(false, 0), false, false);
+		addByPrefix("singDOWN", offset(13, -11), "Sing Down", 24, loop(false, 0), false, false);
+		addByPrefix("singLEFT", offset(24, 0), "Sing Left", 24, loop(false, 0), false, false);
+
+		addByPrefix("singUPmiss", offset(-11, 22), "Miss Up", 24, loop(true, -4), false, false);
+		addByPrefix("singRIGHTmiss", offset(-1, -6), "Miss Right", 24, loop(true, -4), false, false);
+		addByPrefix("singDOWNmiss", offset(14, -8), "Miss Down", 24, loop(true, -4), false, false);
+		addByPrefix("singLEFTmiss", offset(23, -5), "Miss Left", 24, loop(true, -4), false, false);
+
+		info.characterPropertyOverrides.loopAnimOnHold = false;
+	}
+
+}

@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="vueltitwa.png">
+	<!-- Created with Adobe Animate version 19.2.1.408 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Symbol 1 instance 10000" x="5" y="5" width="699" height="596"/>
+	<SubTexture name="Symbol 1 instance 10001" x="709" y="5" width="699" height="595" frameX="0" frameY="0" frameWidth="699" frameHeight="596"/>
+	<SubTexture name="Symbol 1 instance 10002" x="709" y="605" width="699" height="595" frameX="0" frameY="0" frameWidth="699" frameHeight="596"/>
+	<SubTexture name="Symbol 1 instance 10003" x="5" y="606" width="699" height="595" frameX="0" frameY="0" frameWidth="699" frameHeight="596"/>
+</TextureAtlas>

@@ -1,0 +1,10 @@
+{
+	"params": [
+		{"name": "Text", "type": "String", "defaultValue": "Hello"},
+		{"name": "Speed", "type": "String", "defaultValue": "30"},
+		{"name": "Hold", "type": "String", "defaultValue": "2"},
+		{"name": "Size", "type": "String", "defaultValue": "32"},
+		{"name": "Color", "type": "ColorWheel", "defaultValue": "#FFFFFF"},
+		{"name": "Sound", "type": "Bool", "defaultValue": false}
+	]
+}

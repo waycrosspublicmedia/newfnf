@@ -1,0 +1,6 @@
+<!DOCTYPE codename-engine-character>
+<character x="-70" icon="genesisbf" y="580" isGF="false" scale="8" flipX="true" isPlayer="true" antialiasing="false" sprite="continue/GenesisBF">
+	<anim x="0" loop="false" y="0" fps="11" anim="GenesisBF DEATH" name="firstDeath"/>
+	<anim x="0" loop="false" y="0" fps="24" anim="GenesisBF DEATH" name="deathLoop"/>
+	<anim x="0" loop="false" y="0" fps="24" anim="RETRY CONFIRM" name="deathConfirm"/>
+</character>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="SLAMSPLASH.png" width="807" height="642">
+	<SubTexture name="LSLAMSPLASH0000" x="0" y="268" width="439" height="258" frameX="-22" frameY="-3" frameWidth="511" frameHeight="289"/>
+	<SubTexture name="LSLAMSPLASH0001" x="451" y="0" width="355" height="241" frameX="-32" frameY="-4" frameWidth="511" frameHeight="289"/>
+	<SubTexture name="LSLAMSPLASH0002" x="449" y="521" width="191" height="107" frameX="-126" frameY="-3" frameWidth="511" frameHeight="289"/>
+	<SubTexture name="LSLAMSPLASH0003" x="650" y="521" width="126" height="24" frameX="-172" frameY="-9" frameWidth="511" frameHeight="289"/>
+	<SubTexture name="RSLAMSPLASH0000" x="0" y="0" width="441" height="258" frameX="-46" frameY="-3" frameWidth="514" frameHeight="289"/>
+	<SubTexture name="RSLAMSPLASH0001" x="449" y="268" width="358" height="243" frameX="-119" frameY="-3" frameWidth="514" frameHeight="289"/>
+	<SubTexture name="RSLAMSPLASH0002" x="0" y="536" width="192" height="106" frameX="-188" frameY="-3" frameWidth="514" frameHeight="289"/>
+	<SubTexture name="RSLAMSPLASH0003" x="786" y="521" width="1" height="1" frameX="-0" frameY="-0" frameWidth="514" frameHeight="289"/>
+</TextureAtlas>

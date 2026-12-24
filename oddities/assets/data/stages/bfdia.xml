@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.7" name="bfdia" folder="bgs/bfdia" startCamPosY="600" startCamPosX="600">
+	<sprite name="Sky Gradient"               x="-300" y="-200"   sprite="Sky Gradient"       scroll="0.1" />
+	<sprite name="Ground_3"       x="-600" y="440"    sprite="Grass_3"      scroll="0.6" />
+	<sprite name="Ground_2"       x="-300" y="450"    sprite="Grass_2"      scroll="0.7" />
+	<sprite name="Ground_1"       x="-300" y="600"    sprite="Grass"      scroll="1" />
+	<girlfriend x="430" y="400"/> 
+	<dad/>
+	<boyfriend camxoffset="-100"/>
+</stage>

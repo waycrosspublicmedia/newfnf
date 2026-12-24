@@ -1,0 +1,27 @@
+{
+	"title":"Vinyl Girl EP",
+	"description":"Vinyl Girl returns with a new hit record! Play through 3 original songs and 6 remixes in Vinyl Girl EP. Mod by Rozebud and Elikapika. Additional art by Axom and Mr. DJ.",
+	"homepage": "https://github.com/ThatRozebudDude/FPS-Plus-Public",
+	"contributors": [
+		{
+			"name": "Rozebud",
+			"role": "Music, code, additionsl art."
+		},
+		{
+			"name": "Elikapika",
+			"role": "Art."
+		},
+		{
+			"name": "Axom",
+			"role": "Beat sprites."
+		},
+		{
+			"name": "Mr. DJ",
+			"role": "Some character select animations, trailer shots."
+		}
+	],
+	"uid": "mod.rozebud.vinylGirlEp",
+	"api_version": "1.6.0",
+	"mod_version": "1.0.0",
+	"license": ""
+}

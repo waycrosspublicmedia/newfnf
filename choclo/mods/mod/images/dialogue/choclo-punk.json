@@ -1,0 +1,25 @@
+{
+	"image": "choclo-punk",
+	"dialogue_pos": "right",
+	"no_antialiasing": false,
+	"animations": [
+		{
+			"anim": "normal",
+			"loop_name": "Normal",
+			"loop_offsets": [
+				0,
+				0
+			],
+			"idle_name": "Normal",
+			"idle_offsets": [
+				0,
+				0
+			]
+		}
+	],
+	"position": [
+		0,
+		0
+	],
+	"scale": 1.0
+}

@@ -1,0 +1,23 @@
+class Stereo8Train extends CharacterInfoBase
+{
+
+	public function new(){
+		super();
+
+		info.name = "stereo8-train";
+		info.spritePath = "luv/s8";
+		info.frameLoadType = setSparrow();
+		
+		info.iconName = "s8";
+		info.healthColor = 0xFF5E5786;
+
+		addByPrefix("idle", offset(), "Idle", 24, loop(false));
+		addByPrefix("singUP", offset(), "Sing Up", 24, loop(false));
+		addByPrefix("singRIGHT", offset(), "Sing Right", 24, loop(false));
+		addByPrefix("singDOWN", offset(), "Sing Down", 24, loop(false));
+		addByPrefix("singLEFT", offset(), "Sing Left", 24, loop(false));
+
+		info.characterPropertyOverrides.loopAnimOnHold = false;
+	}
+
+}

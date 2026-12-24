@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="render_ost.png">
+	<!-- Created with Adobe Animate version 22.0.5.191 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="render_ost instance 10000" x="12" y="12" width="697" height="625"/>
+	<SubTexture name="render_ost instance 10001" x="721" y="12" width="697" height="625"/>
+	<SubTexture name="render_ost instance 10002" x="1430" y="12" width="697" height="625"/>
+	<SubTexture name="render_ost instance 10003" x="2139" y="12" width="697" height="625"/>
+	<SubTexture name="render_ost instance 10004" x="2848" y="12" width="697" height="625"/>
+	<SubTexture name="render_ost instance 10005" x="12" y="649" width="697" height="625"/>
+	<SubTexture name="render_ost instance 10006" x="721" y="649" width="697" height="625"/>
+	<SubTexture name="render_ost instance 10007" x="1430" y="649" width="697" height="625"/>
+	<SubTexture name="render_ost instance 10008" x="2139" y="649" width="697" height="625"/>
+	<SubTexture name="render_ost instance 10009" x="2848" y="649" width="697" height="625"/>
+	<SubTexture name="render_ost instance 10010" x="12" y="1286" width="697" height="625"/>
+	<SubTexture name="render_ost instance 10011" x="721" y="1286" width="697" height="625"/>
+	<SubTexture name="render_ost instance 10012" x="1430" y="1286" width="697" height="625"/>
+	<SubTexture name="render_ost instance 10013" x="2139" y="1286" width="697" height="625"/>
+	<SubTexture name="render_ost instance 10014" x="2848" y="1286" width="697" height="625"/>
+	<SubTexture name="render_ost instance 10015" x="12" y="1923" width="697" height="625"/>
+</TextureAtlas>

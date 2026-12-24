@@ -1,0 +1,18 @@
+<!DOCTYPE codename-engine-character>
+<character x="50" y="335" sprite="OLB/Nugget" flipX="true" camx="-20" camy="-30" isPlayer="true" icon="nugph" color="#FFC90E" holdTime="6.1">
+	<anim name="idle" anim="!NUG_IDLE" fps="21" loop="true"/>
+	<anim name="singUP" anim="!NUG_UP0" x="-15" y="52"/>
+	<anim name="singRIGHT" anim="!NUG_RIGHT0" x="39" y="-2"/>
+	<anim name="singLEFT" anim="!NUG_LEFT0" x="56" y="-12"/>
+	<anim name="singDOWN" anim="!NUG_DOWN0" x="5" y="-70"/>
+	<anim name="singUPmiss" anim="!NUG_UPM" x="-15" y="57"/>
+	<anim name="singRIGHTmiss" anim="!NUG_RIGHTM" x="35" y="73"/>
+	<anim name="singLEFTmiss" anim="!NUG_LEFTM" x="57" y="33"/>
+	<anim name="singDOWNmiss" anim="!NUG_DOWNM" x="3" y="-26"/>
+	<anim name="what" anim="!NUG_WHAT" x="6" y="40"/>
+	<anim name="singDOWN-alt" anim="!NUGHAT_DOWN" x="78" y="-17"/>
+	<anim name="singUP-alt" anim="!NUGHAT_UP" x="10" y="89"/>
+	<anim name="singLEFT-alt" anim="!NUGHAT_LEFT" x="118" y="31"/>
+	<anim name="singRIGHT-alt" anim="!NUGHAT_RIGHT copy" x="40" y="46"/>
+	<anim name="idle-alt" anim="!NUGHAT_IDLE" x="78" y="52" loop="true"/>
+</character>

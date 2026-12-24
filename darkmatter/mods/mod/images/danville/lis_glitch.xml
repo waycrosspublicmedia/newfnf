@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="lis_glitch.png">
+	<!-- Created with Adobe Animate version 22.0.5.191 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="glitch0000" x="12" y="12" width="500" height="375"/>
+	<SubTexture name="glitch0001" x="524" y="12" width="500" height="375"/>
+	<SubTexture name="glitch0002" x="1036" y="12" width="500" height="375"/>
+	<SubTexture name="glitch0003" x="12" y="399" width="500" height="375"/>
+	<SubTexture name="glitch0004" x="524" y="399" width="500" height="375"/>
+	<SubTexture name="glitch0005" x="1036" y="399" width="500" height="375"/>
+	<SubTexture name="glitch0006" x="12" y="786" width="500" height="375"/>
+	<SubTexture name="glitch0007" x="524" y="786" width="500" height="375"/>
+	<SubTexture name="glitch0008" x="1036" y="786" width="500" height="375"/>
+	<SubTexture name="glitch0009" x="12" y="1173" width="500" height="375"/>
+	<SubTexture name="glitch0010" x="524" y="1173" width="500" height="375"/>
+	<SubTexture name="glitch0011" x="1036" y="1173" width="500" height="375"/>
+	<SubTexture name="glitch0012" x="12" y="1560" width="500" height="375"/>
+	<SubTexture name="glitch0013" x="524" y="1560" width="500" height="375"/>
+	<SubTexture name="glitch0014" x="1036" y="1560" width="500" height="375"/>
+</TextureAtlas>

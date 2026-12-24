@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="texture.png" width="1036" height="792">
+	<SubTexture name="CoolSunnyBoi" x="560" y="506" width="229" height="229" frameX="-39" frameY="-31" frameWidth="306" frameHeight="291"/>
+	<SubTexture name="Crie" x="1" y="1" width="274" height="286" frameX="-16" frameY="-2" frameWidth="306" frameHeight="291"/>
+	<SubTexture name="Ezzy" x="278" y="1" width="293" height="267" frameX="-7" frameY="-12" frameWidth="306" frameHeight="291"/>
+	<SubTexture name="Galaxy" x="1" y="559" width="229" height="232" frameX="-39" frameY="-29" frameWidth="306" frameHeight="291"/>
+	<SubTexture name="JPR" x="774" y="234" width="229" height="229" frameX="-39" frameY="-31" frameWidth="306" frameHeight="291"/>
+	<SubTexture name="Kegor" x="542" y="271" width="229" height="232" frameX="-39" frameY="-29" frameWidth="306" frameHeight="291"/>
+	<SubTexture name="Kose" x="806" y="1" width="229" height="229" frameX="-39" frameY="-31" frameWidth="306" frameHeight="291"/>
+	<SubTexture name="Kuro" x="307" y="271" width="232" height="232" frameX="-37" frameY="-29" frameWidth="306" frameHeight="291"/>
+	<SubTexture name="SimpsonsCast" x="792" y="466" width="229" height="229" frameX="-39" frameY="-31" frameWidth="306" frameHeight="291"/>
+	<SubTexture name="Vechett" x="1" y="290" width="303" height="266" frameX="-2" frameY="-12" frameWidth="306" frameHeight="291"/>
+	<SubTexture name="Vibre" x="574" y="1" width="229" height="230" frameX="-39" frameY="-44" frameWidth="306" frameHeight="291"/>
+	<SubTexture name="Xarion" x="307" y="506" width="250" height="229" frameX="-28" frameY="-31" frameWidth="306" frameHeight="291"/>
+</TextureAtlas>

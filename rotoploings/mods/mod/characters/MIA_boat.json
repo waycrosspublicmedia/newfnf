@@ -1,0 +1,66 @@
+{
+	"animations": [
+		{
+			"offsets": [1, -17],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "down"
+		},
+		{
+			"offsets": [4, 48],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "up"
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "idle",
+			"fps": 24,
+			"name": "idle",
+			"indices": []
+		},
+		{
+			"offsets": [158, -46],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "left"
+		},
+		{
+			"offsets": [19, 29],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "right"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/2boatmia",
+	"position": [-120, -40],
+	"dance_every_num_beats": 2,
+	"player_camera_position": [
+		70,
+		30
+	],
+	"healthicon": "mia",
+	"swap_sing_sides": false,
+	"vslice_sustains": true,
+	"flip_x": false,
+	"healthbar_colors": [255, 255, 255],
+	"camera_position": [80, 70],
+	"player_position": [
+		40,
+		340
+	],
+	"sing_duration": 4,
+	"scale": 0.9,
+	"_editor_isPlayer": false
+}

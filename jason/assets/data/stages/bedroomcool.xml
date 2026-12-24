@@ -1,0 +1,7 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="Stages/" name="mybedroom">
+	<sprite x="225.466490089014" sprite="backdrop2" y="148.342793792111" type="none" scale="2.57032304822868" name="bedroom"/>
+	<girlfriend/>
+	<dad/>
+	<boyfriend/>
+</stage>

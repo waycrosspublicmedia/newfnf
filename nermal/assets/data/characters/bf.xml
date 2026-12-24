@@ -1,0 +1,13 @@
+<!DOCTYPE codename-engine-character>
+<character x="-500" y="250" sprite="BOYFRIEND_nermal" flipX="true" camx="400" isPlayer="true" color="#30B0D1" applyStageMatrix="true">
+	<anim name="idle" anim="Boyfriend/Boyfriend Poses/Idle"/>
+	<anim name="singDOWN" anim="Boyfriend/Boyfriend Poses/Down" x="-12" y="23"/>
+	<anim name="singRIGHT" anim="Boyfriend/Boyfriend Poses/Right" x="-6"/>
+	<anim name="singLEFT" anim="Boyfriend/Boyfriend Poses/Left" x="-387" y="-1"/>
+	<anim name="singUP" anim="Boyfriend/Boyfriend Poses/Up" x="3" y="1"/>
+	<anim name="singDOWNmiss" anim="Boyfriend/Boyfriend Poses/MISS Down" x="-7" y="24"/>
+	<anim name="singRIGHTmiss" anim="Boyfriend/Boyfriend Poses/MISS Right" x="-5" y="-4"/>
+	<anim name="singLEFTmiss" anim="Boyfriend/Boyfriend Poses/MISS Left" x="-390" y="-1"/>
+	<anim name="singUPmiss" anim="Boyfriend/Boyfriend Poses/MISS Up" x="5" y="8"/>
+	<anim name="kick" anim="Boyfriend/Boyfriend Poses/kick" x="11" y="8" loop="true"/>
+</character>

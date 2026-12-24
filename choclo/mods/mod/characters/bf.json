@@ -1,0 +1,189 @@
+{
+	"animations": [
+		{
+			"anim": "idle",
+			"name": "BF idle dance",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-5,
+				0
+			]
+		},
+		{
+			"anim": "singLEFT",
+			"name": "BF NOTE LEFT0",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				12,
+				-6
+			]
+		},
+		{
+			"anim": "singDOWN",
+			"name": "BF NOTE DOWN0",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-10,
+				-50
+			]
+		},
+		{
+			"anim": "singUP",
+			"name": "BF NOTE UP0",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-29,
+				27
+			]
+		},
+		{
+			"anim": "singRIGHT",
+			"name": "BF NOTE RIGHT0",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-38,
+				-7
+			]
+		},
+		{
+			"anim": "singLEFTmiss",
+			"name": "BF NOTE LEFT MISS",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				12,
+				24
+			]
+		},
+		{
+			"anim": "singDOWNmiss",
+			"name": "BF NOTE DOWN MISS",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-11,
+				-19
+			]
+		},
+		{
+			"anim": "singUPmiss",
+			"name": "BF NOTE UP MISS",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-29,
+				27
+			]
+		},
+		{
+			"anim": "singRIGHTmiss",
+			"name": "BF NOTE RIGHT MISS",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-30,
+				21
+			]
+		},
+		{
+			"anim": "hey",
+			"name": "BF HEY!!",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				7,
+				4
+			]
+		},
+		{
+			"anim": "scared",
+			"name": "BF idle shaking",
+			"fps": 24,
+			"loop": true,
+			"indices": [],
+			"offsets": [
+				-4,
+				0
+			]
+		},
+		{
+			"anim": "3",
+			"name": "bf 3",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				39,
+				30
+			]
+		},
+		{
+			"anim": "2",
+			"name": "bf 2",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-7,
+				26
+			]
+		},
+		{
+			"anim": "1",
+			"name": "bf 1",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-13,
+				29
+			]
+		},
+		{
+			"anim": "go",
+			"name": "go!",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-8,
+				19
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/BoyFriend_Assetschoclo",
+	"position": [
+		0,
+		-345
+	],
+	"healthicon": "bf",
+	"flip_x": true,
+	"healthbar_colors": [
+		49,
+		176,
+		209
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 1,
+	"vocals_file": ""
+}

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="teto.png">
+<SubTexture name="idle0000" x="0" y="550" width="514" height="534" frameX="-40" frameY="-70" frameWidth="1000" frameHeight="600" />
+<SubTexture name="idle0001" x="514" y="550" width="513" height="533" frameX="-41" frameY="-71" frameWidth="1000" frameHeight="600" />
+<SubTexture name="3dir0000" x="545" y="1084" width="534" height="522" frameX="-75" frameY="-82" frameWidth="1000" frameHeight="600" />
+<SubTexture name="3dir0001" x="0" y="1084" width="545" height="527" frameX="-73" frameY="-77" frameWidth="1000" frameHeight="600" />
+<SubTexture name="0dir0000" x="823" y="0" width="439" height="539" frameX="-15" frameY="-65" frameWidth="1000" frameHeight="600" />
+<SubTexture name="0dir0001" x="1262" y="0" width="422" height="530" frameX="-24" frameY="-74" frameWidth="1000" frameHeight="600" />
+<SubTexture name="2dir0000" x="0" y="0" width="409" height="550" frameX="-73" frameY="-54" frameWidth="1000" frameHeight="600" />
+<SubTexture name="2dir0001" x="409" y="0" width="414" height="544" frameX="-65" frameY="-60" frameWidth="1000" frameHeight="600" />
+<SubTexture name="1dir0000" x="2268" y="870" width="462" height="430" frameX="-81" frameY="-174" frameWidth="1000" frameHeight="600" />
+<SubTexture name="1dir0001" x="2268" y="439" width="447" height="431" frameX="-90" frameY="-173" frameWidth="1000" frameHeight="600" />
+<SubTexture name="prepare0000" x="1684" y="0" width="584" height="517" frameX="-15" frameY="-87" frameWidth="1300" frameHeight="600" />
+<SubTexture name="prepare0001" x="1079" y="1084" width="570" height="520" frameX="-1" frameY="-84" frameWidth="1300" frameHeight="600" />
+<SubTexture name="basic0000" x="0" y="1611" width="853" height="485" frameX="-252" frameY="-119" frameWidth="1300" frameHeight="600" />
+<SubTexture name="basic0001" x="853" y="1611" width="835" height="441" frameX="-258" frameY="-163" frameWidth="1300" frameHeight="600" />
+<SubTexture name="basic0002" x="2268" y="0" width="828" height="439" frameX="-261" frameY="-165" frameWidth="1300" frameHeight="600" />
+<SubTexture name="hurt0000" x="1684" y="1010" width="430" height="489" frameX="-122" frameY="-115" frameWidth="1300" frameHeight="600" />
+<SubTexture name="hurt0001" x="1684" y="517" width="416" height="493" frameX="-106" frameY="-111" frameWidth="1300" frameHeight="600" />
+</TextureAtlas>

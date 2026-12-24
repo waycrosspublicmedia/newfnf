@@ -1,0 +1,34 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [531, -62],
+			"anim": "idle",
+			"fps": 2,
+			"name": "ethan",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/ethansprunki",
+	"position": [530, -130],
+	"dance_every_num_beats": 2,
+	"player_camera_position": [
+		70,
+		30
+	],
+	"healthicon": "label",
+	"swap_sing_sides": false,
+	"vslice_sustains": true,
+	"flip_x": false,
+	"healthbar_colors": [193, 103, 95],
+	"camera_position": [-620, 90],
+	"player_position": [
+		40,
+		340
+	],
+	"sing_duration": 4,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

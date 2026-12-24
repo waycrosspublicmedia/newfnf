@@ -1,0 +1,14 @@
+{
+	"params": [
+		{
+			"name": "On",
+			"type": "Bool",
+			"defaultValue": 1
+		},
+		{
+			"name": "Minimize Other\nWindows",
+			"type": "Bool",
+			"defaultValue": 0
+		}
+	]
+}

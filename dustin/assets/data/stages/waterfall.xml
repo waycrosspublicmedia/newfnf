@@ -1,0 +1,23 @@
+<!DOCTYPE codename-engine-stage>
+<stage healthBarSkin="waterfall" folder="stages/waterfall/" timeBarSkin="waterfall" noteSkin="cornered" zoom="0.6" name="waterfall">
+	<sprite scrolly="0.9" x="-756" sprite="rest_of_the_bg_2" y="-157" scrollx="0.7" name="bg"/>
+	<sprite scrolly="0.9" x="-756" sprite="rest_of_the_bg_2_END" y="-157" alpha="0" scrollx="0.7" name="bg_end"/>
+	<sprite scrolly="0.95" x="-805" sprite="rest_of_the_bg_1" y="-308" type="none" scrollx="0.7" name="bg_front"/>
+	<sprite scrolly="0.98" x="-950" sprite="walls_part_1" y="-16" scrollx="0.9" name="wall_left"/>
+	<sprite scrolly="0.98" x="1252" sprite="walls_part_2" y="-16" scrollx="0.9" name="wall_right"/>
+	<sprite x="-995.423824386614" sprite="Bridge_part" y="702.066823925886" name="bridge"/>
+	<sprite x="250" sprite="cracks" y="910" name="cracks"/>
+	<girlfriend x="286" scroll="1" y="349"/>
+	<sprite x="210" sprite="BlueBones" y="440" name="bones"/>
+	<dad x="-579" y="260"/>
+	<boyfriend x="1176" y="235"/>
+	<sprite x="1626" sprite="attackbutton" y="700" alpha="0" scale="1.2" name="ATTACK"/>
+	<sprite x="-1050" sprite="glow_shards_purple" y="-52" name="shards"/>
+	<sprite x="-700" sprite="ilumination_end" alpha="0" scale="1.4" name="ilumination_end"/>
+	<sprite scrolly="1.2" x="230" sprite="undyneimpact1" y="250" alpha="0" scale="1.5" name="BLASTER_IMPACT1"/>
+	<sprite scrolly="1.2" x="200" sprite="undyneimpact2" y="230" alpha="0" scale="1.5" name="BLASTER_IMPACT2"/>
+	<sprite scrolly="1.2" x="200" sprite="undyneimpact3" y="230" alpha="0" scale="1.5" name="BLASTER_IMPACT3"/>
+	<sprite scrolly="1.2" x="220" sprite="impact1" y="250" alpha="0" scale="1.7" name="BLASTER_IMPACT4"/>
+	<sprite scrolly="1.2" x="220" sprite="impact2" y="250" alpha="0" scale="1.7" name="BLASTER_IMPACT5"/>
+	<sprite scrolly="1.2" x="220" sprite="impact3" y="250" alpha="0" scale="1.7" name="BLASTER_IMPACT6"/>
+</stage>

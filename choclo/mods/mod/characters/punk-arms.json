@@ -1,0 +1,79 @@
+{
+	"animations": [
+		{
+			"anim": "idle",
+			"name": "punk idle 2",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singLEFT",
+			"name": "punk left 2",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				40,
+				0
+			]
+		},
+		{
+			"anim": "singDOWN",
+			"name": "punk down 2",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-4,
+				-14
+			]
+		},
+		{
+			"anim": "singUP",
+			"name": "punk up 2",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				41
+			]
+		},
+		{
+			"anim": "singRIGHT",
+			"name": "punk right 2",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-59,
+				6
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/punk",
+	"position": [
+		0,
+		-296
+	],
+	"healthicon": "punk",
+	"flip_x": true,
+	"healthbar_colors": [
+		60,
+		60,
+		80
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 1,
+	"vocals_file": ""
+}

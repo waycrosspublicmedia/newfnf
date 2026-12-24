@@ -1,0 +1,45 @@
+{
+	"directory": "",
+	"defaultZoom": 0.4,
+	"isPixelStage": false,
+	"stageUI": "normal",
+	"boyfriend": [
+		1350,
+		800
+	],
+	"girlfriend": [
+		300,
+		100
+	],
+	"opponent": [
+		-350,
+		850
+	],
+	"hide_girlfriend": true,
+	"camera_boyfriend": [
+		0,
+		0
+	],
+	"camera_opponent": [
+		-50,
+		0
+	],
+	"camera_girlfriend": [
+		0,
+		0
+	],
+	"camera_speed": 1,
+	"preload": [
+		"backgrounds/amigo",
+		"dialogue/boxes/speech_bubble_talking",
+		"dialogue/portraits",
+		"UI/default/base/alphabet",
+		"images/ready",
+		"images/set",
+		"images/go",
+		"UI/forever/base",
+		"UI/default/base/noteSplashes",
+		"UI/default/base/judgements",
+		"UI/default/base/combo"
+	]
+}

@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="SOUNDTRAY.png">
+	<!-- Created with Adobe Animate version 24.0.0.305 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="soundtray0010" x="3" y="3" width="291" height="140"/>
+	<SubTexture name="soundtray0009" x="298" y="3" width="291" height="140"/>
+	<SubTexture name="soundtray0008" x="3" y="147" width="291" height="140"/>
+	<SubTexture name="soundtray0007" x="298" y="147" width="291" height="140"/>
+	<SubTexture name="soundtray0006" x="3" y="291" width="291" height="140"/>
+	<SubTexture name="soundtray0005" x="298" y="291" width="291" height="140"/>
+	<SubTexture name="soundtray0004" x="3" y="435" width="291" height="140"/>
+	<SubTexture name="soundtray0003" x="298" y="435" width="291" height="140"/>
+	<SubTexture name="soundtray0002" x="3" y="579" width="291" height="140"/>
+	<SubTexture name="soundtray0001" x="298" y="579" width="291" height="140"/>
+	<SubTexture name="soundtray0000" x="3" y="723" width="291" height="140"/>
+</TextureAtlas>

@@ -1,0 +1,140 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-45,
+				-28
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "idle"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				203,
+				-12
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-26,
+				-5
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				121,
+				209
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-92,
+				-49
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "right",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-126,
+				-23
+			],
+			"anim": "espalda",
+			"fps": 24,
+			"name": "espaldas",
+			"indices": [
+				0,
+				1
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-124,
+				-23
+			],
+			"anim": "anim",
+			"fps": 24,
+			"name": "espaldas",
+			"indices": [
+				25,
+				26,
+				27,
+				28,
+				29,
+				30,
+				31,
+				32,
+				33,
+				34,
+				35,
+				36,
+				37,
+				38,
+				39,
+				40,
+				41,
+				42,
+				43,
+				44,
+				45,
+				46,
+				47
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				274,
+				104
+			],
+			"anim": "risa",
+			"fps": 24,
+			"name": "risa ( con efectos )",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/Drowning_gumball",
+	"position": [
+		150,
+		310
+	],
+	"healthicon": "gumball",
+	"flip_x": false,
+	"healthbar_colors": [
+		60,
+		120,
+		175
+	],
+	"camera_position": [
+		-310,
+		-170
+	],
+	"sing_duration": 6.1,
+	"scale": 1.85,
+	"_editor_isPlayer": false
+}

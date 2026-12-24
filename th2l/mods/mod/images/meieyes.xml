@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="meieyes.png">
+<SubTexture name="idle0000" x="173" y="140" width="204" height="117" frameX="-179" frameY="-267" frameWidth="1450" frameHeight="780" />
+<SubTexture name="idle0001" x="171" y="262" width="204" height="96" frameX="-183" frameY="-287" frameWidth="1450" frameHeight="780" />
+<SubTexture name="idle0002" x="0" y="0" width="200" height="140" frameX="-183" frameY="-246" frameWidth="1450" frameHeight="780" />
+<SubTexture name="idle0003" x="200" y="0" width="201" height="139" frameX="-183" frameY="-248" frameWidth="1450" frameHeight="780" />
+<SubTexture name="bad0000" x="0" y="262" width="171" height="100" frameX="-210" frameY="-283" frameWidth="1450" frameHeight="780" />
+<SubTexture name="bad0001" x="0" y="140" width="173" height="122" frameX="-206" frameY="-261" frameWidth="1450" frameHeight="780" />
+</TextureAtlas>

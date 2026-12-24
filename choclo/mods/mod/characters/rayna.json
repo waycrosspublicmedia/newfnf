@@ -1,0 +1,79 @@
+{
+	"animations": [
+		{
+			"anim": "idle",
+			"name": "rayna_IDLE",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singLEFT",
+			"name": "rayna_LEFT",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				39,
+				12
+			]
+		},
+		{
+			"anim": "singDOWN",
+			"name": "rayna_DOWN",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-1,
+				-22
+			]
+		},
+		{
+			"anim": "singUP",
+			"name": "rayna_UP",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				3,
+				39
+			]
+		},
+		{
+			"anim": "singRIGHT",
+			"name": "rayna_RIGHT",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-13,
+				29
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Rayna",
+	"position": [
+		0,
+		-727
+	],
+	"healthicon": "face",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		160,
+		180
+	],
+	"camera_position": [
+		-150,
+		-120
+	],
+	"sing_duration": 4,
+	"scale": 1,
+	"vocals_file": ""
+}

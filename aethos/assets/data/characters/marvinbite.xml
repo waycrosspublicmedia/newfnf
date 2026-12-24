@@ -1,0 +1,4 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="aethos/phase2/marvinbite" x="-60" y="30" scale="1.1" flipX="true" camy="450" isPlayer="true" icon="marvinp2" color="#974142">
+	<anim name="bite" anim="marvinbite/bite" x="205.8" y="-77.32"/>
+</character>

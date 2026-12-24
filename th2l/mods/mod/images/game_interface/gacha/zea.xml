@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="zea.png">
+<SubTexture name="idle0000" x="95" y="0" width="100" height="97" frameX="-13" frameY="-26" frameWidth="130" frameHeight="130" />
+<SubTexture name="idle0001" x="0" y="98" width="100" height="97" frameX="-13" frameY="-26" frameWidth="130" frameHeight="130" />
+<SubTexture name="sleep0000" x="102" y="195" width="99" height="89" frameX="-14" frameY="-33" frameWidth="130" frameHeight="130" />
+<SubTexture name="sleep0001" x="291" y="0" width="104" height="88" frameX="-11" frameY="-36" frameWidth="130" frameHeight="130" />
+<SubTexture name="sleep0002" x="0" y="195" width="102" height="91" frameX="-12" frameY="-32" frameWidth="130" frameHeight="130" />
+<SubTexture name="sleep0003" x="195" y="0" width="96" height="92" frameX="-15" frameY="-31" frameWidth="130" frameHeight="130" />
+<SubTexture name="anim0000" x="0" y="0" width="95" height="98" frameX="-24" frameY="-24" frameWidth="130" frameHeight="130" />
+</TextureAtlas>

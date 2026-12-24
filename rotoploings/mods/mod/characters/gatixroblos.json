@@ -1,0 +1,66 @@
+{
+	"animations": [
+		{
+			"offsets": [37, -63],
+			"indices": [],
+			"fps": 12,
+			"anim": "idle",
+			"loop": false,
+			"name": "gatixidle"
+		},
+		{
+			"offsets": [-4, -66],
+			"indices": [2, 3],
+			"fps": 12,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "gatixright"
+		},
+		{
+			"offsets": [37, -70],
+			"indices": [0, 1],
+			"fps": 12,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "gatixright"
+		},
+		{
+			"offsets": [41, -60],
+			"indices": [],
+			"fps": 12,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "gatixleft"
+		},
+		{
+			"offsets": [42, -62],
+			"indices": [],
+			"fps": 12,
+			"anim": "singUP",
+			"loop": false,
+			"name": "gatixup"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/gatixroblox",
+	"position": [-100, -10],
+	"dance_every_num_beats": 2,
+	"player_camera_position": [
+		70,
+		30
+	],
+	"healthicon": "gatix2",
+	"swap_sing_sides": false,
+	"vslice_sustains": true,
+	"flip_x": true,
+	"healthbar_colors": [250, 227, 127],
+	"camera_position": [160, 60],
+	"player_position": [
+		40,
+		340
+	],
+	"sing_duration": 4,
+	"scale": 1,
+	"_editor_isPlayer": true
+}

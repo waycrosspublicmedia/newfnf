@@ -1,0 +1,168 @@
+{
+	"image": "choclo-choclo",
+	"dialogue_pos": "left",
+	"no_antialiasing": false,
+	"animations": [
+		{
+			"anim": "surprised",
+			"loop_name": "Surprised",
+			"loop_offsets": [
+				0,
+				0
+			],
+			"idle_name": "Surprised",
+			"idle_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "bruh",
+			"loop_name": "Bruh",
+			"loop_offsets": [
+				0,
+				0
+			],
+			"idle_name": "Bruh",
+			"idle_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "hehe",
+			"loop_name": "Hehe",
+			"loop_offsets": [
+				0,
+				0
+			],
+			"idle_name": "Hehe",
+			"idle_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "thinking",
+			"loop_name": "Thinking",
+			"loop_offsets": [
+				0,
+				0
+			],
+			"idle_name": "Thinking",
+			"idle_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "tripple point",
+			"loop_name": "Tripple Point",
+			"loop_offsets": [
+				0,
+				0
+			],
+			"idle_name": "Tripple Point",
+			"idle_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "blink",
+			"loop_name": "Blink",
+			"loop_offsets": [
+				0,
+				0
+			],
+			"idle_name": "Blink",
+			"idle_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "star",
+			"loop_name": "Star",
+			"loop_offsets": [
+				0,
+				0
+			],
+			"idle_name": "Star",
+			"idle_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "yeah",
+			"loop_name": "Yeah",
+			"loop_offsets": [
+				0,
+				0
+			],
+			"idle_name": "Yeah",
+			"idle_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "sigh",
+			"loop_name": "Sigh",
+			"loop_offsets": [
+				0,
+				0
+			],
+			"idle_name": "Sigh",
+			"idle_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "bleh",
+			"loop_name": "Bleh",
+			"loop_offsets": [
+				0,
+				0
+			],
+			"idle_name": "Bleh",
+			"idle_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "heart",
+			"loop_name": "Heart",
+			"loop_offsets": [
+				0,
+				0
+			],
+			"idle_name": "Heart",
+			"idle_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "narrator",
+			"loop_name": "Narrator",
+			"loop_offsets": [
+				0,
+				0
+			],
+			"idle_name": "Narrator",
+			"idle_offsets": [
+				0,
+				0
+			]
+		}
+	],
+	"position": [
+		0,
+		0
+	],
+	"scale": 1.0
+}

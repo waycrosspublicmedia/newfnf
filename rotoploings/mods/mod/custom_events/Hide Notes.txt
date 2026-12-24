@@ -1,0 +1,4 @@
+Hide or show notes/arrows for specific character
+
+Value 1: State, Target (Examples: "On, Dad" or "Off, BF" or "On, Both")
+Value 2: Duration (in seconds)

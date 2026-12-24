@@ -1,0 +1,70 @@
+import flixel.FlxG;
+import flixel.tweens.FlxEase;
+import flixel.addons.display.FlxBackdrop;
+import flixel.FlxSprite;
+import flixel.math.FlxPoint;
+import flixel.FlxObject;
+import shaders.AdjustColorShader;
+import StringTools;
+
+class UndergroundRing extends BaseStage
+{
+
+	var	characterShader:AdjustColorShader = new AdjustColorShader(-20, 15, 0, -30);
+
+	var doZooming:Bool = true;
+	var trackedCamFocus:String = "";
+
+	public function new(){
+		super();
+
+		name = "undergroundRing";
+		startingZoom = 0.9;
+
+		var wall = new FlxSprite().loadGraphic(Paths.image("beat/wall"));
+		ScriptingUtil.screenCenter(wall);
+		wall.antialiasing = true;
+		wall.scrollFactor.set(0.8, 0.8);
+		addToBackground(wall);
+
+		var ring = new FlxSprite().loadGraphic(Paths.image("beat/ring"));
+		ScriptingUtil.screenCenter(ring);
+		ring.antialiasing = true;
+		addToMiddle(ring);
+
+		dadStart.set(220, 1030);
+		bfStart.set(1020, 900);
+		gfStart.set(750, 780);
+
+		gf.scrollFactor.set(0.9, 0.9);
+
+		bfCameraOffset.set(-100, -50);
+
+		boyfriend.applyShader(characterShader.shader);
+		dad.applyShader(characterShader.shader);
+		gf.applyShader(characterShader.shader);
+
+		addEvent("undergroundRing-toggleCamZooming", toggleCamZooming);
+	}
+
+	public override function update(elapsed:Float):Void{
+		if(trackedCamFocus != playstate.camFocus && playstate.camFocus == "dad"){
+			if(doZooming){
+				playstate.camChangeZoom(startingZoom * 0.8, 1.9, FlxEase.expoOut, null);
+			}
+			trackedCamFocus = playstate.camFocus;
+		}
+		else if(trackedCamFocus != playstate.camFocus && playstate.camFocus == "bf"){
+			if(doZooming){
+				playstate.camChangeZoom(startingZoom, 1.9, FlxEase.expoOut, null);
+			}
+			trackedCamFocus = playstate.camFocus;
+		}
+		super.update(elapsed);
+	}
+
+	function toggleCamZooming(tag:String):Void{
+		doZooming = !doZooming;
+	}
+
+}

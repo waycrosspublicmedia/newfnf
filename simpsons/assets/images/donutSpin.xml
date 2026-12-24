@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="donutSpin.png">
+<SubTexture name="spin0000" x="0" y="0" width="248" height="230" frameX="0" frameY="0" frameWidth="238" frameHeight="220" />
+<SubTexture name="spin0001" x="0" y="0" width="248" height="230" frameX="0" frameY="0" frameWidth="238" frameHeight="220" />
+<SubTexture name="spin0002" x="0" y="230" width="248" height="175" frameX="0" frameY="-26" frameWidth="238" frameHeight="220" />
+<SubTexture name="spin0003" x="0" y="230" width="248" height="175" frameX="0" frameY="-26" frameWidth="238" frameHeight="220" />
+<SubTexture name="spin0004" x="0" y="405" width="248" height="110" frameX="0" frameY="-64" frameWidth="238" frameHeight="220" />
+<SubTexture name="spin0005" x="0" y="405" width="248" height="110" frameX="0" frameY="-64" frameWidth="238" frameHeight="220" />
+<SubTexture name="spin0006" x="248" y="230" width="248" height="175" frameX="0" frameY="-28" frameWidth="238" frameHeight="220" />
+<SubTexture name="spin0007" x="248" y="230" width="248" height="175" frameX="0" frameY="-28" frameWidth="238" frameHeight="220" />
+<SubTexture name="spin0008" x="248" y="0" width="248" height="230" frameX="0" frameY="0" frameWidth="238" frameHeight="220" />
+<SubTexture name="spin0009" x="248" y="0" width="248" height="230" frameX="0" frameY="0" frameWidth="238" frameHeight="220" />
+<SubTexture name="spin0010" x="496" y="0" width="248" height="175" frameX="0" frameY="-28" frameWidth="238" frameHeight="220" />
+<SubTexture name="spin0011" x="496" y="0" width="248" height="175" frameX="0" frameY="-28" frameWidth="238" frameHeight="220" />
+<SubTexture name="spin0012" x="248" y="405" width="248" height="110" frameX="0" frameY="-64" frameWidth="238" frameHeight="220" />
+<SubTexture name="spin0013" x="248" y="405" width="248" height="110" frameX="0" frameY="-64" frameWidth="238" frameHeight="220" />
+<SubTexture name="spin0014" x="496" y="175" width="248" height="175" frameX="0" frameY="-26" frameWidth="238" frameHeight="220" />
+<SubTexture name="spin0015" x="496" y="175" width="248" height="175" frameX="0" frameY="-26" frameWidth="238" frameHeight="220" />
+</TextureAtlas>

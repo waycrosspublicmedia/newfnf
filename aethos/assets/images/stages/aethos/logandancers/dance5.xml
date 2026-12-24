@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="dance5.png">
+	<!-- Created with Adobe Animate version 24.0.11.4 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="dance0000" x="0" y="0" width="241" height="254"/>
+	<SubTexture name="dance0001" x="241" y="0" width="241" height="254"/>
+	<SubTexture name="dance0002" x="482" y="0" width="241" height="254"/>
+	<SubTexture name="dance0003" x="723" y="0" width="241" height="254"/>
+	<SubTexture name="dance0004" x="0" y="254" width="241" height="254"/>
+	<SubTexture name="dance0005" x="241" y="254" width="241" height="254"/>
+	<SubTexture name="dance0006" x="482" y="254" width="241" height="254"/>
+	<SubTexture name="dance0007" x="723" y="254" width="241" height="254"/>
+</TextureAtlas>

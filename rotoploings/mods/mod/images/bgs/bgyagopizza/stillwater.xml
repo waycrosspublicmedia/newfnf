@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="stillwater.png">
+	<!-- Created with Adobe Animate version 24.0.0.305 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="stillwater0000" x="0" y="0" width="3293" height="224" frameX="0" frameY="-1" frameWidth="3293" frameHeight="225"/>
+	<SubTexture name="stillwater0001" x="0" y="0" width="3293" height="224" frameX="0" frameY="-1" frameWidth="3293" frameHeight="225"/>
+	<SubTexture name="stillwater0002" x="0" y="0" width="3293" height="224" frameX="0" frameY="-1" frameWidth="3293" frameHeight="225"/>
+	<SubTexture name="stillwater0003" x="0" y="0" width="3293" height="224" frameX="0" frameY="-1" frameWidth="3293" frameHeight="225"/>
+	<SubTexture name="stillwater0004" x="0" y="0" width="3293" height="224" frameX="0" frameY="-1" frameWidth="3293" frameHeight="225"/>
+	<SubTexture name="stillwater0005" x="0" y="0" width="3293" height="224" frameX="0" frameY="-1" frameWidth="3293" frameHeight="225"/>
+	<SubTexture name="stillwater0006" x="0" y="0" width="3293" height="224" frameX="0" frameY="-1" frameWidth="3293" frameHeight="225"/>
+	<SubTexture name="stillwater0007" x="0" y="0" width="3293" height="224" frameX="0" frameY="-1" frameWidth="3293" frameHeight="225"/>
+	<SubTexture name="stillwater0008" x="0" y="0" width="3293" height="224" frameX="0" frameY="-1" frameWidth="3293" frameHeight="225"/>
+	<SubTexture name="stillwater0009" x="0" y="0" width="3293" height="224" frameX="0" frameY="-1" frameWidth="3293" frameHeight="225"/>
+	<SubTexture name="stillwater0010" x="0" y="224" width="3293" height="225"/>
+	<SubTexture name="stillwater0011" x="0" y="224" width="3293" height="225"/>
+	<SubTexture name="stillwater0012" x="0" y="224" width="3293" height="225"/>
+	<SubTexture name="stillwater0013" x="0" y="224" width="3293" height="225"/>
+	<SubTexture name="stillwater0014" x="0" y="224" width="3293" height="225"/>
+	<SubTexture name="stillwater0015" x="0" y="224" width="3293" height="225"/>
+	<SubTexture name="stillwater0016" x="0" y="224" width="3293" height="225"/>
+	<SubTexture name="stillwater0017" x="0" y="224" width="3293" height="225"/>
+	<SubTexture name="stillwater0018" x="0" y="224" width="3293" height="225"/>
+	<SubTexture name="stillwater0019" x="0" y="224" width="3293" height="225"/>
+</TextureAtlas>

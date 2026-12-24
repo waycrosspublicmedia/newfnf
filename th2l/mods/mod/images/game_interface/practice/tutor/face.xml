@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="face.png">
+<SubTexture name="face idle0000" x="104" y="0" width="98" height="47" frameX="-26" frameY="-59" frameWidth="150" frameHeight="150" />
+<SubTexture name="face idle0001" x="104" y="47" width="96" height="45" frameX="-27" frameY="-61" frameWidth="150" frameHeight="150" />
+<SubTexture name="face talk0000" x="104" y="47" width="96" height="45" frameX="-27" frameY="-61" frameWidth="150" frameHeight="150" />
+<SubTexture name="face talk0001" x="0" y="53" width="102" height="51" frameX="-24" frameY="-60" frameWidth="150" frameHeight="150" />
+<SubTexture name="face talk0002" x="0" y="0" width="104" height="53" frameX="-23" frameY="-60" frameWidth="150" frameHeight="150" />
+<SubTexture name="face talk0003" x="0" y="53" width="102" height="51" frameX="-24" frameY="-60" frameWidth="150" frameHeight="150" />
+</TextureAtlas>

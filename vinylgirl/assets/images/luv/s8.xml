@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="s8LUVU.png">
+	<!-- Created with Adobe Animate version 22.0.0.93 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Idle instance 10000" x="1" y="1" width="378" height="833"/>
+	<SubTexture name="Sing Down instance 10000" x="381" y="1" width="378" height="833"/>
+	<SubTexture name="Sing Down instance 10001" x="381" y="1" width="378" height="833"/>
+	<SubTexture name="Sing Down instance 10002" x="761" y="1" width="378" height="833"/>
+	<SubTexture name="Sing Left instance 10000" x="1141" y="1" width="378" height="833"/>
+	<SubTexture name="Sing Left instance 10001" x="1141" y="1" width="378" height="833"/>
+	<SubTexture name="Sing Left instance 10002" x="1521" y="1" width="378" height="833"/>
+	<SubTexture name="Sing Right instance 10000" x="1" y="836" width="378" height="833"/>
+	<SubTexture name="Sing Right instance 10001" x="1" y="836" width="378" height="833"/>
+	<SubTexture name="Sing Right instance 10002" x="381" y="836" width="378" height="833"/>
+	<SubTexture name="Sing Up instance 10000" x="761" y="836" width="378" height="833"/>
+	<SubTexture name="Sing Up instance 10001" x="761" y="836" width="378" height="833"/>
+	<SubTexture name="Sing Up instance 10002" x="1141" y="836" width="378" height="833"/>
+</TextureAtlas>

@@ -1,0 +1,23 @@
+sep=;
+ID;EN;ES;RU
+lessons;Lessons;Lecciones;
+lesson0;The Basics;Lo Esencial;
+lesson1;Defense;Defensa;
+lesson2;Cancel;Cancelar;
+lesson3;Switch-Block;Bloqueo Alterno;
+lesson4;Passive Skill;Habilidad Pasiva;
+lesson5;Rewards;Recompensas;
+lesson6;Miku Hatsune;Miku Hatsune;
+lesson7;Mei Marley;Mei Marley;
+desc-lesson0;TH2L is based on the interdependence of two characters: a singer and a fighter. The singer acts as a fragile healer, unable to fight, but able to heal the fighter by singing. Conversely, the fighter cannot heal himself but is much more resilient.;TH2L se basa en la dependencia de 2 personajes, un cantante y un luchador. El cantante actua como un curador frágil incapaz de pelear, pero si capaz de sanar al luchador al cantar. Por otro lado el luchador no puede sanarse por su cuenta, pero es mucho más resistente.;
+desc-lesson1;Blocking is essential when fighting enemies. By blocking, you reduce the damage you receive, and if you block accurately, the damage reduction will be even greater!;La técnica del bloqueo es esencial al pelear contra los enemigos. Al bloquear, reduces el daño recibido, y si bloqueas de manera precisa, la reducción de daño será aún mayor!;
+desc-lesson2;Seiko has three attacks: basic, secondary, and special. Performing a basic attack and a secondary attack charges her special attack. If used when an enemy is about to hit, the special attack will cancel the enemy's attack.;Seiko tiene 3 ataques: el básico, el secundario y el especial. Al realizar un ataque básico y uno secundario, cargará su ataque especial. Si se usa cuando un enemigo esta a punto de golpear, el ataque especial anulará el golpe enemigo.;
+desc-lesson3;There's another way to avoid attacks called "Alternate Block." To use it, you must precisely press the switch button when you're about to be hit to cancel it. You can't use it indefinitely, as it recharges over time.;Existe otra forma de evitar los ataques llamada “Bloqueo Alterno”. Para usarlo, debes presionar el botón de cambio de forma precisa cuando estes a punto de recibir un golpe y así anularlo. No podrás usarlo de manera ilimitada, ya que se recarga con el tiempo.;
+desc-lesson4;Each fighter has a passive ability. For example, Seiko's activates when she has low health or performs an alternate block, and it increases her damage.;Cada luchador tiene una habilidad pasiva. Por ejemplo, la de Seiko se activa al tener poca vida o realizar un bloqueo alterno, y esta aumenta su daño.;
+desc-lesson5;To progress in TH2L, you'll need discs, coins, and keys, which you earn by playing. Additionally, completing a song will award you a rank based on your performance, and you'll need a minimum rank to advance to the next song.;Para progresar en TH2L, necesitarás de discos, monedas y llaves, los cuales se obtienen al jugar. Por otro lado, al completar una canción, obtendrás un rango dependiendo de tu desempeño, y necesitarás un rango mínimo para continuar a la siguiente canción.;
+desc-lesson6;Miku's attack consists of a basic attack, a secondary attack, and a star special to cancel enemy attacks. However, when using the basic attack with the special charged, she will perform a basic special attack. Furthermore, her passive ability multiplies her damage after hitting several consecutive notes.;Miku consta de un ataque básico, uno secundario y el especial de estrellas para cancelar ataques enemigos, sin embargo, al usar el ataque básico con el especial cargado, realizará un ataque especial básico. Por otra parte, Su pasiva multiplica su daño tras tocar varias notas consecutivas.;
+desc-lesson7;When using her secondary attack, Mei will throw a ball which she must hit in mid-air. Furthermore, if she hits the ball just as the enemy attacks, she will deflect the attack. Instead of a special attack, Mei has three attack modes, and her passive ability will heal her after performing five consecutive deflections.;Al usar su ataque secundario, Mei lanzará una pelota la cual debe golpear en el aire. Además, si golpea la pelota justo cuando el enemigo ataca, desviará el ataque. En lugar de un ataque especial Mei tiene tres modos de ataque y su pasiva la sanará tras realizar 5 desvios consecutivos.;
+enter;Just Enter;Solo Entrar;
+readed;Check Off;Marcar;
+practice;Practice;Practicar;
+exclusive;This class is exclusive to;Esta clase es exclusiva de;

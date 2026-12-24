@@ -1,0 +1,17 @@
+{
+	"customValues": {
+		"musician": "Kuro, Mista Finnsta, SrDoret"
+	},
+	"color": "#9271FD",
+	"opponentModeAllowed": false,
+	"icon": "face",
+	"difficulties": [
+		"hard"
+	],
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "Headless",
+	"beatsPerMeasure": 4,
+	"needsVoices": true,
+	"bpm": 120
+}

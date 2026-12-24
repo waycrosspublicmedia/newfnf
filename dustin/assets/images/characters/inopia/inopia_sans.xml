@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Tex-Packer-EX v0.7.1 https://kitzsh.github.io/tex-packer-ex
+-->
+<TextureAtlas imagePath="inopia_sans.png" width="8028" height="3678">
+  <SubTexture name="sans_down0000.png" x="5" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_down0001.png" x="5" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_down0002.png" x="5" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_down0003.png" x="5" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_down0004.png" x="5" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_down0005.png" x="5" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_down0006.png" x="5" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_down0007.png" x="5" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_down0008.png" x="5" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_down0009.png" x="5" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_down0010.png" x="5" y="2498"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_down0011.png" x="5" y="2498"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_down0012.png" x="5" y="2498"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_down0013.png" x="5" y="2498"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_down0014.png" x="5" y="2498"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_down0015.png" x="5" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_down0016.png" x="5" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_down0017.png" x="5" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_down0018.png" x="5" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_down0019.png" x="5" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_down0020.png" x="5" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_down0021.png" x="5" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_down0022.png" x="5" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_down0023.png" x="5" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_down0024.png" x="5" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_down0025.png" x="5" y="2498"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_down0026.png" x="5" y="2498"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_down0027.png" x="5" y="2498"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_down0028.png" x="5" y="2498"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_down0029.png" x="5" y="2498"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0000.png" x="677" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0001.png" x="677" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0002.png" x="677" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0003.png" x="677" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0004.png" x="677" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0005.png" x="677" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0006.png" x="677" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0007.png" x="677" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0008.png" x="677" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0009.png" x="677" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0010.png" x="677" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0011.png" x="677" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0012.png" x="677" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0013.png" x="677" y="2498"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0014.png" x="677" y="2498"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0015.png" x="1349" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0016.png" x="1349" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0017.png" x="1349" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0018.png" x="1349" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0019.png" x="1349" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0020.png" x="1349" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0021.png" x="1349" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0022.png" x="1349" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0023.png" x="1349" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0024.png" x="1349" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0025.png" x="1349" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0026.png" x="1349" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0027.png" x="1349" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0028.png" x="1349" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0029.png" x="1349" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0030.png" x="1349" y="2498"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0031.png" x="1349" y="2498"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0032.png" x="2021" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0033.png" x="2021" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0034.png" x="2021" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0035.png" x="677" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0036.png" x="677" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0037.png" x="677" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0038.png" x="677" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0039.png" x="677" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0040.png" x="677" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0041.png" x="677" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0042.png" x="677" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0043.png" x="677" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_idle0044.png" x="677" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_left0000.png" x="2021" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_left0001.png" x="2021" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_left0002.png" x="2021" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_left0003.png" x="2021" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_left0004.png" x="2021" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_left0005.png" x="2021" y="2498"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_left0006.png" x="2021" y="2498"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_left0007.png" x="2021" y="2498"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_left0008.png" x="2021" y="2498"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_left0009.png" x="2021" y="2498"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_left0010.png" x="2693" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_left0011.png" x="2693" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_left0012.png" x="2693" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_left0013.png" x="2693" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_left0014.png" x="2693" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_left0015.png" x="2693" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_left0016.png" x="2693" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_left0017.png" x="2693" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_left0018.png" x="2693" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_left0019.png" x="2693" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_left0020.png" x="2693" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_left0021.png" x="2693" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_left0022.png" x="2693" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_left0023.png" x="2693" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_left0024.png" x="2693" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_left0025.png" x="2693" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_left0026.png" x="2693" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_left0027.png" x="2693" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_left0028.png" x="2693" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_left0029.png" x="2693" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_right0000.png" x="2693" y="2498"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_right0001.png" x="2693" y="2498"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_right0002.png" x="3365" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_right0003.png" x="3365" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_right0004.png" x="3365" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_right0005.png" x="3365" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_right0006.png" x="3365" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_right0007.png" x="3365" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_right0008.png" x="3365" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_right0009.png" x="3365" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_right0010.png" x="3365" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_right0011.png" x="3365" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_right0012.png" x="3365" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_right0013.png" x="3365" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_right0014.png" x="3365" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_right0015.png" x="3365" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_right0016.png" x="3365" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_right0017.png" x="3365" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_right0018.png" x="3365" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_right0019.png" x="3365" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_right0020.png" x="3365" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_right0021.png" x="3365" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_right0022.png" x="3365" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_right0023.png" x="3365" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_right0024.png" x="3365" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_right0025.png" x="3365" y="2498"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_right0026.png" x="3365" y="2498"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_right0027.png" x="3365" y="2498"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_right0028.png" x="3365" y="2498"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_right0029.png" x="3365" y="2498"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_sleep0000.png" x="4037" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_sleep0001.png" x="4037" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_sleep0002.png" x="4037" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_sleep0003.png" x="4037" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_sleep0004.png" x="4037" y="5"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_sleep0005.png" x="4037" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_sleep0006.png" x="4037" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_sleep0007.png" x="4037" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_sleep0008.png" x="4037" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_sleep0009.png" x="4037" y="836"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_sleep0010.png" x="4037" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_sleep0011.png" x="4037" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_sleep0012.png" x="4037" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_sleep0013.png" x="4037" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_sleep0014.png" x="4037" y="1667"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_up0000.png" x="4037" y="2498"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_up0001.png" x="4037" y="2498"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_up0002.png" x="4709" y="5" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_up0003.png" x="4709" y="5" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_up0004.png" x="4709" y="5" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_up0005.png" x="5540" y="5" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_up0006.png" x="5540" y="5" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_up0007.png" x="5540" y="5" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_up0008.png" x="5540" y="5" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_up0009.png" x="5540" y="5" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_up0010.png" x="6371" y="5" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_up0011.png" x="6371" y="5" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_up0012.png" x="6371" y="5" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_up0013.png" x="6371" y="5" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_up0014.png" x="6371" y="5" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_up0015.png" x="7202" y="5" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_up0016.png" x="7202" y="5" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_up0017.png" x="7202" y="5" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_up0018.png" x="7202" y="5" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_up0019.png" x="7202" y="5" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_up0020.png" x="4709" y="677"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_up0021.png" x="4709" y="677"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_up0022.png" x="4709" y="677"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_up0023.png" x="4709" y="677"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_up0024.png" x="4709" y="677"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_up0025.png" x="4709" y="1508"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_up0026.png" x="4709" y="1508"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_up0027.png" x="4709" y="1508"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_up0028.png" x="4709" y="1508"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_up0029.png" x="4709" y="1508"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0000.png" x="4709" y="2339"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0001.png" x="4709" y="2339"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0002.png" x="5381" y="677" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0003.png" x="5381" y="677" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0004.png" x="6212" y="677" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0005.png" x="7043" y="677" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0006.png" x="7043" y="677" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0007.png" x="7043" y="677" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0008.png" x="7043" y="677" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0009.png" x="7043" y="677" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0010.png" x="5381" y="1349"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0011.png" x="5381" y="1349"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0012.png" x="5381" y="1349"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0013.png" x="5381" y="1349"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0014.png" x="5381" y="1349"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0015.png" x="6212" y="677" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0016.png" x="6212" y="677" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0017.png" x="6212" y="677" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0018.png" x="6212" y="677" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0019.png" x="6212" y="677" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0020.png" x="5381" y="2180"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0021.png" x="5381" y="2180"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0022.png" x="5381" y="2180"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0023.png" x="5381" y="2180"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0024.png" x="5381" y="2180"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0025.png" x="5381" y="3011" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0026.png" x="5381" y="3011" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0027.png" x="5381" y="3011" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0028.png" x="5381" y="3011" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0029.png" x="5381" y="3011" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0030.png" x="6212" y="677" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0031.png" x="6212" y="677" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0032.png" x="6212" y="677" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0033.png" x="6212" y="677" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0034.png" x="6212" y="677" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0035.png" x="5381" y="2180"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0036.png" x="5381" y="2180"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0037.png" x="5381" y="2180"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0038.png" x="5381" y="2180"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0039.png" x="5381" y="2180"  width="662" height="821" frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0040.png" x="5381" y="3011" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0041.png" x="5381" y="3011" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0042.png" x="5381" y="3011" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0043.png" x="5381" y="3011" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+  <SubTexture name="sans_wakeup0044.png" x="5381" y="3011" width="821" height="662" rotated="true"  frameX="-0" frameY="-0" frameWidth="662" frameHeight="821"/>
+</TextureAtlas>

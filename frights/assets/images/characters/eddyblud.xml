@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="eddyblud.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="eddyDOWN0000" x="0" y="0" width="364" height="518" frameX="0" frameY="-34" frameWidth="371" frameHeight="557"/>
+	<SubTexture name="eddyDOWN0001" x="0" y="0" width="364" height="518" frameX="0" frameY="-34" frameWidth="371" frameHeight="557"/>
+	<SubTexture name="eddyDOWN0002" x="364" y="0" width="347" height="557" frameX="-23" frameY="0" frameWidth="371" frameHeight="557"/>
+	<SubTexture name="eddyDOWN0003" x="364" y="0" width="347" height="557" frameX="-23" frameY="0" frameWidth="371" frameHeight="557"/>
+	<SubTexture name="eddyDOWN0004" x="711" y="0" width="351" height="534" frameX="-20" frameY="-4" frameWidth="371" frameHeight="557"/>
+	<SubTexture name="eddyDOWN0005" x="711" y="0" width="351" height="534" frameX="-20" frameY="-4" frameWidth="371" frameHeight="557"/>
+	<SubTexture name="eddyDOWN0006" x="1062" y="0" width="351" height="537" frameX="-20" frameY="-4" frameWidth="371" frameHeight="557"/>
+	<SubTexture name="eddyDOWN0007" x="1062" y="0" width="351" height="537" frameX="-20" frameY="-4" frameWidth="371" frameHeight="557"/>
+	<SubTexture name="eddyDOWN0008" x="1062" y="0" width="351" height="537" frameX="-20" frameY="-4" frameWidth="371" frameHeight="557"/>
+	<SubTexture name="eddyDOWN0009" x="1062" y="0" width="351" height="537" frameX="-20" frameY="-4" frameWidth="371" frameHeight="557"/>
+	<SubTexture name="eddyDOWN0010" x="1062" y="0" width="351" height="537" frameX="-20" frameY="-4" frameWidth="371" frameHeight="557"/>
+	<SubTexture name="eddyDOWN0011" x="1062" y="0" width="351" height="537" frameX="-20" frameY="-4" frameWidth="371" frameHeight="557"/>
+	<SubTexture name="eddyDOWN0012" x="1062" y="0" width="351" height="537" frameX="-20" frameY="-4" frameWidth="371" frameHeight="557"/>
+	<SubTexture name="eddyDOWN0013" x="1062" y="0" width="351" height="537" frameX="-20" frameY="-4" frameWidth="371" frameHeight="557"/>
+	<SubTexture name="eddyDOWN0014" x="1062" y="0" width="351" height="537" frameX="-20" frameY="-4" frameWidth="371" frameHeight="557"/>
+	<SubTexture name="eddyIDLE0000" x="1413" y="0" width="342" height="586"/>
+	<SubTexture name="eddyIDLE0001" x="1413" y="0" width="342" height="586"/>
+	<SubTexture name="eddyIDLE0002" x="1413" y="0" width="342" height="586"/>
+	<SubTexture name="eddyIDLE0003" x="1413" y="0" width="342" height="586"/>
+	<SubTexture name="eddyIDLE0004" x="1413" y="0" width="342" height="586"/>
+	<SubTexture name="eddyIDLE0005" x="1413" y="0" width="342" height="586"/>
+	<SubTexture name="eddyIDLE0006" x="1413" y="0" width="342" height="586"/>
+	<SubTexture name="eddyIDLE0007" x="1413" y="0" width="342" height="586"/>
+	<SubTexture name="eddyIDLE0008" x="1413" y="0" width="342" height="586"/>
+	<SubTexture name="eddyIDLE0009" x="1413" y="0" width="342" height="586"/>
+	<SubTexture name="eddyLEFT0000" x="1755" y="0" width="304" height="589" frameX="0" frameY="-6" frameWidth="344" frameHeight="604"/>
+	<SubTexture name="eddyLEFT0001" x="1755" y="0" width="304" height="589" frameX="0" frameY="-6" frameWidth="344" frameHeight="604"/>
+	<SubTexture name="eddyLEFT0002" x="0" y="589" width="322" height="594" frameX="-22" frameY="-1" frameWidth="344" frameHeight="604"/>
+	<SubTexture name="eddyLEFT0003" x="0" y="589" width="322" height="594" frameX="-22" frameY="-1" frameWidth="344" frameHeight="604"/>
+	<SubTexture name="eddyLEFT0004" x="322" y="589" width="319" height="604" frameX="-22" frameY="0" frameWidth="344" frameHeight="604"/>
+	<SubTexture name="eddyLEFT0005" x="322" y="589" width="319" height="604" frameX="-22" frameY="0" frameWidth="344" frameHeight="604"/>
+	<SubTexture name="eddyLEFT0006" x="641" y="589" width="319" height="600" frameX="-22" frameY="0" frameWidth="344" frameHeight="604"/>
+	<SubTexture name="eddyLEFT0007" x="641" y="589" width="319" height="600" frameX="-22" frameY="0" frameWidth="344" frameHeight="604"/>
+	<SubTexture name="eddyLEFT0008" x="960" y="589" width="319" height="600" frameX="-22" frameY="0" frameWidth="344" frameHeight="604"/>
+	<SubTexture name="eddyLEFT0009" x="960" y="589" width="319" height="600" frameX="-22" frameY="0" frameWidth="344" frameHeight="604"/>
+	<SubTexture name="eddyLEFT0010" x="960" y="589" width="319" height="600" frameX="-22" frameY="0" frameWidth="344" frameHeight="604"/>
+	<SubTexture name="eddyLEFT0011" x="960" y="589" width="319" height="600" frameX="-22" frameY="0" frameWidth="344" frameHeight="604"/>
+	<SubTexture name="eddyLEFT0012" x="960" y="589" width="319" height="600" frameX="-22" frameY="0" frameWidth="344" frameHeight="604"/>
+	<SubTexture name="eddyLEFT0013" x="960" y="589" width="319" height="600" frameX="-22" frameY="0" frameWidth="344" frameHeight="604"/>
+	<SubTexture name="eddyLEFT0014" x="960" y="589" width="319" height="600" frameX="-22" frameY="0" frameWidth="344" frameHeight="604"/>
+	<SubTexture name="eddyRIGHT0000" x="1279" y="589" width="352" height="631" frameX="-51" frameY="0" frameWidth="403" frameHeight="631"/>
+	<SubTexture name="eddyRIGHT0001" x="1279" y="589" width="352" height="631" frameX="-51" frameY="0" frameWidth="403" frameHeight="631"/>
+	<SubTexture name="eddyRIGHT0002" x="1631" y="589" width="353" height="607" frameX="0" frameY="-6" frameWidth="403" frameHeight="631"/>
+	<SubTexture name="eddyRIGHT0003" x="1631" y="589" width="353" height="607" frameX="0" frameY="-6" frameWidth="403" frameHeight="631"/>
+	<SubTexture name="eddyRIGHT0004" x="0" y="1220" width="353" height="608" frameX="-4" frameY="-5" frameWidth="403" frameHeight="631"/>
+	<SubTexture name="eddyRIGHT0005" x="0" y="1220" width="353" height="608" frameX="-4" frameY="-5" frameWidth="403" frameHeight="631"/>
+	<SubTexture name="eddyRIGHT0006" x="353" y="1220" width="353" height="610" frameX="-4" frameY="-5" frameWidth="403" frameHeight="631"/>
+	<SubTexture name="eddyRIGHT0007" x="353" y="1220" width="353" height="610" frameX="-4" frameY="-5" frameWidth="403" frameHeight="631"/>
+	<SubTexture name="eddyRIGHT0008" x="706" y="1220" width="353" height="610" frameX="-4" frameY="-5" frameWidth="403" frameHeight="631"/>
+	<SubTexture name="eddyRIGHT0009" x="706" y="1220" width="353" height="610" frameX="-4" frameY="-5" frameWidth="403" frameHeight="631"/>
+	<SubTexture name="eddyRIGHT0010" x="706" y="1220" width="353" height="610" frameX="-4" frameY="-5" frameWidth="403" frameHeight="631"/>
+	<SubTexture name="eddyRIGHT0011" x="706" y="1220" width="353" height="610" frameX="-4" frameY="-5" frameWidth="403" frameHeight="631"/>
+	<SubTexture name="eddyRIGHT0012" x="706" y="1220" width="353" height="610" frameX="-4" frameY="-5" frameWidth="403" frameHeight="631"/>
+	<SubTexture name="eddyRIGHT0013" x="706" y="1220" width="353" height="610" frameX="-4" frameY="-5" frameWidth="403" frameHeight="631"/>
+	<SubTexture name="eddyRIGHT0014" x="706" y="1220" width="353" height="610" frameX="-4" frameY="-5" frameWidth="403" frameHeight="631"/>
+	<SubTexture name="eddyUP0000" x="1059" y="1220" width="290" height="669" frameX="-10" frameY="0" frameWidth="307" frameHeight="669"/>
+	<SubTexture name="eddyUP0001" x="1059" y="1220" width="290" height="669" frameX="-10" frameY="0" frameWidth="307" frameHeight="669"/>
+	<SubTexture name="eddyUP0002" x="1349" y="1220" width="307" height="634" frameX="0" frameY="-22" frameWidth="307" frameHeight="669"/>
+	<SubTexture name="eddyUP0003" x="1349" y="1220" width="307" height="634" frameX="0" frameY="-22" frameWidth="307" frameHeight="669"/>
+	<SubTexture name="eddyUP0004" x="1656" y="1220" width="304" height="641" frameX="-2" frameY="-16" frameWidth="307" frameHeight="669"/>
+	<SubTexture name="eddyUP0005" x="1656" y="1220" width="304" height="641" frameX="-2" frameY="-16" frameWidth="307" frameHeight="669"/>
+	<SubTexture name="eddyUP0006" x="1960" y="1220" width="304" height="641" frameX="-2" frameY="-16" frameWidth="307" frameHeight="669"/>
+	<SubTexture name="eddyUP0007" x="1960" y="1220" width="304" height="641" frameX="-2" frameY="-16" frameWidth="307" frameHeight="669"/>
+	<SubTexture name="eddyUP0008" x="1960" y="1220" width="304" height="641" frameX="-2" frameY="-16" frameWidth="307" frameHeight="669"/>
+	<SubTexture name="eddyUP0009" x="1960" y="1220" width="304" height="641" frameX="-2" frameY="-16" frameWidth="307" frameHeight="669"/>
+	<SubTexture name="eddyUP0010" x="1960" y="1220" width="304" height="641" frameX="-2" frameY="-16" frameWidth="307" frameHeight="669"/>
+	<SubTexture name="eddyUP0011" x="1960" y="1220" width="304" height="641" frameX="-2" frameY="-16" frameWidth="307" frameHeight="669"/>
+	<SubTexture name="eddyUP0012" x="1960" y="1220" width="304" height="641" frameX="-2" frameY="-16" frameWidth="307" frameHeight="669"/>
+	<SubTexture name="eddyUP0013" x="1960" y="1220" width="304" height="641" frameX="-2" frameY="-16" frameWidth="307" frameHeight="669"/>
+	<SubTexture name="eddyUP0014" x="1960" y="1220" width="304" height="641" frameX="-2" frameY="-16" frameWidth="307" frameHeight="669"/>
+</TextureAtlas>

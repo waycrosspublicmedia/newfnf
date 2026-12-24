@@ -1,0 +1,5 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="avulsion/lyrics-atlas" x="410" y="350" scale="2.2" camx="-300" camy="40" icon="kinemorto-paps" color="#AB3349" holdTime="6.1">
+	<anim name="lyrics" x="500" y="300" anim="singing"/>
+	<anim name="idle" x="500" y="300" anim="singing" loop="false"/> <!-- Codename lowkey won't sybau in the terminal-->
+</character>

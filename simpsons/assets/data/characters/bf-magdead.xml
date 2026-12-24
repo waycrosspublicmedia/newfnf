@@ -1,0 +1,4 @@
+<!DOCTYPE codename-engine-character>
+<character y="275" sprite="DeathMaggie" flipX="true" isPlayer="true" icon="bf">
+	<anim name="idle" anim="idle0" x="0" y="0" fps="24" loop="false"/>
+</character>

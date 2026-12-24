@@ -1,0 +1,17 @@
+{
+	"beatsPerMeasure": 4,
+	"opponentModeAllowed": true,
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"bpm": 160,
+	"difficulties": [
+		"Hard"
+	],
+	"needsVoices": true,
+	"parsedColor": -14375333,
+	"displayName": "Gumbly",
+	"icon": "graggle",
+	"name": "gumbly",
+	"color": "#24A65B",
+	"customValues": {}
+}

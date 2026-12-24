@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-character>
+<character y="100" scale="0.8" antialiasing="false" camx="-150" camy="60" centercam="true" icon="Carlos" color="#FF0000" holdTime="1.8">
+	<anim name="idle" anim="I" y="1" loop="true"/>
+	<anim name="singDOWN" anim="D" x="-5.25" y="-25.5"/>
+	<anim name="singRIGHT" anim="R" x="-89" y="6.75"/>
+	<anim name="singLEFT" anim="L" x="-61.75" y="3.25"/>
+	<anim name="singUP" anim="U" x="-10" y="60.75"/>
+	<anim name="appear" anim="appear" x="-10" y="2.5"/>
+</character>

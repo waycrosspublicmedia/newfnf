@@ -1,0 +1,34 @@
+{
+	"animations": [
+		{
+			"offsets": [-50, -58],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "idle"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/wannabe",
+	"position": [-330, -300],
+	"dance_every_num_beats": 2,
+	"player_camera_position": [
+		0,
+		0
+	],
+	"healthicon": "wannabe",
+	"swap_sing_sides": false,
+	"vslice_sustains": false,
+	"flip_x": true,
+	"healthbar_colors": [213, 81, 45],
+	"camera_position": [60, 80],
+	"player_position": [
+		0,
+		0
+	],
+	"sing_duration": 6.1,
+	"scale": 0.55,
+	"_editor_isPlayer": true
+}

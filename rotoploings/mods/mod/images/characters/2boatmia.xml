@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="2boatmia.png">
+	<!-- Created with Adobe Animate version 19.2.1.408 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="down0000" x="513" y="908" width="432" height="832"/>
+	<SubTexture name="idle0000" x="922" y="5" width="342" height="848"/>
+	<SubTexture name="left0000" x="5" y="893" width="503" height="797"/>
+	<SubTexture name="right0000" x="5" y="5" width="460" height="883"/>
+	<SubTexture name="up0000" x="513" y="5" width="404" height="898"/>
+</TextureAtlas>

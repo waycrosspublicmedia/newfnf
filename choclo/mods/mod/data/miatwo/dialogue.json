@@ -1,0 +1,76 @@
+{
+	"box": "speech_bubble_talking",
+	"boxState": "normal",
+	"dialogue": [
+		{
+			"portrait": "choclo",
+			"expression": "narrator",
+			"text": "It was a Saturday afternoon, bf was going \nthrough an alley to cut his way, when he \nsaw someone in a corner..."
+		},
+		{
+			"portrait": "choclo",
+			"expression": "narrator",
+			"text": "He seemed to be lost, He couldn't notice \nhim because his large hair, he approached \nhim carefully and gave him a touch"
+		},
+		{
+			"portrait": "choclo",
+			"expression": "surprised",
+			"text": "AH! WHO IS IT?!?!?"
+		},
+		{
+			"portrait": "bf",
+			"expression": "what",
+			"text": "*Bf froze when he saw that it was a boy \nand.... he was peeing* \nBeep-"
+		},
+		{
+			"portrait": "choclo",
+			"expression": "hehe",
+			"text": "OhHhhh! I know you! You're the blue dwarf \nwho raps, aren't you?"
+		},
+		{
+			"expression": "thinking",
+			"text": "(Although I also have another known dwarf.... \nand blue....)"
+		},
+		{
+			"portrait": "bf",
+			"expression": "happy",
+			"text": "Skep beep!"
+		},
+		{
+			"portrait": "choclo",
+			"expression": "hehe",
+			"text": "What brings you here causa?"
+		},
+		{
+			"portrait": "bf",
+			"expression": "happy",
+			"text": "beep boop"
+		},
+		{
+			"portrait": "choclo",
+			"expression": "tripple point",
+			"text": "..."
+		},
+		{
+			"text": "I don't understand you but I'll take it as \na yes"
+		},
+		{
+			"portrait": "bf",
+			"expression": "bruh",
+			"text": "..."
+		},
+		{
+			"portrait": "choclo",
+			"expression": "blink",
+			"text": "Change that face, it was just a little joke"
+		},
+		{
+			"text": "What do you think about we sing a banger?"
+		},
+		{
+			"portrait": "bf",
+			"expression": "super happy",
+			"text": "Beep!!!"
+		}
+	]
+}

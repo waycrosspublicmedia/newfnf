@@ -1,0 +1,14 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/edburbs/" name="edburbs" zoom="0.4">
+	<sprite x="-1122" scroll="0.5" sprite="sky" y="-1182" scale="1.5" name="sky"/>
+	<sprite x="335" sprite="edmond" y="-674" scale="1.5" name="edmond"/>
+	<sprite x="-1820" sprite="fullbg" y="-1250" scale="1.5" name="fullbg"/>
+	<sprite x="-1371" sprite="buildings" y="-867" scale="1.5" name="buildings"/>
+	<sprite x="-1204" sprite="road" y="223" scale="1.5" name="road"/>
+	<dad x="-504" y="77"/>
+	<boyfriend x="755" y="227"/>
+	<sprite x="716" sprite="house" y="-864" scale="1.5" name="house"/>
+    <combo x="250" y="225"/>
+	<sprite x="-1293" sprite="gradient" y="-932" alpha="0.65" scale="1.5" name="gradient"/>
+	<girlfriend scale="1.44"/>
+</stage>

@@ -1,0 +1,13 @@
+<!DOCTYPE codename-engine-stage>
+<stage healthBarSkin="uprising" folder="stages/surface/" gfZoom=".7" noteSkin="uprising" timeBarSkin="uprising" zoom="0.4" name="surface">
+	<sprite x="-1590" updateHitbox="true" scroll="0.4" sprite="sun_underlay_25p" y="-730" type="none" scale="3.5" name="sunUnderlay" zoomfactor="0.85"/>
+	<sprite x="-150" updateHitbox="true" scroll="0.4" sprite="sun_50p" y="-250" type="none" scale="1.75" name="sun" zoomfactor="0.85"/>
+	<sprite x="-660" updateHitbox="true" scroll="0.6" sprite="mountain_50p" y="0" type="none" scale="2" name="mountain" zoomfactor="0.9"/>
+	<sprite x="-1532" updateHitbox="true" scroll="0.8" sprite="city_50p" y="-651" type="none" scale="2" name="city" zoomfactor="0.93"/>
+	<sprite x="-2261" updateHitbox="true" scroll="0.9" sprite="grass_50p" y="-33" type="none" scale="2" name="grass"/>
+	<sprite x="-2483" sprite="ground" y="913" type="none" name="ground"/>
+	<girlfriend x="286" scroll="1" y="349"/>
+	<dad camxoffset="400" x="-579" camyoffset="-100" y="620"/>
+	<boyfriend camxoffset="420" x="1700" camyoffset="-130" y="620" scale="1.05"/>
+	<sprite x="-2483" sprite="ground_mask" y="913" type="none" name="groundMask"/>
+</stage>

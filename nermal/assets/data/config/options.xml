@@ -1,0 +1,10 @@
+<!DOCTYPE codename-mod-options>
+<menu name="Nermal Options" desc="NERMAL OPTIONS MENU!!!!!!!!!!!">
+        <checkbox id="regularMouse" name="Disable cursor" desc="Toggles the custom mouse cursor on/off."/>
+        <checkbox id="lowresTV" name="Low-Res TV" desc="Toggles lower-quality videos for Freeplay's TV. (426x240 -> 240x135)"/>
+        <checkbox id="mechanicWarning" name="Mechanic Warnings" desc="Disables the mechanic warning for Abuse."/>
+	<menu name="Mechanics" desc="Configure gameplay mechanics.">
+        <checkbox id="useOldNotes" name="Use Old Lasanga Notes" desc="Recommended for higher difficulty in Abuse"/>
+        <checkbox id="pussyMode" name="PUSSY MODE" desc="Disables ALL mechanics (probably won't be able to unlock songs with this)"/>
+	</menu>
+</menu>

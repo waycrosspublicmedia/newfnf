@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="-750" y="200" sprite="aethos/phase4/jerryphase4" centercam="true" icon="jerryp4">
+	<anim name="idle" anim="idle" x="171" y="73" loop="true"/>
+	<anim name="singDOWN" anim="down" x="165" y="-2"/>
+	<anim name="singRIGHT" anim="right" x="65" y="125"/>
+	<anim name="singLEFT" anim="left" x="129" y="166"/>
+	<anim name="singUP" anim="up" x="111" y="802"/>
+</character>

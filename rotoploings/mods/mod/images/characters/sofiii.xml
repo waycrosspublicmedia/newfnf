@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="sofiii.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="idle0000" x="0" y="0" width="1046" height="1117" frameX="-23" frameY="-77" frameWidth="1121" frameHeight="1213"/>
+	<SubTexture name="idle0001" x="2092" y="0" width="1046" height="1117" frameX="-23" frameY="-77" frameWidth="1121" frameHeight="1213"/>
+	<SubTexture name="idle0002" x="1046" y="1117" width="1046" height="1117" frameX="-23" frameY="-77" frameWidth="1121" frameHeight="1213"/>
+	<SubTexture name="idle0003" x="0" y="1117" width="1046" height="1117" frameX="-23" frameY="-77" frameWidth="1121" frameHeight="1213"/>
+	<SubTexture name="idle0004" x="2092" y="1117" width="1046" height="1117" frameX="-23" frameY="-77" frameWidth="1121" frameHeight="1213"/>
+	<SubTexture name="idle0005" x="1046" y="0" width="1046" height="1117" frameX="-23" frameY="-77" frameWidth="1121" frameHeight="1213"/>
+</TextureAtlas>

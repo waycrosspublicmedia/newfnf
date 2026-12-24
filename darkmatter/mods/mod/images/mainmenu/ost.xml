@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="ost.png">
+	<!-- Created with Adobe Animate version 22.0.5.191 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="ost instance 10000" x="12" y="12" width="619" height="115"/>
+	<SubTexture name="ost instance 10001" x="643" y="12" width="619" height="115"/>
+	<SubTexture name="ost instance 10002" x="1274" y="12" width="619" height="115"/>
+	<SubTexture name="ost instance 10003" x="12" y="139" width="619" height="115"/>
+	<SubTexture name="ost instance 10004" x="643" y="139" width="619" height="115"/>
+	<SubTexture name="ost instance 10005" x="1274" y="139" width="619" height="115"/>
+	<SubTexture name="ost instance 10006" x="12" y="266" width="619" height="115"/>
+	<SubTexture name="ost instance 10007" x="643" y="266" width="619" height="115"/>
+	<SubTexture name="ost instance 10008" x="1274" y="266" width="619" height="115"/>
+	<SubTexture name="ost instance 10009" x="1274" y="266" width="619" height="115"/>
+	<SubTexture name="ost instance 10010" x="12" y="393" width="619" height="115"/>
+	<SubTexture name="ost instance 10011" x="643" y="393" width="619" height="115"/>
+	<SubTexture name="ost instance 10012" x="1274" y="393" width="619" height="115"/>
+	<SubTexture name="ost instance 10013" x="12" y="520" width="619" height="115"/>
+	<SubTexture name="ost instance 10014" x="643" y="520" width="619" height="115"/>
+	<SubTexture name="ost instance 10015" x="1274" y="520" width="619" height="115"/>
+	<SubTexture name="ost instance 10016" x="12" y="647" width="619" height="115"/>
+	<SubTexture name="ost instance 10017" x="643" y="647" width="619" height="115"/>
+	<SubTexture name="ost instance 10018" x="1274" y="647" width="619" height="115"/>
+	<SubTexture name="ost instance 10019" x="12" y="774" width="619" height="115"/>
+	<SubTexture name="ost instance 10020" x="643" y="774" width="619" height="115"/>
+	<SubTexture name="ost instance 10021" x="1274" y="774" width="619" height="115"/>
+	<SubTexture name="ost instance 10022" x="1274" y="266" width="619" height="115"/>
+	<SubTexture name="ost instance 10023" x="1274" y="266" width="619" height="115"/>
+	<SubTexture name="ost instance 10024" x="1274" y="266" width="619" height="115"/>
+	<SubTexture name="ost instance 10025" x="12" y="901" width="619" height="115"/>
+	<SubTexture name="ost instance 10026" x="643" y="901" width="619" height="115"/>
+	<SubTexture name="ost instance 10027" x="1274" y="901" width="619" height="115"/>
+	<SubTexture name="ost instance 10028" x="1274" y="647" width="619" height="115"/>
+	<SubTexture name="ost instance 10029" x="12" y="774" width="619" height="115"/>
+	<SubTexture name="ost instance 10030" x="643" y="774" width="619" height="115"/>
+	<SubTexture name="ost instance 10031" x="1274" y="774" width="619" height="115"/>
+	<SubTexture name="ost instance 10032" x="1274" y="266" width="619" height="115"/>
+	<SubTexture name="ost instance 10033" x="1274" y="266" width="619" height="115"/>
+	<SubTexture name="ost instance 10034" x="12" y="1028" width="619" height="115"/>
+	<SubTexture name="ost instance 10035" x="643" y="1028" width="619" height="115"/>
+	<SubTexture name="ost instance 10036" x="1274" y="1028" width="619" height="115"/>
+	<SubTexture name="ost instance 10037" x="12" y="1155" width="619" height="115"/>
+	<SubTexture name="ost instance 10038" x="643" y="1155" width="619" height="115"/>
+	<SubTexture name="ost instance 10039" x="1274" y="1155" width="619" height="115"/>
+	<SubTexture name="ost instance 10040" x="12" y="1282" width="619" height="115"/>
+	<SubTexture name="ost instance 10041" x="1274" y="266" width="619" height="115"/>
+	<SubTexture name="ost instance 10042" x="1274" y="266" width="619" height="115"/>
+	<SubTexture name="ost instance 10043" x="1274" y="266" width="619" height="115"/>
+</TextureAtlas>

@@ -1,0 +1,15 @@
+{
+	"customValues": {},
+	"color": "#FF0000",
+	"opponentModeAllowed": false,
+	"icon": "jasonthegamer",
+	"difficulties": [
+		"hard"
+	],
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "I AM JASON",
+	"beatsPerMeasure": 4,
+	"needsVoices": true,
+	"bpm": 193
+}

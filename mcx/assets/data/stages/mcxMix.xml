@@ -1,0 +1,62 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/cotp/" zoom="0.76" startCamPosX="700" startCamPosY="530">
+	<sprite x="-600" y="0" scale="1.2" scroll="0.1" zoomfactor="0.1" sprite="normal/bloodyhillback" name="bloodyhillback"/>
+	<sprite x="-625" y="-230" scale="0.8" scroll="0.1" zoomfactor="0.1" sprite="normal/bloodyhillgeysers" name="bloodyhilgeysers">
+		<anim loop="true" fps="8" anim="bloodyhillgeysers idle" name="idle"/>
+
+		<property type="bool" name="forceIsOnScreen" value="true"/>
+	</sprite>
+	<sprite x="-625" y="-350" scale="0.75" scroll="0.25" zoomfactor="0.25" sprite="normal/bloodyhillwaterfall" name="bloodyhillwaterfall">
+		<anim loop="true" fps="8" anim="bloodyhillwaterfall idle" name="idle"/>
+
+		<property type="bool" name="forceIsOnScreen" value="true"/>
+	</sprite>
+	<sprite x="-469" y="-282" scale="0.9" sprite="normal/bloodyhillfront" name="bloodyhillfront"/>
+
+	<sprite x="-600" y="-160" scale="0.8" scroll="0.1" zoomfactor="0.1" sprite="HolyHell/Sky" name="sky">
+		<anim loop="true" fps="6" anim="idle" name="idle"/>
+
+		<property type="bool" name="visible" value="false"/>
+		<property type="bool" name="forceIsOnScreen" value="true"/>
+	</sprite>
+	<sprite x="-475" y="-160" scale="0.8" scroll="0.3" zoomfactor="0.3" sprite="HolyHell/Back" name="back">
+		<anim loop="true" fps="6" anim="idle" name="idle"/>
+
+		<property type="bool" name="visible" value="false"/>
+		<property type="bool" name="forceIsOnScreen" value="true"/>
+	</sprite>
+
+	<sprite x="-600" y="-500" scale="1.2" scroll="0.1" zoomfactor="0.1" sprite="Sunset/sun" name="sun">
+		<property type="bool" name="visible" value="false"/>
+		<property type="bool" name="forceIsOnScreen" value="true"/>
+	</sprite>
+	<sprite x="-625" y="-350" scale="0.75" scroll="0.25" zoomfactor="0.25" sprite="Sunset/sunsetbloodyhillwaterfalls" name="sunsetbloodyhillwaterfalls">
+		<anim loop="true" fps="10" anim="sunsetbloodyhillwaterfalls idle" name="idle"/>
+		<property type="bool" name="visible" value="false"/>
+		<property type="bool" name="forceIsOnScreen" value="true"/>
+	</sprite>
+	<sprite x="-320" y="-282" scale="0.9" sprite="Sunset/foreground" name="sunsetfront">
+		<property type="bool" name="visible" value="false"/>
+	</sprite>
+
+	<gf x="-80" y="-780" scrolly="1" scrollx="1"/>
+	<dad x="-63" camxoffset="150" y="68" camyoffset="110"/>
+
+	<sprite x="-100" y="-80" scale="0.8" sprite="HolyHell/Fore" name="fore">
+		<anim loop="true" fps="6" anim="idle" name="idle"/>
+		<property type="bool" name="visible" value="false"/>
+	</sprite>
+	<sprite x="280" y="250" scaley="0.85" sprite="HolyHell/Gradient" name="gradient">
+		<property type="bool" name="visible" value="false"/>
+		<property type="float" name="blend" value="0"/>
+	</sprite>
+
+	<bf x="394" y="-479" camxoffset="-250" camyoffset="100"/>
+
+	
+	<combo x="765" y="524"/>
+
+	<sprite x="150" y="-125" scalex="0.8" scaley="1.1" sprite="Sunset/Pixel" name="ohMyRetro">
+		<property type="bool" name="visible" value="false"/>
+	</sprite>
+</stage>

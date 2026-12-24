@@ -1,0 +1,66 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [139, -101],
+			"anim": "idle",
+			"fps": 12,
+			"name": "sasidle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [127, -104],
+			"anim": "singDOWN",
+			"fps": 12,
+			"name": "sasdown",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [136, -104],
+			"anim": "singUP",
+			"fps": 12,
+			"name": "sasup",
+			"indices": []
+		},
+		{
+			"offsets": [134, -103],
+			"indices": [],
+			"fps": 12,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "sasleft"
+		},
+		{
+			"offsets": [137, -101],
+			"indices": [2, 1, 0],
+			"fps": 12,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "sasright"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/sassherp",
+	"position": [0, 0],
+	"dance_every_num_beats": 2,
+	"player_camera_position": [
+		0,
+		0
+	],
+	"healthicon": "sas",
+	"swap_sing_sides": false,
+	"vslice_sustains": false,
+	"flip_x": true,
+	"healthbar_colors": [161, 161, 161],
+	"camera_position": [280, 90],
+	"player_position": [
+		0,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 1,
+	"_editor_isPlayer": true
+}

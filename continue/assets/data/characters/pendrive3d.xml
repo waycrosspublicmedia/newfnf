@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="140" y="360" sprite="continue/penisdriveassul" scale="5" antialiasing="false" camx="-175" camy="100" icon="pendrive">
+	<anim name="idle" anim="penisdriveassul idle" x="0" y="0" fps="13" loop="true"/>
+	<anim name="singLEFT" anim="penisdriveassul left" x="2" y="2" fps="20" loop="false" indices="0..7"/>
+	<anim name="singDOWN" anim="penisdriveassul down" x="2" y="2" fps="20" loop="false"/>
+	<anim name="singUP" anim="penisdriveassul up" x="2" y="2" fps="20" loop="false"/>
+	<anim name="singRIGHT" anim="penisdriveassul right" x="2" y="2" fps="20" loop="false" indices="0..7"/>
+</character>

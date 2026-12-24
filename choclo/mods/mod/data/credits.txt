@@ -1,0 +1,19 @@
+Spikes N Claws Team
+Paipp::paipp::Director, Artist and Choclo Owner::https://twitter.com/Paip79907642::E1DFCD
+KoiM4::koichis::Co-Director, Musician, Charter and Kite Owner::https://twitter.com/koim4_::FF8B00
+BRN101::brn::Programmer::https://twitter.com/BRN101Dev::FF452C
+ValenGarfy::valen::Only Us Sprite Artist::https://twitter.com/oh_pls_jsjss::BC7547
+
+Special Thanks
+OhSoVanilla::van::Choclo Sprite Animator::https://twitter.com/OhSoVanilla64::FFC1D6
+Charnelex::charnelex::Street Sights Sprite Animator::https://youtube.com/@charnelex9095::99C62C
+Klade250::klade::Rayna Owner::https://twitter.com/Klade250::3F2B7B
+Clipper::clipper::::https://www.instagram.com/scandinavianscat/::EC392C
+Azul::ooo_t::::https://www.instagram.com/blu3_lemonade99/::8DBDD0
+Kar::kar::::https://instagram.com/dumpkim_pumpkim::B9703C
+Kiro::kira::::https://instagram.com/kir00z::B9703C
+Matt::matt::::https://instagram.com/gigasuabe::A7B5FF
+Dai::dai::::::AAE965
+
+Web Port
+Diesmos Games::face::Browser port (Psych Engine 1.0.4 web)::::7A7A7A

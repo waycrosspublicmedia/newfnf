@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-character>
+<character x="350" sprite="Garfield" camx="-500" camy="300" color="#E4984B" applyStageMatrix="true">
+	<anim name="idle" anim="Garfield/Idle" x="-46" y="-259"/>
+	<anim name="singDOWN" anim="Garfield/Down" x="48" y="-291"/>
+	<anim name="singRIGHT" anim="Garfield/Right" x="-50" y="-260"/>
+	<anim name="singLEFT" anim="Garfield/Left" x="-44" y="-260"/>
+	<anim name="singUP" anim="Garfield/Up" x="-40" y="-235"/>
+	<anim name="kick" anim="Garfield/kick" x="-46" y="-259"/>
+	<anim name="Fool" anim="Garfield/Fool" x="-46" y="-259"/>
+</character>

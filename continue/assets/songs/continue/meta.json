@@ -1,0 +1,17 @@
+{
+	"opponentModeAllowed": false,
+	"icon": "pendrive",
+	"difficulties": [
+		"HARD"
+	],
+	"parsedColor": -7179779,
+	"customValues": {},
+	"color": "#9271FD",
+	"name": "Continue",
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "Continue",
+	"beatsPerMeasure": 4,
+	"needsVoices": true,
+	"bpm": 120
+}

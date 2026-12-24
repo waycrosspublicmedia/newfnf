@@ -1,0 +1,5 @@
+<!DOCTYPE codename-engine-week>
+<week name="ONE LAST BITE" chars="dad,bf,gf" sprite="week1">
+	<song>One Last Bite</song>
+	<difficulty name ="hard"/>
+</week>

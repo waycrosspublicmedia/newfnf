@@ -1,5 +1,6 @@
 
 #pragma header
+// web-skip: glitchMultiply==0
 
 uniform float uTime;
 uniform float iMouseX;
@@ -59,6 +60,7 @@ float srand(vec2 n) {
 
     void main()
     {
+        if (glitchMultiply == 0.0) { gl_FragColor = texture2D(bitmap, openfl_TextureCoordv); return; }
         float aspect = openfl_TextureSize.x / openfl_TextureSize.y;
         vec2 uv = openfl_TextureCoordv;
         // uv.y = 1.0 - uv.y;
@@ -96,7 +98,7 @@ float srand(vec2 n) {
         
         vec4 sum = vec4(0.0);
         vec3 wsum = vec3(0.0);
-        for(int i=0; i<3; ++i )
+        for(int i=0; i<NUM_SAMPLES; ++i )
         {
             float t = float(i) * RCP_NUM_SAMPLES_F;
             uv.x = sat( uv.x + ofs * t );

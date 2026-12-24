@@ -1,0 +1,5 @@
+<!DOCTYPE codename-engine-character>
+<character scale="0.87" camx="-300" camy="80">
+	<anim name="danceLeft" anim="gf left" x="50" y="35"/>
+	<anim name="danceRight" anim="gf right" x="39.85" y="35"/>
+</character>

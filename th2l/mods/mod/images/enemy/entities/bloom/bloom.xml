@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="bloom.png">
+<SubTexture name="idle0000" x="0" y="361" width="186" height="295" frameX="-51" frameY="-77" frameWidth="300" frameHeight="370" />
+<SubTexture name="idle0001" x="186" y="361" width="187" height="294" frameX="-50" frameY="-78" frameWidth="300" frameHeight="370" />
+<SubTexture name="idle0002" x="373" y="361" width="187" height="294" frameX="-51" frameY="-78" frameWidth="300" frameHeight="370" />
+<SubTexture name="anim0000" x="670" y="0" width="180" height="288" frameX="-56" frameY="-84" frameWidth="300" frameHeight="370" />
+<SubTexture name="anim0001" x="0" y="0" width="256" height="361" frameX="-20" frameY="-11" frameWidth="300" frameHeight="370" />
+<SubTexture name="anim0002" x="256" y="0" width="218" height="340" frameX="-42" frameY="-32" frameWidth="300" frameHeight="370" />
+<SubTexture name="anim0003" x="474" y="0" width="196" height="325" frameX="-54" frameY="-47" frameWidth="300" frameHeight="370" />
+</TextureAtlas>

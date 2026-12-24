@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="clock.png">
+<SubTexture name="idle0000" x="161" y="0" width="161" height="183" frameX="-5" frameY="-3" frameWidth="170" frameHeight="190" />
+<SubTexture name="idle0001" x="0" y="0" width="161" height="184" frameX="-5" frameY="-2" frameWidth="170" frameHeight="190" />
+<SubTexture name="idle0002" x="322" y="0" width="161" height="183" frameX="-5" frameY="-3" frameWidth="170" frameHeight="190" />
+</TextureAtlas>

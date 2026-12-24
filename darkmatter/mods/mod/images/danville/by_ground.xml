@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="by_ground.png">
+	<!-- Created with Adobe Animate version 22.0.5.191 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="by_ground instance 10000" x="5" y="5" width="1594" height="1277"/>
+	<SubTexture name="by_ground instance 10001" x="1604" y="5" width="1594" height="1277"/>
+	<SubTexture name="by_ground instance 10002" x="3203" y="5" width="1594" height="1277"/>
+	<SubTexture name="by_ground instance 10003" x="4802" y="5" width="1594" height="1277"/>
+	<SubTexture name="by_ground instance 10004" x="6401" y="5" width="1594" height="1277"/>
+	<SubTexture name="by_ground instance 10005" x="5" y="1287" width="1594" height="1277"/>
+	<SubTexture name="by_ground instance 10006" x="1604" y="1287" width="1594" height="1277"/>
+	<SubTexture name="by_ground instance 10007" x="3203" y="1287" width="1594" height="1277"/>
+	<SubTexture name="by_ground instance 10008" x="4802" y="1287" width="1594" height="1277"/>
+	<SubTexture name="by_ground instance 10009" x="6401" y="1287" width="1594" height="1277"/>
+	<SubTexture name="by_ground instance 10010" x="5" y="2569" width="1594" height="1277"/>
+	<SubTexture name="by_ground instance 10011" x="1604" y="2569" width="1594" height="1277"/>
+	<SubTexture name="by_ground instance 10012" x="3203" y="2569" width="1594" height="1277"/>
+	<SubTexture name="by_ground instance 10013" x="4802" y="2569" width="1594" height="1277"/>
+	<SubTexture name="by_ground instance 10014" x="6401" y="2569" width="1594" height="1277"/>
+	<SubTexture name="by_ground instance 10015" x="5" y="3851" width="1594" height="1277"/>
+	<SubTexture name="by_ground instance 10016" x="1604" y="3851" width="1594" height="1277"/>
+	<SubTexture name="by_ground instance 10017" x="3203" y="3851" width="1594" height="1277"/>
+	<SubTexture name="by_ground instance 10018" x="4802" y="3851" width="1594" height="1277"/>
+	<SubTexture name="by_ground instance 10019" x="6401" y="3851" width="1594" height="1277"/>
+</TextureAtlas>

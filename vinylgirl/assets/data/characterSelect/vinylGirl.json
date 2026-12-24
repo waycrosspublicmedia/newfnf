@@ -1,0 +1,7 @@
+{
+    "id": "vinylGirl",
+    "playerCharacter": "VinylGirlCharacterSelect",
+    "partnerCharacter": "StereoEightCharacterSelect",
+    "freeplayCharacter": "VinylGirlFreeplay",
+    "position": [2, 1]
+}

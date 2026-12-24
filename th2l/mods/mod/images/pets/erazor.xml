@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="erazor.png">
+<SubTexture name="idle0000" x="0" y="0" width="116" height="178" frameX="-45" frameY="-16" frameWidth="200" frameHeight="200" />
+<SubTexture name="idle0001" x="116" y="0" width="118" height="177" frameX="-44" frameY="-16" frameWidth="200" frameHeight="200" />
+</TextureAtlas>

@@ -1,0 +1,19 @@
+{
+	"params": [
+		{
+			"name": "Strength",
+			"type": "Float(0,10,0.1,1)",
+			"defaultValue": 0
+		},
+		{
+			"name": "Quality",
+			"type": "Float(0,255,1,0)",
+			"defaultValue": 150
+		},
+		{
+			"name": "Tween Duration",
+			"type": "Float(0,20,0.1,1)",
+			"defaultValue": 0
+		}
+	]
+}
