@@ -1,0 +1,58 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"fps": 24,
+			"anim": "taki idle",
+			"loop": true,
+			"name": "idle"
+		},
+		{
+			"offsets": [
+				-306,
+				-30
+			],
+			"fps": 24,
+			"anim": "taki right",
+			"loop": false,
+			"name": "singRIGHT"
+		},
+		{
+			"offsets": [
+				82,
+				-113
+			],
+			"fps": 24,
+			"anim": "taki down",
+			"loop": false,
+			"name": "singDOWN"
+		},
+		{
+			"offsets": [
+				-117,
+				79
+			],
+			"fps": 24,
+			"anim": "taki up",
+			"loop": false,
+			"name": "singUP"
+		},
+		{
+			"offsets": [
+				143,
+				-22
+			],
+			"fps": 24,
+			"anim": "taki left",
+			"loop": false,
+			"name": "singLEFT"
+		}
+	],
+	"noAntialiasing": false,
+	"facingLeft": false,
+	"file": "taki/taki",
+	"color": "D34470"
+}

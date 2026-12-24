@@ -1,0 +1,58 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"fps": 24,
+			"anim": "fever idle",
+			"loop": false,
+			"name": "idle"
+		},
+		{
+			"offsets": [
+				4,
+				-5
+			],
+			"fps": 24,
+			"anim": "fever down",
+			"loop": false,
+			"name": "singDOWN"
+		},
+		{
+			"offsets": [
+				-4,
+				2
+			],
+			"fps": 24,
+			"anim": "fever right",
+			"loop": false,
+			"name": "singRIGHT"
+		},
+		{
+			"offsets": [
+				-13,
+				4
+			],
+			"fps": 24,
+			"anim": "fever up",
+			"loop": false,
+			"name": "singUP"
+		},
+		{
+			"offsets": [
+				-1,
+				-7
+			],
+			"fps": 24,
+			"anim": "fever left",
+			"loop": false,
+			"name": "singLEFT"
+		}
+	],
+	"noAntialiasing": false,
+	"facingLeft": true,
+	"file": "fever/freeplay",
+	"color": "C353E3"
+}

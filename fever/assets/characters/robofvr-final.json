@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"fps": 24,
+			"anim": "Robo idle",
+			"loop": false,
+			"name": "idle"
+		},
+		{
+			"offsets": [
+				-114,
+				-64
+			],
+			"fps": 24,
+			"anim": "Robo right",
+			"loop": false,
+			"name": "singRIGHT"
+		},
+		{
+			"offsets": [
+				-39,
+				-259
+			],
+			"fps": 24,
+			"anim": "Robo down",
+			"loop": false,
+			"name": "singDOWN"
+		},
+		{
+			"offsets": [
+				356,
+				49
+			],
+			"fps": 24,
+			"anim": "Robo left",
+			"loop": false,
+			"name": "singLEFT"
+		},
+		{
+			"offsets": [
+				163,
+				52
+			],
+			"fps": 24,
+			"anim": "Robo Up",
+			"loop": false,
+			"name": "singUP"
+		},
+		{
+			"offsets": [
+				170,
+				35
+			],
+			"fps": 24,
+			"anim": "Robo Shoot",
+			"loop": false,
+			"name": "shoot"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"fps": 24,
+			"anim": "Robo fall",
+			"loop": false,
+			"name": "fall"
+		}
+	],
+	"noAntialiasing": false,
+	"facingLeft": false,
+	"file": "robo-fever/final",
+	"color": "504BA6"
+}
