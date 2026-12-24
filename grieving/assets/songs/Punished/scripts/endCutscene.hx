@@ -1,0 +1,1 @@
+function create() playCutscenes = true;

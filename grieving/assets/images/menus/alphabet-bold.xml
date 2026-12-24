@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <TextureAtlas imagePath="Alphabet_Bold.png">
 	<!-- Created with Adobe Animate version 23.0.0.407 -->
 	<!-- http://www.adobe.com/products/animate.html -->
@@ -42,10 +42,10 @@
 	<SubTexture name="9 bold0001" x="0" y="74" width="53" height="68"/>
 	<SubTexture name="9 bold0002" x="53" y="74" width="53" height="67" frameX="0" frameY="0" frameWidth="53" frameHeight="68"/>
 	<SubTexture name="9 bold0003" x="53" y="74" width="53" height="67" frameX="0" frameY="0" frameWidth="53" frameHeight="68"/>
-	<SubTexture name="> Bold0000" x="106" y="74" width="51" height="73" frameX="0" frameY="0" frameWidth="52" frameHeight="73"/>
-	<SubTexture name="> Bold0001" x="106" y="74" width="51" height="73" frameX="0" frameY="0" frameWidth="52" frameHeight="73"/>
-	<SubTexture name="> Bold0002" x="157" y="74" width="52" height="73"/>
-	<SubTexture name="> Bold0003" x="157" y="74" width="52" height="73"/>
+	<SubTexture name="&gt; Bold0000" x="106" y="74" width="51" height="73" frameX="0" frameY="0" frameWidth="52" frameHeight="73"/>
+	<SubTexture name="&gt; Bold0001" x="106" y="74" width="51" height="73" frameX="0" frameY="0" frameWidth="52" frameHeight="73"/>
+	<SubTexture name="&gt; Bold0002" x="157" y="74" width="52" height="73"/>
+	<SubTexture name="&gt; Bold0003" x="157" y="74" width="52" height="73"/>
 	<SubTexture name="A bold0000" x="209" y="74" width="54" height="67"/>
 	<SubTexture name="A bold0001" x="209" y="74" width="54" height="67"/>
 	<SubTexture name="A bold0002" x="263" y="74" width="54" height="67"/>
