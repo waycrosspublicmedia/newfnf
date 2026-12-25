@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TextureAtlas imagePath="jollygf.png">
+	<!-- Created with Adobe Flash CS6 version 12.0.0.481 -->
+	<!-- http://www.adobe.com/products/flash.html -->
+	<SubTexture name="GF Dancing Beat instance1 10000" x="907" y="3079" width="820" height="705" frameX="0" frameY="-17" frameWidth="820" frameHeight="722"/>
+	<SubTexture name="GF Dancing Beat instance1 10001" x="1774" y="3079" width="820" height="705" frameX="0" frameY="-17" frameWidth="820" frameHeight="722"/>
+	<SubTexture name="GF Dancing Beat instance1 10002" x="1774" y="1570" width="820" height="708" frameX="0" frameY="-14" frameWidth="820" frameHeight="722"/>
+	<SubTexture name="GF Dancing Beat instance1 10003" x="40" y="2325" width="820" height="708" frameX="0" frameY="-14" frameWidth="820" frameHeight="722"/>
+	<SubTexture name="GF Dancing Beat instance1 10004" x="40" y="809" width="820" height="713" frameX="0" frameY="-9" frameWidth="820" frameHeight="722"/>
+	<SubTexture name="GF Dancing Beat instance1 10005" x="907" y="809" width="820" height="713" frameX="0" frameY="-9" frameWidth="820" frameHeight="722"/>
+	<SubTexture name="GF Dancing Beat instance1 10006" x="2641" y="1567" width="820" height="712" frameX="0" frameY="-10" frameWidth="820" frameHeight="722"/>
+	<SubTexture name="GF Dancing Beat instance1 10007" x="2641" y="804" width="820" height="716" frameX="0" frameY="-6" frameWidth="820" frameHeight="722"/>
+	<SubTexture name="GF Dancing Beat instance1 10008" x="2641" y="804" width="820" height="716" frameX="0" frameY="-6" frameWidth="820" frameHeight="722"/>
+	<SubTexture name="GF Dancing Beat instance1 10009" x="2641" y="804" width="820" height="716" frameX="0" frameY="-6" frameWidth="820" frameHeight="722"/>
+	<SubTexture name="GF Dancing Beat instance1 10010" x="2641" y="40" width="820" height="717" frameX="0" frameY="-5" frameWidth="820" frameHeight="722"/>
+	<SubTexture name="GF Dancing Beat instance1 10011" x="2641" y="40" width="820" height="717" frameX="0" frameY="-5" frameWidth="820" frameHeight="722"/>
+	<SubTexture name="GF Dancing Beat instance1 10012" x="2641" y="40" width="820" height="717" frameX="0" frameY="-5" frameWidth="820" frameHeight="722"/>
+	<SubTexture name="GF Dancing Beat instance1 10013" x="1774" y="807" width="820" height="716" frameX="0" frameY="-6" frameWidth="820" frameHeight="722"/>
+	<SubTexture name="GF Dancing Beat instance1 10014" x="1774" y="807" width="820" height="716" frameX="0" frameY="-6" frameWidth="820" frameHeight="722"/>
+	<SubTexture name="GF Dancing Beat instance2 10015" x="40" y="1569" width="820" height="709" frameX="0" frameY="-13" frameWidth="820" frameHeight="722"/>
+	<SubTexture name="GF Dancing Beat instance2 10016" x="907" y="1569" width="820" height="709" frameX="0" frameY="-13" frameWidth="820" frameHeight="722"/>
+	<SubTexture name="GF Dancing Beat instance2 10017" x="907" y="2325" width="820" height="707" frameX="0" frameY="-15" frameWidth="820" frameHeight="722"/>
+	<SubTexture name="GF Dancing Beat instance2 10018" x="1774" y="2325" width="820" height="707" frameX="0" frameY="-15" frameWidth="820" frameHeight="722"/>
+	<SubTexture name="GF Dancing Beat instance2 10019" x="40" y="3080" width="820" height="704" frameX="0" frameY="-18" frameWidth="820" frameHeight="722"/>
+	<SubTexture name="GF Dancing Beat instance2 10020" x="2641" y="3080" width="820" height="704" frameX="0" frameY="-18" frameWidth="820" frameHeight="722"/>
+	<SubTexture name="GF Dancing Beat instance2 10021" x="2641" y="2326" width="820" height="707" frameX="0" frameY="-15" frameWidth="820" frameHeight="722"/>
+	<SubTexture name="GF Dancing Beat instance2 10022" x="1774" y="40" width="820" height="720" frameX="0" frameY="-2" frameWidth="820" frameHeight="722"/>
+	<SubTexture name="GF Dancing Beat instance2 10023" x="1774" y="40" width="820" height="720" frameX="0" frameY="-2" frameWidth="820" frameHeight="722"/>
+	<SubTexture name="GF Dancing Beat instance2 10024" x="1774" y="40" width="820" height="720" frameX="0" frameY="-2" frameWidth="820" frameHeight="722"/>
+	<SubTexture name="GF Dancing Beat instance2 10025" x="40" y="40" width="820" height="722"/>
+	<SubTexture name="GF Dancing Beat instance2 10026" x="40" y="40" width="820" height="722"/>
+	<SubTexture name="GF Dancing Beat instance2 10027" x="40" y="40" width="820" height="722"/>
+	<SubTexture name="GF Dancing Beat instance2 10028" x="907" y="40" width="820" height="722"/>
+	<SubTexture name="GF Dancing Beat instance2 10029" x="907" y="40" width="820" height="722"/>
+</TextureAtlas>

@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="sno.png">
+<SubTexture name="sno idle0000" x="320" y="765" width="320" height="254" frameX="0" frameY="0" frameWidth="320" frameHeight="256" />
+<SubTexture name="sno idle0001" x="0" y="0" width="320" height="255" frameX="0" frameY="0" frameWidth="320" frameHeight="256" />
+<SubTexture name="sno idle0002" x="320" y="0" width="320" height="255" frameX="0" frameY="0" frameWidth="320" frameHeight="256" />
+<SubTexture name="sno idle0003" x="640" y="765" width="320" height="254" frameX="0" frameY="0" frameWidth="320" frameHeight="256" />
+<SubTexture name="sno idle0004" x="0" y="255" width="320" height="255" frameX="0" frameY="0" frameWidth="320" frameHeight="256" />
+<SubTexture name="sno idle0005" x="320" y="255" width="320" height="255" frameX="0" frameY="0" frameWidth="320" frameHeight="256" />
+<SubTexture name="sno idle0006" x="960" y="765" width="320" height="254" frameX="0" frameY="0" frameWidth="320" frameHeight="256" />
+<SubTexture name="sno idle0007" x="640" y="0" width="320" height="255" frameX="0" frameY="0" frameWidth="320" frameHeight="256" />
+<SubTexture name="sno idle0008" x="960" y="1020" width="320" height="250" frameX="0" frameY="0" frameWidth="320" frameHeight="256" />
+<SubTexture name="sno idle0009" x="640" y="1020" width="320" height="253" frameX="0" frameY="0" frameWidth="320" frameHeight="256" />
+<SubTexture name="sno idle0010" x="640" y="255" width="320" height="255" frameX="0" frameY="0" frameWidth="320" frameHeight="256" />
+<SubTexture name="sno idle0011" x="0" y="1020" width="320" height="254" frameX="0" frameY="0" frameWidth="320" frameHeight="256" />
+<SubTexture name="sno idle0012" x="0" y="510" width="320" height="255" frameX="0" frameY="0" frameWidth="320" frameHeight="256" />
+<SubTexture name="sno idle0013" x="320" y="510" width="320" height="255" frameX="0" frameY="0" frameWidth="320" frameHeight="256" />
+<SubTexture name="sno idle0014" x="640" y="510" width="320" height="255" frameX="0" frameY="0" frameWidth="320" frameHeight="256" />
+<SubTexture name="sno idle0015" x="960" y="0" width="320" height="255" frameX="0" frameY="0" frameWidth="320" frameHeight="256" />
+<SubTexture name="sno idle0016" x="960" y="255" width="320" height="255" frameX="0" frameY="0" frameWidth="320" frameHeight="256" />
+<SubTexture name="sno idle0017" x="960" y="510" width="320" height="255" frameX="0" frameY="0" frameWidth="320" frameHeight="256" />
+<SubTexture name="sno idle0018" x="320" y="1020" width="320" height="254" frameX="0" frameY="0" frameWidth="320" frameHeight="256" />
+<SubTexture name="sno idle0019" x="0" y="765" width="320" height="255" frameX="0" frameY="0" frameWidth="320" frameHeight="256" />
+</TextureAtlas>

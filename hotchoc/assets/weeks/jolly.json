@@ -1,0 +1,27 @@
+{
+	"storyName": "Your New Week",
+	"difficulties": "jolly",
+	"hideFreeplay": false,
+	"weekBackground": "stage",
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"dad",
+		"bf",
+		"gf"
+	],
+	"hideStoryMode": true,
+	"songs": [
+		[
+			"hotchoc",
+			"invis",
+			[
+				255,
+				40,
+				95
+			]
+		]
+	],
+	"weekName": "Custom Week",
+	"hiddenUntilUnlocked": false
+}

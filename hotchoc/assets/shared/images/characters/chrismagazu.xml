@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TextureAtlas imagePath="chrismagazu.png">
+	<!-- Created with Adobe Flash CS6 version 12.0.0.481 -->
+	<!-- http://www.adobe.com/products/flash.html -->
+	<SubTexture name="down pose0000" x="1329" y="539" width="272" height="411" frameX="0" frameY="-13" frameWidth="272" frameHeight="424"/>
+	<SubTexture name="down pose0001" x="1329" y="539" width="272" height="411" frameX="0" frameY="-13" frameWidth="272" frameHeight="424"/>
+	<SubTexture name="down pose0002" x="1633" y="40" width="260" height="424" frameX="-7" frameY="0" frameWidth="272" frameHeight="424"/>
+	<SubTexture name="down pose0003" x="1633" y="40" width="260" height="424" frameX="-7" frameY="0" frameWidth="272" frameHeight="424"/>
+	<SubTexture name="down pose0004" x="1648" y="511" width="256" height="424" frameX="-7" frameY="0" frameWidth="272" frameHeight="424"/>
+	<SubTexture name="down pose0005" x="1648" y="511" width="256" height="424" frameX="-7" frameY="0" frameWidth="272" frameHeight="424"/>
+	<SubTexture name="down pose0006" x="1286" y="1522" width="252" height="424" frameX="-7" frameY="0" frameWidth="272" frameHeight="424"/>
+	<SubTexture name="down pose0007" x="1286" y="1522" width="252" height="424" frameX="-7" frameY="0" frameWidth="272" frameHeight="424"/>
+	<SubTexture name="down pose0008" x="1286" y="1522" width="252" height="424" frameX="-7" frameY="0" frameWidth="272" frameHeight="424"/>
+	<SubTexture name="down pose0009" x="1286" y="1522" width="252" height="424" frameX="-7" frameY="0" frameWidth="272" frameHeight="424"/>
+	<SubTexture name="idle pose0000" x="970" y="1046" width="269" height="440" frameX="0" frameY="-13" frameWidth="269" frameHeight="453"/>
+	<SubTexture name="idle pose0001" x="970" y="1046" width="269" height="440" frameX="0" frameY="-13" frameWidth="269" frameHeight="453"/>
+	<SubTexture name="idle pose0002" x="1023" y="40" width="263" height="442" frameX="-2" frameY="-11" frameWidth="269" frameHeight="453"/>
+	<SubTexture name="idle pose0003" x="1023" y="40" width="263" height="442" frameX="-2" frameY="-11" frameWidth="269" frameHeight="453"/>
+	<SubTexture name="idle pose0004" x="1023" y="529" width="259" height="446" frameX="-2" frameY="-7" frameWidth="269" frameHeight="453"/>
+	<SubTexture name="idle pose0005" x="1023" y="529" width="259" height="446" frameX="-2" frameY="-7" frameWidth="269" frameHeight="453"/>
+	<SubTexture name="idle pose0006" x="1333" y="40" width="253" height="452" frameX="-2" frameY="-1" frameWidth="269" frameHeight="453"/>
+	<SubTexture name="idle pose0007" x="1333" y="40" width="253" height="452" frameX="-2" frameY="-1" frameWidth="269" frameHeight="453"/>
+	<SubTexture name="idle pose0008" x="1286" y="1022" width="253" height="453" frameX="-2" frameY="0" frameWidth="269" frameHeight="453"/>
+	<SubTexture name="idle pose0009" x="1286" y="1022" width="253" height="453" frameX="-2" frameY="0" frameWidth="269" frameHeight="453"/>
+	<SubTexture name="idle pose0010" x="1286" y="1022" width="253" height="453" frameX="-2" frameY="0" frameWidth="269" frameHeight="453"/>
+	<SubTexture name="idle pose0011" x="1286" y="1022" width="253" height="453" frameX="-2" frameY="0" frameWidth="269" frameHeight="453"/>
+	<SubTexture name="idle pose0012" x="1286" y="1022" width="253" height="453" frameX="-2" frameY="0" frameWidth="269" frameHeight="453"/>
+	<SubTexture name="idle pose0013" x="1286" y="1022" width="253" height="453" frameX="-2" frameY="0" frameWidth="269" frameHeight="453"/>
+	<SubTexture name="left pose0000" x="657" y="1046" width="266" height="450" frameX="-2" frameY="0" frameWidth="268" frameHeight="450"/>
+	<SubTexture name="left pose0001" x="657" y="1046" width="266" height="450" frameX="-2" frameY="0" frameWidth="268" frameHeight="450"/>
+	<SubTexture name="left pose0002" x="1586" y="997" width="246" height="446" frameX="0" frameY="-4" frameWidth="268" frameHeight="450"/>
+	<SubTexture name="left pose0003" x="1586" y="997" width="246" height="446" frameX="0" frameY="-4" frameWidth="268" frameHeight="450"/>
+	<SubTexture name="left pose0004" x="1586" y="1490" width="246" height="446" frameX="0" frameY="-4" frameWidth="268" frameHeight="450"/>
+	<SubTexture name="left pose0005" x="1586" y="1490" width="246" height="446" frameX="0" frameY="-4" frameWidth="268" frameHeight="450"/>
+	<SubTexture name="left pose0006" x="345" y="1562" width="246" height="399" frameX="0" frameY="-4" frameWidth="268" frameHeight="450"/>
+	<SubTexture name="left pose0007" x="345" y="1562" width="246" height="399" frameX="0" frameY="-4" frameWidth="268" frameHeight="450"/>
+	<SubTexture name="left pose0008" x="345" y="1562" width="246" height="399" frameX="0" frameY="-4" frameWidth="268" frameHeight="450"/>
+	<SubTexture name="left pose0009" x="345" y="1562" width="246" height="399" frameX="0" frameY="-4" frameWidth="268" frameHeight="450"/>
+	<SubTexture name="right pose0000" x="361" y="40" width="284" height="456" frameX="0" frameY="0" frameWidth="290" frameHeight="456"/>
+	<SubTexture name="right pose0001" x="361" y="40" width="284" height="456" frameX="0" frameY="0" frameWidth="290" frameHeight="456"/>
+	<SubTexture name="right pose0002" x="361" y="543" width="284" height="456" frameX="-6" frameY="0" frameWidth="290" frameHeight="456"/>
+	<SubTexture name="right pose0003" x="361" y="543" width="284" height="456" frameX="-6" frameY="0" frameWidth="290" frameHeight="456"/>
+	<SubTexture name="right pose0004" x="692" y="40" width="284" height="456" frameX="-6" frameY="0" frameWidth="290" frameHeight="456"/>
+	<SubTexture name="right pose0005" x="692" y="40" width="284" height="456" frameX="-6" frameY="0" frameWidth="290" frameHeight="456"/>
+	<SubTexture name="right pose0006" x="692" y="543" width="284" height="456" frameX="-6" frameY="0" frameWidth="290" frameHeight="456"/>
+	<SubTexture name="right pose0007" x="692" y="543" width="284" height="456" frameX="-6" frameY="0" frameWidth="290" frameHeight="456"/>
+	<SubTexture name="right pose0008" x="692" y="543" width="284" height="456" frameX="-6" frameY="0" frameWidth="290" frameHeight="456"/>
+	<SubTexture name="right pose0009" x="692" y="543" width="284" height="456" frameX="-6" frameY="0" frameWidth="290" frameHeight="456"/>
+	<SubTexture name="up pose0000" x="40" y="40" width="274" height="486"/>
+	<SubTexture name="up pose0001" x="40" y="40" width="274" height="486"/>
+	<SubTexture name="up pose0002" x="40" y="573" width="264" height="469" frameX="-1" frameY="-17" frameWidth="274" frameHeight="486"/>
+	<SubTexture name="up pose0003" x="40" y="573" width="264" height="469" frameX="-1" frameY="-17" frameWidth="274" frameHeight="486"/>
+	<SubTexture name="up pose0004" x="351" y="1046" width="259" height="469" frameX="-1" frameY="-17" frameWidth="274" frameHeight="486"/>
+	<SubTexture name="up pose0005" x="351" y="1046" width="259" height="469" frameX="-1" frameY="-17" frameWidth="274" frameHeight="486"/>
+	<SubTexture name="up pose0006" x="40" y="1089" width="258" height="469" frameX="-1" frameY="-17" frameWidth="274" frameHeight="486"/>
+	<SubTexture name="up pose0007" x="40" y="1089" width="258" height="469" frameX="-1" frameY="-17" frameWidth="274" frameHeight="486"/>
+	<SubTexture name="up pose0008" x="40" y="1089" width="258" height="469" frameX="-1" frameY="-17" frameWidth="274" frameHeight="486"/>
+	<SubTexture name="up pose0009" x="40" y="1089" width="258" height="469" frameX="-1" frameY="-17" frameWidth="274" frameHeight="486"/>
+</TextureAtlas>

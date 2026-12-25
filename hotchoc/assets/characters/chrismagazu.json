@@ -1,0 +1,55 @@
+{
+	"animations": [
+		{
+			"offsets": [-59, -222],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "idle pose"
+		},
+		{
+			"offsets": [-61, -270],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "down pose"
+		},
+		{
+			"offsets": [-53, -175],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "up pose"
+		},
+		{
+			"offsets": [-102, -216],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "right pose"
+		},
+		{
+			"offsets": [-4, -224],
+			"indices": [1, 2, 3, 4, 5],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "left pose"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/chrismagazu",
+	"position": [0, 0],
+	"healthicon": "dad",
+	"flip_x": true,
+	"healthbar_colors": [255, 0, 0],
+	"camera_position": [300, 90],
+	"sing_duration": 4,
+	"scale": 1.6,
+	"_editor_isPlayer": false
+}

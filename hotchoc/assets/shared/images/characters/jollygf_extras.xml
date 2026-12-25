@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TextureAtlas imagePath="jollygf_extras.png">
+	<!-- Created with Adobe Flash CS6 version 12.0.0.481 -->
+	<!-- http://www.adobe.com/products/flash.html -->
+	<SubTexture name="GF Cheer instance 10000" x="40" y="40" width="820" height="726"/>
+	<SubTexture name="GF Cheer instance 10001" x="40" y="813" width="820" height="726"/>
+	<SubTexture name="GF Cheer instance 10002" x="40" y="1586" width="820" height="723" frameX="0" frameY="-3" frameWidth="820" frameHeight="726"/>
+	<SubTexture name="GF Cheer instance 10003" x="40" y="2356" width="820" height="723" frameX="0" frameY="-3" frameWidth="820" frameHeight="726"/>
+	<SubTexture name="GF Cheer instance 10004" x="40" y="3126" width="820" height="723" frameX="0" frameY="-3" frameWidth="820" frameHeight="726"/>
+	<SubTexture name="GF Cheer instance 10005" x="907" y="40" width="820" height="723" frameX="0" frameY="-3" frameWidth="820" frameHeight="726"/>
+	<SubTexture name="GF Cheer instance 10006" x="907" y="810" width="820" height="723" frameX="0" frameY="-3" frameWidth="820" frameHeight="726"/>
+	<SubTexture name="GF Cheer instance 10007" x="907" y="1580" width="820" height="723" frameX="0" frameY="-3" frameWidth="820" frameHeight="726"/>
+	<SubTexture name="GF Cheer instance 10008" x="907" y="1580" width="820" height="723" frameX="0" frameY="-3" frameWidth="820" frameHeight="726"/>
+	<SubTexture name="GF Cheer instance 10009" x="907" y="1580" width="820" height="723" frameX="0" frameY="-3" frameWidth="820" frameHeight="726"/>
+	<SubTexture name="GF Cheer instance 10010" x="907" y="1580" width="820" height="723" frameX="0" frameY="-3" frameWidth="820" frameHeight="726"/>
+	<SubTexture name="GF Cheer instance 10011" x="907" y="1580" width="820" height="723" frameX="0" frameY="-3" frameWidth="820" frameHeight="726"/>
+	<SubTexture name="GF Cheer instance 10012" x="907" y="1580" width="820" height="723" frameX="0" frameY="-3" frameWidth="820" frameHeight="726"/>
+	<SubTexture name="GF Cheer instance 10013" x="907" y="1580" width="820" height="723" frameX="0" frameY="-3" frameWidth="820" frameHeight="726"/>
+	<SubTexture name="GF Cheer instance 10014" x="907" y="1580" width="820" height="723" frameX="0" frameY="-3" frameWidth="820" frameHeight="726"/>
+	<SubTexture name="GF Cheer instance 10015" x="907" y="1580" width="820" height="723" frameX="0" frameY="-3" frameWidth="820" frameHeight="726"/>
+	<SubTexture name="GF Cheer instance 10016" x="907" y="1580" width="820" height="723" frameX="0" frameY="-3" frameWidth="820" frameHeight="726"/>
+	<SubTexture name="GF Cheer instance 10017" x="907" y="1580" width="820" height="723" frameX="0" frameY="-3" frameWidth="820" frameHeight="726"/>
+	<SubTexture name="GF Cheer instance 10018" x="907" y="1580" width="820" height="723" frameX="0" frameY="-3" frameWidth="820" frameHeight="726"/>
+	<SubTexture name="GF Cheer instance 10019" x="907" y="1580" width="820" height="723" frameX="0" frameY="-3" frameWidth="820" frameHeight="726"/>
+	<SubTexture name="GF Cheer instance 10020" x="907" y="1580" width="820" height="723" frameX="0" frameY="-3" frameWidth="820" frameHeight="726"/>
+	<SubTexture name="gf sad instance 10000" x="1774" y="1562" width="820" height="707" frameX="0" frameY="-7" frameWidth="820" frameHeight="714"/>
+	<SubTexture name="gf sad instance 10001" x="1774" y="1562" width="820" height="707" frameX="0" frameY="-7" frameWidth="820" frameHeight="714"/>
+	<SubTexture name="gf sad instance 10002" x="907" y="2350" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10003" x="907" y="2350" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10004" x="907" y="3111" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10005" x="907" y="3111" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10006" x="1774" y="40" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10007" x="1774" y="40" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10008" x="1774" y="801" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10009" x="1774" y="801" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10010" x="907" y="2350" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10011" x="907" y="2350" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10012" x="907" y="3111" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10013" x="907" y="3111" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10014" x="1774" y="40" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10015" x="1774" y="40" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10016" x="1774" y="801" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10017" x="1774" y="801" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10018" x="907" y="2350" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10019" x="907" y="2350" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10020" x="907" y="3111" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10021" x="907" y="3111" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10022" x="1774" y="40" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10023" x="1774" y="40" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10024" x="1774" y="801" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10025" x="1774" y="801" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10026" x="907" y="2350" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10027" x="907" y="2350" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10028" x="907" y="3111" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10029" x="907" y="3111" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10030" x="1774" y="40" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10031" x="1774" y="40" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10032" x="1774" y="801" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10033" x="1774" y="801" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10034" x="907" y="2350" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10035" x="907" y="2350" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10036" x="907" y="3111" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10037" x="907" y="3111" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10038" x="1774" y="40" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10039" x="1774" y="40" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10040" x="1774" y="801" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10041" x="1774" y="801" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10042" x="907" y="2350" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10043" x="907" y="2350" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10044" x="907" y="3111" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10045" x="907" y="3111" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10046" x="1774" y="40" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10047" x="1774" y="40" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10048" x="1774" y="801" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10049" x="1774" y="801" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10050" x="907" y="2350" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10051" x="907" y="2350" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10052" x="907" y="3111" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10053" x="907" y="3111" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10054" x="1774" y="40" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10055" x="1774" y="40" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10056" x="1774" y="801" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10057" x="1774" y="801" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10058" x="907" y="2350" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10059" x="907" y="2350" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10060" x="907" y="3111" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10061" x="907" y="3111" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10062" x="1774" y="40" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10063" x="1774" y="40" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10064" x="1774" y="801" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10065" x="1774" y="801" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10066" x="907" y="2350" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10067" x="907" y="2350" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10068" x="907" y="3111" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10069" x="907" y="3111" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10070" x="1774" y="40" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10071" x="1774" y="40" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10072" x="1774" y="801" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10073" x="1774" y="801" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10074" x="907" y="2350" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10075" x="907" y="2350" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10076" x="907" y="3111" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10077" x="907" y="3111" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10078" x="1774" y="40" width="820" height="714"/>
+	<SubTexture name="gf sad instance 10079" x="1774" y="40" width="820" height="714"/>
+</TextureAtlas>
