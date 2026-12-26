@@ -1,0 +1,89 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				50,
+				60
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "huggyridle"
+		},
+		{
+			"offsets": [
+				13,
+				87
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "huggyrup"
+		},
+		{
+			"offsets": [
+				32,
+				6
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "huggyrright"
+		},
+		{
+			"offsets": [
+				140,
+				30
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "huggyrdown"
+		},
+		{
+			"offsets": [
+				30,
+				50
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "huggyrleft"
+		},
+		{
+			"offsets": [
+				40,
+				70
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "monster",
+			"indices": [],
+			"name": "huggyrmonster"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/huggyr",
+	"position": [
+		0,
+		-100
+	],
+	"healthicon": "huggyr",
+	"flip_x": false,
+	"healthbar_colors": [
+		40,
+		40,
+		255
+	],
+	"camera_position": [
+		-160,
+		-200
+	],
+	"sing_duration": 4,
+	"scale": 1.4
+}

@@ -1,0 +1,144 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				1,
+				14
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "huggykillLEFT"
+		},
+		{
+			"offsets": [
+				-80,
+				-50
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "huggykillRIGHT"
+		},
+		{
+			"offsets": [
+				10,
+				30
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "huggykillUP"
+		},
+		{
+			"offsets": [
+				20,
+				-180
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "huggykillDOWN"
+		},
+		{
+			"offsets": [
+				0,
+				-40
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "kick",
+			"indices": [],
+			"name": "huggykillkick"
+		},
+		{
+			"offsets": [
+				-12,
+				-24
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "huggykillun-alt"
+		},
+		{
+			"offsets": [
+				-81,
+				-48
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle-alt",
+			"loop": false,
+			"name": "huggykillidle"
+		},
+		{
+			"offsets": [
+				141,
+				351
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP-alt",
+			"loop": false,
+			"name": "huggykillU-alt"
+		},
+		{
+			"offsets": [
+				80,
+				4
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT-alt",
+			"loop": false,
+			"name": "huggykillL-alt"
+		},
+		{
+			"offsets": [
+				170,
+				-20
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT-alt",
+			"loop": false,
+			"name": "huggykillR-alt"
+		},
+		{
+			"offsets": [
+				-80,
+				-180
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN-alt",
+			"loop": false,
+			"name": "huggykilld-alt"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/huggykill",
+	"position": [
+		0,
+		-40
+	],
+	"healthicon": "huggykill",
+	"flip_x": false,
+	"healthbar_colors": [
+		40,
+		40,
+		255
+	],
+	"camera_position": [
+		-160,
+		-200
+	],
+	"sing_duration": 4,
+	"scale": 1.4
+}
