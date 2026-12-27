@@ -1,0 +1,89 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				59,
+				0
+			],
+			"loop": true,
+			"fps": 18,
+			"anim": "idle",
+			"indices": [],
+			"name": "idle"
+		},
+		{
+			"offsets": [
+				224,
+				-9
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "left"
+		},
+		{
+			"offsets": [
+				-64,
+				11
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "right"
+		},
+		{
+			"offsets": [
+				67,
+				-40
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "down"
+		},
+		{
+			"offsets": [
+				-2,
+				49
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "up"
+		},
+		{
+			"offsets": [
+				26,
+				5
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "anim",
+			"indices": [],
+			"name": "anim"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/calamardo enojado",
+	"position": [
+		100,
+		150
+	],
+	"healthicon": "n",
+	"flip_x": true,
+	"healthbar_colors": [
+		0,
+		168,
+		116
+	],
+	"camera_position": [
+		-80,
+		200
+	],
+	"sing_duration": 6.1,
+	"scale": 1
+}

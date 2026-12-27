@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="BFblank.png"><SubTexture name="BF down0000" x="426.5" y="193.5" width="92.5" height="91.75" frameX="-51.25" frameY="-52.75" frameWidth="195" frameHeight="195" />
+<SubTexture name="BF down0001" x="340.5" y="434.25" width="91.25" height="89" frameX="-51.75" frameY="-55.5" frameWidth="195" frameHeight="195" />
+<SubTexture name="BF down0002" x="426.5" y="101.25" width="91" height="92.25" frameX="-52.25" frameY="-52.25" frameWidth="195" frameHeight="195" />
+<SubTexture name="BF down0003" x="521.5" y="288.75" width="90.75" height="95" frameX="-52.5" frameY="-49.5" frameWidth="195" frameHeight="195" />
+<SubTexture name="BF down0004" x="521.5" y="97.5" width="91" height="95.75" frameX="-52.25" frameY="-48.75" frameWidth="195" frameHeight="195" />
+<SubTexture name="BF idle0000" x="521.5" y="193.25" width="108.5" height="95.5" frameX="-42.75" frameY="-53" frameWidth="195" frameHeight="195" />
+<SubTexture name="BF idle0001" x="301.25" y="333" width="109" height="98.25" frameX="-42.75" frameY="-50.25" frameWidth="195" frameHeight="195" />
+<SubTexture name="BF idle0002" x="95.5" y="333" width="108.75" height="100.25" frameX="-43.25" frameY="-48.25" frameWidth="195" frameHeight="195" />
+<SubTexture name="BF idle0003" x="108.25" y="231.25" width="108.25" height="101.5" frameX="-43.75" frameY="-47" frameWidth="195" frameHeight="195" />
+<SubTexture name="BF idle0004" x="216.5" y="231.25" width="108.25" height="101.5" frameX="-44" frameY="-47" frameWidth="195" frameHeight="195" />
+<SubTexture name="BF idle0005" x="0" y="231.25" width="108.25" height="101.75" frameX="-44" frameY="-46.75" frameWidth="195" frameHeight="195" />
+<SubTexture name="BF idle0006" x="318.25" y="0" width="108.25" height="102" frameX="-44" frameY="-46.5" frameWidth="195" frameHeight="195" />
+<SubTexture name="BF idle0007" x="318.25" y="102" width="108.25" height="102" frameX="-44" frameY="-46.5" frameWidth="195" frameHeight="195" />
+<SubTexture name="BF idle0008" x="318.25" y="102" width="108.25" height="102" frameX="-44" frameY="-46.5" frameWidth="195" frameHeight="195" />
+<SubTexture name="BF idle0009" x="318.25" y="102" width="108.25" height="102" frameX="-44" frameY="-46.5" frameWidth="195" frameHeight="195" />
+<SubTexture name="BF left0000" x="204.25" y="333" width="97" height="99.75" frameX="-41.75" frameY="-48.5" frameWidth="195" frameHeight="195" />
+<SubTexture name="BF left0001" x="210.5" y="120.5" width="101.25" height="101.75" frameX="-36.25" frameY="-46.75" frameWidth="195" frameHeight="195" />
+<SubTexture name="BF left0002" x="324.75" y="231.25" width="95.75" height="101.25" frameX="-41.75" frameY="-47.25" frameWidth="195" frameHeight="195" />
+<SubTexture name="BF left0003" x="426.5" y="0" width="95" height="101.25" frameX="-44.25" frameY="-47.25" frameWidth="195" frameHeight="195" />
+<SubTexture name="BF left0004" x="0" y="333" width="95.5" height="101.25" frameX="-44.5" frameY="-47.25" frameWidth="195" frameHeight="195" />
+<SubTexture name="BF right0000" x="228" y="434.25" width="112.5" height="95.5" frameX="-51.5" frameY="-53" frameWidth="195" frameHeight="195" />
+<SubTexture name="BF right0001" x="0" y="434.25" width="117" height="97.25" frameX="-51.25" frameY="-51.25" frameWidth="195" frameHeight="195" />
+<SubTexture name="BF right0002" x="117" y="434.25" width="111" height="97" frameX="-52.75" frameY="-51.5" frameWidth="195" frameHeight="195" />
+<SubTexture name="BF right0003" x="410.25" y="333" width="109" height="97.5" frameX="-53" frameY="-51" frameWidth="195" frameHeight="195" />
+<SubTexture name="BF right0004" x="521.5" y="0" width="108.75" height="97.5" frameX="-53" frameY="-51" frameWidth="195" frameHeight="195" />
+<SubTexture name="BF up0000" x="212.25" y="0" width="106" height="114.5" frameX="-45.25" frameY="-43.75" frameWidth="195" frameHeight="195" />
+<SubTexture name="BF up0001" x="0" y="0" width="107.25" height="120.5" frameX="-42.75" frameY="-37.75" frameWidth="195" frameHeight="195" />
+<SubTexture name="BF up0002" x="107.25" y="0" width="105" height="116.75" frameX="-45.75" frameY="-41.5" frameWidth="195" frameHeight="195" />
+<SubTexture name="BF up0003" x="0" y="120.5" width="104.5" height="110.75" frameX="-46.5" frameY="-47.5" frameWidth="195" frameHeight="195" />
+<SubTexture name="BF up0004" x="104.5" y="120.5" width="106" height="109" frameX="-45.5" frameY="-49.25" frameWidth="195" frameHeight="195" />
+</TextureAtlas>

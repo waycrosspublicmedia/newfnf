@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="calamardo clarinete.png">
+	<!-- Created with Adobe Animate version 23.0.2.103 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="down0000" x="0" y="0" width="388" height="616"/>
+	<SubTexture name="down0001" x="388" y="0" width="388" height="616"/>
+	<SubTexture name="down0002" x="776" y="0" width="388" height="616"/>
+	<SubTexture name="down0003" x="1164" y="0" width="388" height="616"/>
+	<SubTexture name="down0004" x="1552" y="0" width="388" height="616"/>
+	<SubTexture name="down0005" x="1552" y="0" width="388" height="616"/>
+	<SubTexture name="idle0000" x="1940" y="0" width="439" height="639"/>
+	<SubTexture name="idle0001" x="2379" y="0" width="439" height="639"/>
+	<SubTexture name="idle0002" x="2818" y="0" width="439" height="639"/>
+	<SubTexture name="idle0003" x="3257" y="0" width="439" height="639"/>
+	<SubTexture name="idle0004" x="0" y="639" width="439" height="639"/>
+	<SubTexture name="idle0005" x="439" y="639" width="439" height="639"/>
+	<SubTexture name="idle0006" x="878" y="639" width="439" height="639"/>
+	<SubTexture name="idle0007" x="878" y="639" width="439" height="639"/>
+	<SubTexture name="idle0008" x="878" y="639" width="439" height="639"/>
+	<SubTexture name="idle0009" x="878" y="639" width="439" height="639"/>
+	<SubTexture name="left0000" x="1317" y="639" width="536" height="595"/>
+	<SubTexture name="left0001" x="1853" y="639" width="536" height="595"/>
+	<SubTexture name="left0002" x="2389" y="639" width="536" height="595"/>
+	<SubTexture name="left0003" x="2925" y="639" width="536" height="595"/>
+	<SubTexture name="left0004" x="3461" y="639" width="536" height="595"/>
+	<SubTexture name="left0005" x="0" y="1278" width="536" height="595"/>
+	<SubTexture name="right0000" x="536" y="1278" width="409" height="640"/>
+	<SubTexture name="right0001" x="945" y="1278" width="409" height="640"/>
+	<SubTexture name="right0002" x="1354" y="1278" width="409" height="640"/>
+	<SubTexture name="right0003" x="1763" y="1278" width="409" height="640"/>
+	<SubTexture name="right0004" x="2172" y="1278" width="409" height="640"/>
+	<SubTexture name="right0005" x="2581" y="1278" width="409" height="640"/>
+	<SubTexture name="right0006" x="2581" y="1278" width="409" height="640"/>
+	<SubTexture name="up0000" x="2990" y="1278" width="495" height="631"/>
+	<SubTexture name="up0001" x="3485" y="1278" width="495" height="631"/>
+	<SubTexture name="up0002" x="0" y="1918" width="495" height="631"/>
+	<SubTexture name="up0003" x="495" y="1918" width="495" height="631"/>
+	<SubTexture name="up0004" x="990" y="1918" width="495" height="631"/>
+	<SubTexture name="up0005" x="990" y="1918" width="495" height="631"/>
+</TextureAtlas>

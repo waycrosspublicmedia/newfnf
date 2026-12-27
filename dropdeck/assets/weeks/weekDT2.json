@@ -1,0 +1,31 @@
+{
+	"storyName": "Part 1",
+	"difficulties": "Hard",
+	"hideFreeplay": false,
+	"weekBackground": "part1",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"weekBefore": "week7",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"songs": [
+		[
+			"Drop to the Deck",
+			"bob",
+			[
+				30,
+				97,
+				2
+			]
+		]
+	],
+	"hideStoryMode": true,
+	"weekName": "Part1"
+}
