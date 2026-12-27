@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Steve.png">
+<SubTexture name="Steve Idle0000" x="0" y="320" width="70" height="87" frameX="-331" frameY="-153" frameWidth="550" frameHeight="300" />
+<SubTexture name="Steve Idle0001" x="307" y="225" width="70" height="90" frameX="-330" frameY="-150" frameWidth="550" frameHeight="300" />
+<SubTexture name="Steve Idle0002" x="0" y="225" width="68" height="95" frameX="-334" frameY="-146" frameWidth="550" frameHeight="300" />
+<SubTexture name="Steve Idle0003" x="242" y="97" width="68" height="96" frameX="-335" frameY="-145" frameWidth="550" frameHeight="300" />
+<SubTexture name="Steve Idle0004" x="314" y="0" width="67" height="96" frameX="-336" frameY="-145" frameWidth="550" frameHeight="300" />
+<SubTexture name="Steve Idle0005" x="62" y="127" width="67" height="97" frameX="-336" frameY="-144" frameWidth="550" frameHeight="300" />
+<SubTexture name="Steve Left0000" x="68" y="225" width="82" height="95" frameX="-315" frameY="-149" frameWidth="550" frameHeight="300" />
+<SubTexture name="Steve Left0001" x="150" y="225" width="75" height="95" frameX="-322" frameY="-148" frameWidth="550" frameHeight="300" />
+<SubTexture name="Steve Down0000" x="136" y="320" width="68" height="81" frameX="-357" frameY="-165" frameWidth="550" frameHeight="300" />
+<SubTexture name="Steve Down0001" x="314" y="96" width="66" height="86" frameX="-354" frameY="-158" frameWidth="550" frameHeight="300" />
+<SubTexture name="Steve Up0000" x="0" y="0" width="41" height="127" frameX="-361" frameY="-114" frameWidth="550" frameHeight="300" />
+<SubTexture name="Steve Up0001" x="82" y="0" width="49" height="122" frameX="-356" frameY="-119" frameWidth="550" frameHeight="300" />
+<SubTexture name="Steve Right0000" x="129" y="127" width="72" height="97" frameX="-369" frameY="-149" frameWidth="550" frameHeight="300" />
+<SubTexture name="Steve Right0001" x="180" y="0" width="62" height="98" frameX="-367" frameY="-147" frameWidth="550" frameHeight="300" />
+<SubTexture name="Steve Missing Left0000" x="225" y="225" width="82" height="95" frameX="-315" frameY="-149" frameWidth="550" frameHeight="300" />
+<SubTexture name="Steve Missing Left0001" x="381" y="0" width="75" height="95" frameX="-322" frameY="-148" frameWidth="550" frameHeight="300" />
+<SubTexture name="Steve Missing Down0000" x="204" y="320" width="68" height="81" frameX="-357" frameY="-165" frameWidth="550" frameHeight="300" />
+<SubTexture name="Steve Missing Down0001" x="70" y="320" width="66" height="86" frameX="-354" frameY="-158" frameWidth="550" frameHeight="300" />
+<SubTexture name="Steve Missing Up0000" x="41" y="0" width="41" height="127" frameX="-361" frameY="-114" frameWidth="550" frameHeight="300" />
+<SubTexture name="Steve Missing Up0001" x="131" y="0" width="49" height="122" frameX="-356" frameY="-119" frameWidth="550" frameHeight="300" />
+<SubTexture name="Steve Missing Right0000" x="242" y="0" width="72" height="97" frameX="-369" frameY="-149" frameWidth="550" frameHeight="300" />
+<SubTexture name="Steve Missing Right0001" x="0" y="127" width="62" height="98" frameX="-367" frameY="-147" frameWidth="550" frameHeight="300" />
+<SubTexture name="Steve Bugged0000" x="381" y="95" width="69" height="93" frameX="-342" frameY="-148" frameWidth="550" frameHeight="300" />
+<SubTexture name="Steve Bugged0001" x="381" y="188" width="69" height="93" frameX="-342" frameY="-148" frameWidth="550" frameHeight="300" />
+</TextureAtlas>

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="logoBumpin.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="logo bumpin0000" x="5" y="5" width="955" height="796"/>
+	<SubTexture name="logo bumpin0001" x="5" y="5" width="955" height="796"/>
+	<SubTexture name="logo bumpin0002" x="965" y="5" width="889" height="741" frameX="-33" frameY="-28" frameWidth="955" frameHeight="796"/>
+	<SubTexture name="logo bumpin0003" x="965" y="5" width="889" height="741" frameX="-33" frameY="-28" frameWidth="955" frameHeight="796"/>
+	<SubTexture name="logo bumpin0004" x="5" y="806" width="875" height="730" frameX="-40" frameY="-33" frameWidth="955" frameHeight="796"/>
+	<SubTexture name="logo bumpin0005" x="5" y="806" width="875" height="730" frameX="-40" frameY="-33" frameWidth="955" frameHeight="796"/>
+	<SubTexture name="logo bumpin0006" x="885" y="806" width="871" height="726" frameX="-42" frameY="-35" frameWidth="955" frameHeight="796"/>
+	<SubTexture name="logo bumpin0007" x="885" y="806" width="871" height="726" frameX="-42" frameY="-35" frameWidth="955" frameHeight="796"/>
+</TextureAtlas>

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Pixelator.png">
+<SubTexture name="Pixelator Idle0000" x="0" y="0" width="612" height="367" frameX="0" frameY="0" frameWidth="612" frameHeight="367" />
+<SubTexture name="Pixelator Appear0000" x="612" y="0" width="612" height="367" frameX="0" frameY="0" frameWidth="612" frameHeight="367" />
+<SubTexture name="Pixelator Appear0001" x="0" y="367" width="612" height="367" frameX="0" frameY="0" frameWidth="612" frameHeight="367" />
+<SubTexture name="Pixelator Appear0002" x="612" y="367" width="612" height="367" frameX="0" frameY="0" frameWidth="612" frameHeight="367" />
+<SubTexture name="Pixelator Appear0003" x="0" y="734" width="612" height="367" frameX="0" frameY="0" frameWidth="612" frameHeight="367" />
+</TextureAtlas>

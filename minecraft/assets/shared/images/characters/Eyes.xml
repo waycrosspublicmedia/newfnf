@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Eyes.png">
+<SubTexture name="Eyes Idle0000" x="0" y="0" width="496" height="248" frameX="-36" frameY="-42" frameWidth="600" frameHeight="365" />
+<SubTexture name="Eyes Idle0001" x="0" y="248" width="492" height="246" frameX="-38" frameY="-43" frameWidth="600" frameHeight="365" />
+</TextureAtlas>

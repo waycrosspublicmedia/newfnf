@@ -1,0 +1,32 @@
+{
+	"storyName": "err.type=null",
+	"difficulties": "null",
+	"hideFreeplay": false,
+	"weekBackground": "null",
+	"weekBefore": "tutorial",
+	"freeplayColor": [
+		0,
+		0,
+		0
+	],
+	"startUnlocked": true,
+	"hideStoryMode": false,
+	"songs": [
+		[
+			"null",
+			"face",
+			[
+				0,
+				0,
+				0
+			]
+		]
+	],
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"hiddenUntilUnlocked": false,
+	"weekName": "err.type=null"
+}
