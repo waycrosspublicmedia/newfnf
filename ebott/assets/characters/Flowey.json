@@ -1,0 +1,474 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-1,
+				4
+			],
+			"anim": "idle-end",
+			"fps": 24,
+			"name": "idle instance 1",
+			"indices": [
+				15,
+				16
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				9,
+				46
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "up instance 1",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				9,
+				46
+			],
+			"anim": "singUP-end",
+			"fps": 24,
+			"name": "up instance 1",
+			"indices": [
+				10,
+				11,
+				12,
+				13
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-1,
+				-6
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "right instance 1",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-1,
+				-6
+			],
+			"anim": "singRIGHT-end",
+			"fps": 24,
+			"name": "right instance 1",
+			"indices": [
+				10,
+				11,
+				12,
+				13
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				-5
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "down instance 1",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				-5
+			],
+			"anim": "singDOWN-end",
+			"fps": 24,
+			"name": "down instance 1",
+			"indices": [
+				10,
+				11,
+				12,
+				13
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				66,
+				11
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "left instance 1",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				66,
+				11
+			],
+			"anim": "singLEFT-end",
+			"fps": 24,
+			"name": "left instance 1",
+			"indices": [
+				10,
+				11,
+				12,
+				13
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-1,
+				4
+			],
+			"anim": "idle-eye-end",
+			"fps": 24,
+			"name": "idle-eye instance 1",
+			"indices": [
+				15,
+				16
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				9,
+				46
+			],
+			"anim": "singUP-eye",
+			"fps": 24,
+			"name": "up-eye instance 1",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				9,
+				46
+			],
+			"anim": "singUP-eye-end",
+			"fps": 24,
+			"name": "up-eye instance 1",
+			"indices": [
+				10,
+				11,
+				12,
+				13
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-1,
+				-6
+			],
+			"anim": "singRIGHT-eye",
+			"fps": 24,
+			"name": "right-eye instance 1",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-1,
+				-6
+			],
+			"anim": "singRIGHT-eye-end",
+			"fps": 24,
+			"name": "right-eye instance 1",
+			"indices": [
+				10,
+				11,
+				12,
+				13
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				-5
+			],
+			"anim": "singDOWN-eye",
+			"fps": 24,
+			"name": "down-eye instance 1",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				-5
+			],
+			"anim": "singDOWN-eye-end",
+			"fps": 24,
+			"name": "down-eye instance 1",
+			"indices": [
+				10,
+				11,
+				12,
+				13
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				66,
+				11
+			],
+			"anim": "singLEFT-eye",
+			"fps": 24,
+			"name": "left-eye instance 1",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				66,
+				11
+			],
+			"anim": "singLEFT-eye-end",
+			"fps": 24,
+			"name": "left-eye instance 1",
+			"indices": [
+				10,
+				11,
+				12,
+				13
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-1,
+				4
+			],
+			"anim": "idle-giggity-end",
+			"fps": 24,
+			"name": "idle-giggity instance 1",
+			"indices": [
+				15,
+				16
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				9,
+				46
+			],
+			"anim": "singUP-alt",
+			"fps": 24,
+			"name": "up-alt instance 1",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				9,
+				46
+			],
+			"anim": "singUP-alt-end",
+			"fps": 24,
+			"name": "up-alt instance 1",
+			"indices": [
+				10,
+				11,
+				12,
+				13
+			]
+		},
+		{
+			"offsets": [
+				-1,
+				4
+			],
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				9,
+				10
+			],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "idle instance 1"
+		},
+		{
+			"offsets": [
+				-1,
+				4
+			],
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				9,
+				10
+			],
+			"fps": 24,
+			"anim": "idle-eye",
+			"loop": false,
+			"name": "idle-eye instance 1"
+		},
+		{
+			"offsets": [
+				-1,
+				4
+			],
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				9,
+				10
+			],
+			"fps": 24,
+			"anim": "idle-giggity",
+			"loop": false,
+			"name": "idle-giggity instance 1"
+		}
+	],
+	"healthbar_colors": [
+		255,
+		195,
+		0
+	],
+	"no_antialiasing": false,
+	"image": "characters/Flowey the Flower New",
+	"position": [
+		110,
+		405
+	],
+	"flip_x": false,
+	"camera_position": [
+		0,
+		20
+	],
+	"sing_duration": 4,
+	"scale": 1,
+    "healthicon": "flowey",
+	"_editor_isPlayer": false
+}

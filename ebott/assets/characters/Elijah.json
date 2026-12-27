@@ -1,0 +1,178 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [-23, 130],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "right",
+			"indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+		},
+		{
+			"loop": false,
+			"offsets": [-23, 130],
+			"anim": "singRIGHT-end",
+			"fps": 24,
+			"name": "right",
+			"indices": [10, 11, 12, 13]
+		},
+		{
+			"loop": false,
+			"offsets": [8, 185],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "up",
+			"indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+		},
+		{
+			"loop": false,
+			"offsets": [8, 185],
+			"anim": "singUP-end",
+			"fps": 24,
+			"name": "up",
+			"indices": [10, 11, 12, 13]
+		},
+		{
+			"loop": false,
+			"offsets": [52, 95],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "down",
+			"indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+		},
+		{
+			"loop": false,
+			"offsets": [52, 95],
+			"anim": "singDOWN-end",
+			"fps": 24,
+			"name": "down",
+			"indices": [10, 11, 12, 13]
+		},
+		{
+			"loop": false,
+			"offsets": [120, 129],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "left",
+			"indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+		},
+		{
+			"loop": false,
+			"offsets": [120, 129],
+			"anim": "singLEFT-end",
+			"fps": 24,
+			"name": "left",
+			"indices": [10, 11, 12, 13]
+		},
+		{
+			"offsets": [-24, 104],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"indices": [],
+			"name": "right miss"
+		},
+		{
+			"offsets": [6, 180],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUPmiss",
+			"indices": [],
+			"name": "up miss"
+		},
+		{
+			"offsets": [51, 55],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWNmiss",
+			"indices": [],
+			"name": "down miss"
+		},
+		{
+			"offsets": [121, 121],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"indices": [],
+			"name": "left miss"
+		},
+		{
+			"offsets": [0, 140],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle-end",
+			"indices": [15, 16],
+			"name": "Idle"
+		},
+		{
+			"loop": false,
+			"offsets": [-39, 127],
+			"anim": "singRIGHT-hum",
+			"fps": 24,
+			"name": "right humming",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-11, 157],
+			"anim": "singUP-hum",
+			"fps": 24,
+			"name": "up humming",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [39, 42],
+			"anim": "singDOWN-hum",
+			"fps": 24,
+			"name": "down humming",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [78, 118],
+			"anim": "singLEFT-hum",
+			"fps": 24,
+			"name": "left humming",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [0, 140],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Idle",
+			"indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+		},
+		{
+			"offsets": [8, 185],
+			"indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+			"fps": 24,
+			"anim": "singUP-alt",
+			"loop": false,
+			"name": "yelling"
+		},
+		{
+			"offsets": [8, 185],
+			"indices": [10, 11, 12, 13],
+			"fps": 24,
+			"anim": "singUP-alt-end",
+			"loop": false,
+			"name": "yelling"
+		}
+	],
+    "healthbar_colors": [
+		49,
+		176,
+		209
+	],
+	"no_antialiasing": false,
+	"image": "characters/Elijah",
+	"position": [30, 240],
+	"flip_x": true,
+	"camera_position": [-80, -60],
+	"sing_duration": 4,
+	"scale": 1,
+    "healthicon": "bf",
+	"_editor_isPlayer": true
+}

@@ -1,0 +1,16 @@
+{
+	"songs": [
+		["Radiance", null, [165, 0, 77]],
+		["Flourish", null, [165, 0, 77]]
+	],
+
+	"difficulties": "Normal",
+
+	"storyName": "",
+	"weekBefore": "tutorial",
+	"weekName": "Tutorial",
+	"startUnlocked": true,
+
+	"hideStoryMode": false,
+	"hideFreeplay": false
+}
