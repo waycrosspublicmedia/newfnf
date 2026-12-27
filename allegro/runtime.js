@@ -131,10 +131,9 @@
   api.save = index.name || ''; api.fonts = index.fonts || {};
   const mobile = api.mobile = new URLSearchParams(location.search).has('mobile') || $('touch-option').checked;
   let done = 0; const total = index.packs.length + 1;
-  const fonts = Object.entries(api.fonts).map(([file, name]) => {
-   const face = new FontFace(name[0], `url("${new URL(api.url(file), document.baseURI)}")`);
-   document.fonts.add(face);
-   return face.load().catch(e => console.warn('Font not loaded: ' + file, e));
+  const fonts = Object.entries(api.fonts).map(async ([file, name]) => {
+   try { const face = new FontFace(name[0], await (await sturdy(api.url(file))).arrayBuffer()); document.fonts.add(face); await face.load(); }
+   catch (e) { console.warn('Font not loaded: ' + file, e); }
   });
   await Promise.all([...index.packs.map(async p => { Object.assign(api.texts, await get(p)); api.boot(++done / total); }), Promise.all(fonts).then(() => api.boot(++done / total))]);
   startMenus();
