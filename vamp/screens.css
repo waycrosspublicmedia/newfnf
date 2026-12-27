@@ -1,0 +1,24 @@
+:root{--main:#c4183c;--edge:#5a0418;--ink:#fff;--shade:#000a}
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#000;color:#fff;font-family:system-ui,sans-serif;touch-action:none}
+[hidden]{display:none!important}#openfl-content{width:100%;height:100%;background:#000}
+#start,#loading{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:20px;background:linear-gradient(120deg,var(--shade),#0006),url("boot-bg.jpg") center/cover}
+.start-content{display:flex;align-items:center;justify-content:center;gap:clamp(16px,5vw,70px);max-width:1100px;width:100%}
+.mod-logo{flex:1 1 0;min-width:0;max-width:560px;max-height:66vh;object-fit:contain;filter:drop-shadow(0 12px 18px #000a)}
+.start-actions{flex:0 0 auto;width:min(80vw,300px);display:grid;gap:14px;justify-items:center;text-align:center}
+#play{width:100%;padding:16px;font:800 26px system-ui,sans-serif;color:var(--ink);background:var(--main);border:0;border-radius:12px;cursor:pointer;box-shadow:0 6px 0 var(--edge)}
+#play:hover{filter:brightness(1.08)}#play:active{transform:translateY(4px);box-shadow:0 2px 0 var(--edge)}#play:disabled{cursor:progress;opacity:.8;font-size:20px}
+#play:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.touch{display:flex;gap:10px;align-items:center;font-size:16px;padding:8px;cursor:pointer;text-shadow:0 1px 3px #000}.touch input{width:20px;height:20px;accent-color:var(--main)}
+.credit{margin:0;font-size:14px;opacity:.9;text-shadow:0 1px 3px #000}
+#loading{place-items:end stretch;background:linear-gradient(transparent 55%,#000c)}
+.card{width:100%;display:grid;gap:8px;padding-bottom:env(safe-area-inset-bottom)}
+.load-stats{display:flex;justify-content:space-between;font:600 14px system-ui;font-variant-numeric:tabular-nums;text-shadow:0 1px 3px #000}
+/* The Codename ports' loading screen: the picture, a black bar that fills up, and how much has arrived. */
+html #loading .card{gap:6px!important;padding:14px 11.7vw max(10px,env(safe-area-inset-bottom))!important;background:color-mix(in srgb,var(--dt-dark,#111) 90%,transparent)}
+.load-bar{height:clamp(14px,3.4vh,26px);padding:clamp(3px,.7vh,5px);background:#000}.load-bar i{display:block;height:100%;width:100%;transform:scaleX(0);transform-origin:left;background:var(--dt-accent,var(--main));transition:transform .12s linear}
+#load-text{font:clamp(12px,2.4vh,18px) DTMod,system-ui,sans-serif;text-align:center;font-variant-numeric:tabular-nums;text-shadow:0 0 2px #000,0 1px 3px #000;min-height:1.3em}
+@keyframes bump{20%{transform:translateX(10px)}45%{transform:translateX(-8px)}70%{transform:translateX(5px)}}#loading.bump{animation:bump .22s}
+.build{margin:0;font-size:12px;opacity:.8}
+#error{position:fixed;inset:auto 0 0;max-height:50vh;overflow:auto;z-index:40;margin:0;background:#4e1020;color:#fff;padding:16px;white-space:pre-wrap;font:14px monospace}
+@media(max-aspect-ratio:1/1){.start-content{flex-direction:column}.mod-logo{flex:none;max-height:45vh;width:88%}}
+@media(max-height:420px){.mod-logo{max-height:84vh}#play{padding:11px;font-size:22px}}
