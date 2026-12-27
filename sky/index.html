@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>VS. Sky: Reborn</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="game-build" content="8d20e7ce30">
+<meta name="game-stamp" content="Build 8 | Dec 26, 2026, 11:53 PM">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="screens.css?v=8d20e7ce30">
+<!--dt--><link rel="stylesheet" href="diesmos-theme/theme.css?v=a0bc5faf27"><style>@font-face{font-family:DTMod;src:url("diesmos-theme/font.ttf?v=a0bc5faf27");font-display:swap}:root{--dt-accent:#e0a4ff;--dt-dark:#1e0a2e;--dt-start-img:url("start.webp?v=a0bc5faf27");--dt-load-img:url("loading.webp?v=a0bc5faf27")}</style><script>window.DIESMOS_THEME={"name": "VS. Sky: Reborn", "tag": "She loves you. A lot.", "startSel": "#start", "start": true, "base": "diesmos-theme/", "rev": "a0bc5faf27"}</script><script src="diesmos-theme/theme.js?v=a0bc5faf27" defer></script><!--/dt--></head>
+<body>
+<div id="openfl-content"></div>
+<section id="start">
+ <div class="start-content">
+  <img class="mod-logo" src="logo.png" alt="VS. Sky: Reborn">
+  <div class="start-actions">
+   <button id="play" disabled>Loading</button>
+   <label class="touch"><input type="checkbox" id="touch-option"> Mobile touch controls</label>
+   <label class="touch"><input type="checkbox" id="potato-option"> Potato sprites (less memory, blurrier)</label>
+   <label class="touch"><input type="checkbox" id="shaders-option"> Disable shaders</label>
+   <p class="credit">Ported by Diesmos Games</p>
+   <p class="build">Build 8 | Dec 26, 2026, 11:53 PM</p>
+  </div>
+ </div>
+</section>
+<section id="loading" hidden>
+ <div class="card"><div class="load-bar"><i id="progress"></i></div><div id="load-text"></div></div>
+</section>
+<pre id="error" hidden></pre>
+<script src="runtime.js?v=8d20e7ce30"></script>
+</body>
+</html>
