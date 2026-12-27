@@ -1,0 +1,9 @@
+﻿<?xml version="0.25" encoding="utf-8"?>
+<TextureAtlas imagePath="Crazy-Racing.png">
+	<!-- Created with Adobe Animate version 22.0.4.185 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="humo0000" x="0.5" y="0.5" width="228.25" height="34.25" frameX="0" frameY="-7.25" frameWidth="231.75" frameHeight="41.5"/>
+	<SubTexture name="humo0001" x="0.5" y="36.5" width="222.5" height="31.75" frameX="-7.5" frameY="-5.75" frameWidth="231.75" frameHeight="41.5"/>
+	<SubTexture name="humo0002" x="0.5" y="70" width="228.5" height="35" frameX="-2.5" frameY="-2" frameWidth="231.75" frameHeight="41.5"/>
+	<SubTexture name="humo0003" x="0.5" y="106.75" width="229.5" height="38.5" frameX="-2.25" frameY="0" frameWidth="231.75" frameHeight="41.5"/>
+</TextureAtlas>

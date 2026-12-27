@@ -1,0 +1,20 @@
+﻿<?xml version="0.5" encoding="utf-8"?>
+<TextureAtlas imagePath="aplausos.png">
+	<!-- Created with Adobe Animate version 22.0.4.185 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="applause0000" x="1" y="1" width="754" height="223.5" frameX="0" frameY="-290" frameWidth="754" frameHeight="513.5"/>
+	<SubTexture name="applause0001" x="758.5" y="1" width="702" height="223.5" frameX="-26" frameY="-233.5" frameWidth="754" frameHeight="513.5"/>
+	<SubTexture name="applause0002" x="1464" y="1" width="682.5" height="223" frameX="-35.5" frameY="-162" frameWidth="754" frameHeight="513.5"/>
+	<SubTexture name="applause0003" x="1" y="228" width="682.5" height="216.5" frameX="-34.5" frameY="-168.5" frameWidth="754" frameHeight="513.5"/>
+	<SubTexture name="applause0004" x="687" y="228" width="682.5" height="383.5" frameX="-35.5" frameY="-1.5" frameWidth="754" frameHeight="513.5"/>
+	<SubTexture name="applause0005" x="1373" y="228" width="688.5" height="385.5" frameX="-35.5" frameY="0" frameWidth="754" frameHeight="513.5"/>
+	<SubTexture name="applause0006" x="1" y="617" width="683" height="388.5" frameX="-35.5" frameY="0" frameWidth="754" frameHeight="513.5"/>
+	<SubTexture name="applause0007" x="687.5" y="617" width="682.5" height="384" frameX="-35.5" frameY="-1.5" frameWidth="754" frameHeight="513.5"/>
+	<SubTexture name="applause0008" x="1373.5" y="617" width="682.5" height="383.5" frameX="-35.5" frameY="-1.5" frameWidth="754" frameHeight="513.5"/>
+	<SubTexture name="applause0009" x="1" y="1009" width="684" height="383.5" frameX="-35.5" frameY="-1.5" frameWidth="754" frameHeight="513.5"/>
+	<SubTexture name="applause0010" x="688.5" y="1009" width="682.5" height="383.5" frameX="-35.5" frameY="-1.5" frameWidth="754" frameHeight="513.5"/>
+	<SubTexture name="applause0011" x="1374.5" y="1009" width="682.5" height="383.5" frameX="-35.5" frameY="-1.5" frameWidth="754" frameHeight="513.5"/>
+	<SubTexture name="applause0012" x="1" y="1396" width="682.5" height="383.5" frameX="-35.5" frameY="-1.5" frameWidth="754" frameHeight="513.5"/>
+	<SubTexture name="applause0013" x="687" y="1396" width="683.5" height="384" frameX="-35.5" frameY="-1" frameWidth="754" frameHeight="513.5"/>
+	<SubTexture name="applause0014" x="1374" y="1396" width="682.5" height="383.5" frameX="-35.5" frameY="-1.5" frameWidth="754" frameHeight="513.5"/>
+</TextureAtlas>

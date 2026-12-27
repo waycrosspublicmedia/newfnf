@@ -1,0 +1,9 @@
+<?xml version="0.5" encoding="utf-8"?>
+<TextureAtlas imagePath="buildings.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="buildings0000" x="962" y="535.5" width="962" height="535.5" frameX="1" frameY="-5.5" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="buildings0001" x="0" y="0" width="962" height="535.5" frameX="1" frameY="-5.5" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="buildings0002" x="962" y="0" width="962" height="535.5" frameX="1" frameY="-5.5" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="buildings0003" x="0" y="535.5" width="962" height="535.5" frameX="1" frameY="-5.5" frameWidth="960" frameHeight="540"/>
+</TextureAtlas>

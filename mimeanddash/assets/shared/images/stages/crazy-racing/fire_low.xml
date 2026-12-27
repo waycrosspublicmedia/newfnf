@@ -1,0 +1,12 @@
+﻿<?xml version="0.5" encoding="utf-8"?>
+<TextureAtlas imagePath="Crazy-Racing.png">
+	<!-- Created with Adobe Animate version 22.0.4.185 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="fire0000" x="1" y="1" width="127.5" height="48" frameX="0" frameY="-12" frameWidth="137.5" frameHeight="71"/>
+	<SubTexture name="fire0001" x="132" y="1" width="137" height="43" frameX="-0.5" frameY="-15" frameWidth="137.5" frameHeight="71"/>
+	<SubTexture name="fire0002" x="1" y="52.5" width="137" height="41" frameX="-0.5" frameY="-16.5" frameWidth="137.5" frameHeight="71"/>
+	<SubTexture name="fire0003" x="1" y="52.5" width="137" height="41" frameX="-0.5" frameY="-16.5" frameWidth="137.5" frameHeight="71"/>
+	<SubTexture name="fire0004" x="141.5" y="52.5" width="116.5" height="48" frameX="-0.5" frameY="-13" frameWidth="137.5" frameHeight="71"/>
+	<SubTexture name="fire0005" x="1" y="104" width="110.5" height="71" frameX="-0.5" frameY="0" frameWidth="137.5" frameHeight="71"/>
+	<SubTexture name="fire0006" x="115" y="104" width="112.5" height="51.5" frameX="-0.5" frameY="-10.5" frameWidth="137.5" frameHeight="71"/>
+</TextureAtlas>

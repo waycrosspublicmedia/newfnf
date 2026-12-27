@@ -1,0 +1,47 @@
+﻿<?xml version="0.25" encoding="utf-8"?>
+<TextureAtlas imagePath="mimas v1.png">
+	<!-- Created with Adobe Animate version 22.0.4.185 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="idle0000" x="0.5" y="0.5" width="162" height="118.5" frameX="-0.25" frameY="0" frameWidth="165.5" frameHeight="118.5"/>
+	<SubTexture name="idle0001" x="164.25" y="0.5" width="162" height="118.5" frameX="-0.25" frameY="0" frameWidth="165.5" frameHeight="118.5"/>
+	<SubTexture name="idle0002" x="328" y="0.5" width="164.75" height="115" frameX="-0.25" frameY="-3.5" frameWidth="165.5" frameHeight="118.5"/>
+	<SubTexture name="idle0003" x="494.5" y="0.5" width="164.75" height="115" frameX="-0.25" frameY="-3.5" frameWidth="165.5" frameHeight="118.5"/>
+	<SubTexture name="idle0004" x="661" y="0.5" width="165.25" height="113.25" frameX="-0.25" frameY="-5.25" frameWidth="165.5" frameHeight="118.5"/>
+	<SubTexture name="idle0005" x="828" y="0.5" width="165.25" height="113.25" frameX="-0.25" frameY="-5.25" frameWidth="165.5" frameHeight="118.5"/>
+	<SubTexture name="idle0006" x="0.5" y="120.75" width="162" height="114.25" frameX="-0.25" frameY="-4" frameWidth="165.5" frameHeight="118.5"/>
+	<SubTexture name="idle0007" x="164.25" y="120.75" width="162" height="114.25" frameX="-0.25" frameY="-4" frameWidth="165.5" frameHeight="118.5"/>
+	<SubTexture name="idle0008" x="328" y="120.75" width="160.25" height="117.75" frameX="0" frameY="-0.5" frameWidth="165.5" frameHeight="118.5"/>
+	<SubTexture name="idle0009" x="490" y="120.75" width="160.25" height="117.75" frameX="0" frameY="-0.5" frameWidth="165.5" frameHeight="118.5"/>
+	<SubTexture name="idle0010" x="652" y="120.75" width="160.25" height="117.75" frameX="0" frameY="-0.5" frameWidth="165.5" frameHeight="118.5"/>
+	<SubTexture name="idle0011" x="814" y="120.75" width="160.25" height="117.75" frameX="0" frameY="-0.5" frameWidth="165.5" frameHeight="118.5"/>
+	<SubTexture name="idle0012" x="0.5" y="240.25" width="160.25" height="117.75" frameX="0" frameY="-0.5" frameWidth="165.5" frameHeight="118.5"/>
+	<SubTexture name="idle0013" x="162.5" y="240.25" width="160.25" height="117.75" frameX="0" frameY="-0.5" frameWidth="165.5" frameHeight="118.5"/>
+	<SubTexture name="shift0000" x="324.5" y="240.25" width="139.5" height="135.25" frameX="-0.25" frameY="-0.75" frameWidth="141.5" frameHeight="136"/>
+	<SubTexture name="shift0001" x="465.75" y="240.25" width="139.5" height="135.25" frameX="-0.25" frameY="-0.75" frameWidth="141.5" frameHeight="136"/>
+	<SubTexture name="shift0002" x="607" y="240.25" width="141.25" height="130.25" frameX="-0.25" frameY="-5.25" frameWidth="141.5" frameHeight="136"/>
+	<SubTexture name="shift0003" x="750" y="240.25" width="141.25" height="130.25" frameX="-0.25" frameY="-5.25" frameWidth="141.5" frameHeight="136"/>
+	<SubTexture name="shift0004" x="0.5" y="377.25" width="140.75" height="126.25" frameX="0" frameY="-9" frameWidth="141.5" frameHeight="136"/>
+	<SubTexture name="shift0005" x="143" y="377.25" width="140.75" height="126.25" frameX="0" frameY="-9" frameWidth="141.5" frameHeight="136"/>
+	<SubTexture name="shift0006" x="285.5" y="377.25" width="136.5" height="132" frameX="-0.25" frameY="-3.5" frameWidth="141.5" frameHeight="136"/>
+	<SubTexture name="shift0007" x="423.75" y="377.25" width="136.5" height="132" frameX="-0.25" frameY="-3.5" frameWidth="141.5" frameHeight="136"/>
+	<SubTexture name="shift0008" x="562" y="377.25" width="136.25" height="135.5" frameX="-0.25" frameY="0" frameWidth="141.5" frameHeight="136"/>
+	<SubTexture name="shift0009" x="700" y="377.25" width="136.25" height="135.5" frameX="-0.25" frameY="0" frameWidth="141.5" frameHeight="136"/>
+	<SubTexture name="shift0010" x="838" y="377.25" width="136.25" height="135.5" frameX="-0.25" frameY="0" frameWidth="141.5" frameHeight="136"/>
+	<SubTexture name="shift0011" x="0.5" y="514.5" width="136.25" height="135.5" frameX="-0.25" frameY="0" frameWidth="141.5" frameHeight="136"/>
+	<SubTexture name="shift0012" x="138.5" y="514.5" width="136.25" height="135.5" frameX="-0.25" frameY="0" frameWidth="141.5" frameHeight="136"/>
+	<SubTexture name="shift0013" x="276.5" y="514.5" width="136.25" height="135.5" frameX="-0.25" frameY="0" frameWidth="141.5" frameHeight="136"/>
+	<SubTexture name="trans-shift0000" x="414.5" y="514.5" width="162" height="118.25" frameX="-37.75" frameY="-17.75" frameWidth="209" frameHeight="137.5"/>
+	<SubTexture name="trans-shift0001" x="578.25" y="514.5" width="168.25" height="111.5" frameX="-38" frameY="-25" frameWidth="209" frameHeight="137.5"/>
+	<SubTexture name="trans-shift0002" x="748.25" y="514.5" width="189.5" height="118.75" frameX="-18.5" frameY="-17" frameWidth="209" frameHeight="137.5"/>
+	<SubTexture name="trans-shift0003" x="0.5" y="651.75" width="189.5" height="118.75" frameX="-18.5" frameY="-17" frameWidth="209" frameHeight="137.5"/>
+	<SubTexture name="trans-shift0004" x="191.75" y="651.75" width="209" height="130.5" frameX="0" frameY="-7" frameWidth="209" frameHeight="137.5"/>
+	<SubTexture name="trans-shift0005" x="402.5" y="651.75" width="139.5" height="135.25" frameX="-66" frameY="0" frameWidth="209" frameHeight="137.5"/>
+	<SubTexture name="trans-shift0006" x="543.75" y="651.75" width="139.5" height="135.25" frameX="-66" frameY="0" frameWidth="209" frameHeight="137.5"/>
+	<SubTexture name="transition-idle0000" x="685" y="651.75" width="139.5" height="135" frameX="-29.5" frameY="-4.25" frameWidth="171.75" frameHeight="140.25"/>
+	<SubTexture name="transition-idle0001" x="826.25" y="651.75" width="140.75" height="137.5" frameX="-29.25" frameY="0" frameWidth="171.75" frameHeight="140.25"/>
+	<SubTexture name="transition-idle0002" x="0.5" y="791" width="142.25" height="122.25" frameX="-29.5" frameY="-11.5" frameWidth="171.75" frameHeight="140.25"/>
+	<SubTexture name="transition-idle0003" x="144.5" y="791" width="142.25" height="122.25" frameX="-29.5" frameY="-11.5" frameWidth="171.75" frameHeight="140.25"/>
+	<SubTexture name="transition-idle0004" x="288.5" y="791" width="138.5" height="112.75" frameX="-29.5" frameY="-18.5" frameWidth="171.75" frameHeight="140.25"/>
+	<SubTexture name="transition-idle0005" x="428.75" y="791" width="162.25" height="118.25" frameX="0" frameY="-22" frameWidth="171.75" frameHeight="140.25"/>
+	<SubTexture name="transition-idle0006" x="592.75" y="791" width="162.25" height="118.25" frameX="0" frameY="-22" frameWidth="171.75" frameHeight="140.25"/>
+</TextureAtlas>
