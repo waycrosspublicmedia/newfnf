@@ -1,0 +1,77 @@
+/* Diesmos theme layer. Per-port variables (--dt-*) and @font-face DTMod come from the
+ * generated block in index.html. Never set display with !important: runtimes hide
+ * the start page with [hidden], inline display:none or removal. */
+html.dt .dt-hidden{display:none!important}
+
+/* ---------- Start page ---------- */
+html.dt .dt-start{position:fixed!important;inset:0!important;z-index:20;margin:0!important;padding:0!important;overflow:hidden;
+ background:var(--dt-dark) var(--dt-start-img) center/cover no-repeat!important;color:#fff;font-family:DTMod,system-ui,sans-serif;
+ border:0!important;box-shadow:none!important;transform:none!important;max-width:none!important;width:auto!important;height:auto!important}
+html.dt .dt-start:not([hidden]){display:block}
+html.dt .dt-start::before,html.dt .dt-start::after{content:none!important}
+html.dt .dt-layout{position:absolute;inset:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,410px);
+ align-items:center;gap:clamp(16px,4vw,56px);padding:clamp(16px,4vh,48px) clamp(18px,5vw,72px) max(16px,env(safe-area-inset-bottom))}
+html.dt .dt-brand{grid-column:2;grid-row:1;align-self:end;display:flex;flex-direction:column;align-items:center;gap:10px;min-width:0}
+html.dt .dt-logo{display:block;max-width:100%;max-height:30vh;object-fit:contain;filter:drop-shadow(0 10px 18px #000b);animation:dt-float 5s ease-in-out infinite}
+html.dt .dt-tag{margin:0;text-align:center;font-size:clamp(13px,1.7vw,18px);line-height:1.35;color:#fff;text-shadow:0 2px 0 #000,0 0 14px #000}
+html.dt .dt-panel{grid-column:2;grid-row:2;align-self:start;display:flex;flex-direction:column;gap:14px;padding:20px 20px 14px;
+ background:color-mix(in srgb,var(--dt-dark) 88%,transparent);border:1px solid color-mix(in srgb,var(--dt-accent) 45%,transparent);
+ border-top:4px solid var(--dt-accent);border-radius:12px;box-shadow:0 18px 50px #000a;backdrop-filter:blur(6px)}
+html.dt .dt-head{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--dt-accent);text-align:center;font-family:system-ui,sans-serif;font-weight:700}
+html.dt .dt-panel #play{all:unset;box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:64px;padding:12px 18px;
+ cursor:pointer;border-radius:10px;font:28px/1 DTMod,system-ui,sans-serif;color:var(--dt-dark);background:var(--dt-accent);
+ box-shadow:0 5px 0 color-mix(in srgb,var(--dt-accent) 45%,#000),0 0 28px color-mix(in srgb,var(--dt-accent) 35%,transparent);transition:transform .12s,filter .12s}
+html.dt .dt-panel #play::before{content:"";border-left:15px solid currentColor;border-top:10px solid transparent;border-bottom:10px solid transparent}
+html.dt .dt-panel #play:hover:not(:disabled){transform:translateY(-2px);filter:brightness(1.1)}
+html.dt .dt-panel #play:active:not(:disabled){transform:translateY(3px);box-shadow:0 2px 0 color-mix(in srgb,var(--dt-accent) 45%,#000)}
+html.dt .dt-panel #play:focus-visible{outline:3px solid #fff;outline-offset:4px}
+html.dt .dt-panel #play:disabled{cursor:wait;opacity:.65;font-size:18px}
+html.dt .dt-panel #play:disabled::before{display:none}
+html.dt .dt-panel #play *{display:none}
+html.dt .dt-options{display:grid;gap:2px}
+html.dt .dt-options label{display:flex!important;align-items:center;gap:12px;padding:9px 8px;margin:0;border-radius:7px;cursor:pointer;
+ font:14px system-ui,sans-serif;color:#e8eef5;background:none;border:0}
+html.dt .dt-options label:hover{background:#ffffff14}
+html.dt .dt-options input{width:20px;height:20px;margin:0;flex-shrink:0;accent-color:var(--dt-accent)}
+html.dt .dt-options small{opacity:.6;margin-left:4px}
+html.dt .dt-status{display:grid;gap:6px;font:12px system-ui,sans-serif;color:#c9d3de;text-align:center}
+html.dt .dt-status>*{position:static!important;margin:0!important;transform:none!important;font:inherit!important;color:inherit!important;background:none!important;letter-spacing:.04em}
+html.dt .dt-status .load-track{height:5px;border-radius:3px;background:#ffffff24!important;overflow:hidden}
+html.dt .dt-status #boot-bar{height:100%;background:var(--dt-accent)!important}
+html.dt .dt-foot{font:10px system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#ffffff70;text-align:center}
+@keyframes dt-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@media (max-aspect-ratio:1/1){
+ html.dt .dt-layout{grid-template-columns:1fr;align-content:end;background:linear-gradient(transparent 30%,color-mix(in srgb,var(--dt-dark) 85%,transparent))}
+ html.dt .dt-brand,html.dt .dt-panel{grid-column:1}
+ html.dt .dt-brand{grid-row:1}html.dt .dt-panel{grid-row:2}
+}
+@media (max-height:430px){
+ html.dt .dt-layout{grid-template-columns:minmax(0,1fr) minmax(260px,340px);gap:12px}
+ html.dt .dt-logo{max-height:24vh}html.dt .dt-panel{gap:8px;padding:12px}html.dt .dt-panel #play{min-height:48px;font-size:22px}
+ html.dt .dt-options label{padding:4px 6px}html.dt .dt-tag{font-size:12px}
+}
+@media (prefers-reduced-motion:reduce){html.dt .dt-logo{animation:none}}
+
+/* ---------- Loading screens: Codename #loading, Psych/BFDI/Voiid #song-loading ---------- */
+html.dt #loading,html.dt #song-loading{background:var(--dt-dark) var(--dt-load-img) center/cover no-repeat!important;font-family:DTMod,system-ui,sans-serif!important}
+html.dt #loading::before,html.dt #song-loading::before{content:none!important}
+html.dt #loading::after{background:linear-gradient(transparent,color-mix(in srgb,var(--dt-dark) 92%,transparent))!important}
+html.dt #loading .card,html.dt #song-loading .loading-card,html.dt #song-loading>div:only-child{
+ background:color-mix(in srgb,var(--dt-dark) 86%,transparent)!important;border:0!important;border-top:3px solid var(--dt-accent)!important;
+ border-radius:0!important;width:100%!important;max-width:none!important;margin:0!important;box-shadow:0 -10px 30px #0008!important;
+ color:#fff!important;font-family:DTMod,system-ui,sans-serif!important;text-shadow:0 2px 0 #000!important}
+html.dt #song-loading{display:flex;align-items:flex-end;justify-content:center}
+html.dt #song-loading[hidden]{display:none!important}
+html.dt #loading progress,html.dt #song-loading progress{accent-color:var(--dt-accent);height:10px}
+html.dt #loading progress::-webkit-progress-value,html.dt #song-loading progress::-webkit-progress-value{background:var(--dt-accent)}
+html.dt #loading progress::-moz-progress-bar,html.dt #song-loading progress::-moz-progress-bar{background:var(--dt-accent)}
+html.dt #loading progress::-webkit-progress-bar,html.dt #song-loading progress::-webkit-progress-bar{background:#ffffff26}
+html.dt #loading .load-stats{font-family:system-ui,sans-serif;color:#d8e0ea}
+/* Codename overlay: pin the card to the bottom as a slim bar; the art already carries the logo. */
+html.dt #loading{place-items:end stretch!important;align-content:end!important;padding:0!important}
+html.dt #loading .card{align-self:end!important;justify-self:stretch!important;gap:8px!important;padding:14px 6vw max(14px,env(safe-area-inset-bottom))!important;min-height:0!important}
+html.dt #loading .card::before,html.dt #loading .card::after{content:none!important;display:none!important}
+html.dt #loading #status{font-size:clamp(14px,2vw,20px)!important;letter-spacing:.04em}
+html.dt #loading progress{width:100%!important}
+/* Near-square screens (e.g. foldable inner displays): show the whole loading art instead of cropping logo/hero. */
+@media (max-aspect-ratio:3/2){html.dt #loading,html.dt #song-loading{background-size:contain!important;background-position:center 30%!important}}
