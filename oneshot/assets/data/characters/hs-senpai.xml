@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="0" icon="senpai" y="0" isGF="false" color="#ffaa6f" scale="3.5" isPlayer="false" antialiasing="false" sprite="hs-senpai">
+	<anim x="0" loop="false" y="0" fps="24" anim="SenIdle" name="idle"/>
+	<anim x="0" loop="false" y="0" fps="24" anim="SenLeft" name="singLEFT"/>
+	<anim x="0" loop="false" y="0" fps="24" anim="SenDown" name="singDOWN"/>
+	<anim x="0" loop="false" y="0" fps="24" anim="SenUp" name="singUP"/>
+	<anim x="0" loop="false" y="0" fps="24" anim="SenRight" name="singRIGHT"/>
+</character>

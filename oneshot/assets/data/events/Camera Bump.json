@@ -1,0 +1,14 @@
+{
+	"params": [
+		{
+			"name": "Intensity",
+			"type": "String",
+			"defaultValue": "0.03"
+		},
+		{
+			"name": "Camera(s)",
+			"type": "DropDown('Both', 'camGame', 'camHUD')",
+			"defaultValue": "Both"
+		}
+	]
+}

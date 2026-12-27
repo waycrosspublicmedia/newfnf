@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="bgmallcharacters.png">
+	<!-- Created with Adobe Animate version 21.0.7.42652 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="idle0000" x="0" y="0" width="3760" height="534" frameX="0" frameY="-10" frameWidth="3760" frameHeight="544"/>
+	<SubTexture name="idle0001" x="0" y="0" width="3760" height="534" frameX="0" frameY="-10" frameWidth="3760" frameHeight="544"/>
+	<SubTexture name="idle0002" x="0" y="539" width="3757" height="538" frameX="-2" frameY="-6" frameWidth="3760" frameHeight="544"/>
+	<SubTexture name="idle0003" x="0" y="539" width="3757" height="538" frameX="-2" frameY="-6" frameWidth="3760" frameHeight="544"/>
+	<SubTexture name="idle0004" x="0" y="1082" width="3753" height="541" frameX="-4" frameY="-3" frameWidth="3760" frameHeight="544"/>
+	<SubTexture name="idle0005" x="0" y="1082" width="3753" height="541" frameX="-4" frameY="-3" frameWidth="3760" frameHeight="544"/>
+	<SubTexture name="idle0006" x="0" y="1628" width="3751" height="542" frameX="-5" frameY="-2" frameWidth="3760" frameHeight="544"/>
+	<SubTexture name="idle0007" x="0" y="1628" width="3751" height="542" frameX="-5" frameY="-2" frameWidth="3760" frameHeight="544"/>
+	<SubTexture name="idle0008" x="0" y="2175" width="3750" height="544" frameX="-5" frameY="0" frameWidth="3760" frameHeight="544"/>
+	<SubTexture name="idle0009" x="0" y="2175" width="3750" height="544" frameX="-5" frameY="0" frameWidth="3760" frameHeight="544"/>
+	<SubTexture name="idle0010" x="0" y="2175" width="3750" height="544" frameX="-5" frameY="0" frameWidth="3760" frameHeight="544"/>
+	<SubTexture name="idle0011" x="0" y="2175" width="3750" height="544" frameX="-5" frameY="0" frameWidth="3760" frameHeight="544"/>
+	<SubTexture name="idle0012" x="0" y="2175" width="3750" height="544" frameX="-5" frameY="0" frameWidth="3760" frameHeight="544"/>
+	<SubTexture name="idle0013" x="0" y="2175" width="3750" height="544" frameX="-5" frameY="0" frameWidth="3760" frameHeight="544"/>
+</TextureAtlas>

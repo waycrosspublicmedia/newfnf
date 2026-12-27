@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.55" name="elevatedcarols" folder="stages/elevatedcarols">
+	<sprite name="bgs" sprite="bgs" x="750" y="-1000" scale="3.5"/>
+	<sprite name="border" sprite="border" x="750" y="-1000" scale="3.5"/>
+	<sprite name="elevator" sprite="elevator" x="750" y="-1000" scale="3.5"/>
+
+    <dad x="-700" camxoffset="100" camyoffset="-100"/>
+    <bf x="1000" y="150" camxoffset="-100" camyoffset="-100"/>
+</stage>

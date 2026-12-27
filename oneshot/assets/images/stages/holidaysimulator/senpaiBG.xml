@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="HolSenBG.png">
+	<!-- Created with Adobe Animate version 22.0.0.93 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="BG0000" x="3" y="3" width="108" height="117"/>
+	<SubTexture name="BG0001" x="3" y="3" width="108" height="117"/>
+	<SubTexture name="BG0002" x="3" y="3" width="108" height="117"/>
+	<SubTexture name="BG0003" x="114" y="3" width="108" height="117"/>
+	<SubTexture name="BG0004" x="114" y="3" width="108" height="117"/>
+	<SubTexture name="BG0005" x="114" y="3" width="108" height="117"/>
+	<SubTexture name="BG0006" x="225" y="3" width="108" height="117"/>
+	<SubTexture name="BG0007" x="225" y="3" width="108" height="117"/>
+	<SubTexture name="BG0008" x="225" y="3" width="108" height="117"/>
+	<SubTexture name="BG0009" x="336" y="3" width="108" height="117"/>
+	<SubTexture name="BG0010" x="336" y="3" width="108" height="117"/>
+	<SubTexture name="BG0011" x="336" y="3" width="108" height="117"/>
+	<SubTexture name="BG0012" x="3" y="123" width="108" height="117"/>
+	<SubTexture name="BG0013" x="3" y="123" width="108" height="117"/>
+	<SubTexture name="BG0014" x="3" y="123" width="108" height="117"/>
+	<SubTexture name="BG0015" x="114" y="123" width="108" height="117"/>
+	<SubTexture name="BG0016" x="114" y="123" width="108" height="117"/>
+	<SubTexture name="BG0017" x="114" y="123" width="108" height="117"/>
+	<SubTexture name="BG0018" x="225" y="123" width="108" height="117"/>
+	<SubTexture name="BG0019" x="225" y="123" width="108" height="117"/>
+	<SubTexture name="BG0020" x="225" y="123" width="108" height="117"/>
+	<SubTexture name="BG0021" x="336" y="3" width="108" height="117"/>
+	<SubTexture name="BG0022" x="336" y="3" width="108" height="117"/>
+	<SubTexture name="BG0023" x="336" y="3" width="108" height="117"/>
+</TextureAtlas>

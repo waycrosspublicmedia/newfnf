@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="0" icon="tankman" y="0" isGF="false" color="#020020" isPlayer="false" sprite="ec-tankman">
+	<anim x="0" loop="false" y="0" fps="24" anim="idle" name="idle"/>
+	<anim x="160" loop="false" y="0" fps="24" anim="left" name="singLEFT"/>
+	<anim x="25" loop="false" y="-90" fps="24" anim="down" name="singDOWN"/>
+	<anim x="65" loop="false" y="115" fps="24" anim="up" name="singUP"/>
+	<anim x="-80" loop="false" y="-55" fps="24" anim="right" name="singRIGHT"/>
+</character>

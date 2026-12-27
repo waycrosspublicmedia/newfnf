@@ -1,0 +1,11 @@
+<!-- temporary thing so i can do the cutscene stuff -->
+<!-- invertz is doing the menu stuff from what i know so ion wanna fuck that up lol -->
+
+<!DOCTYPE codename-engine-week>
+<week name="JUST A WEEK AWAY" chars="dad,bf,gf" sprite="week1">
+	<song>Snowday</song>
+	<song>Naughty Or Nice</song>
+	<song>Winter Break</song>
+	<song>Dearest Decimation</song>
+	<song>Holiday Simulator</song>
+</week>

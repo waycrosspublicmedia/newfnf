@@ -1,0 +1,13 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.45" name="naughtyornice" folder="stages/naughtyornice">
+	<sprite name="bg" sprite="bg" scale="2"/>
+
+    <dad x="1300" y="-500" camxoffset="-500"/>
+    <bf x="100" y="800" camxoffset="400"/> <!-- pump -->
+    <gf x="-325" y="760" scroll="1" camxoffset="400"/> <!-- skid -->
+
+    <combo x="800" y="700"/>
+
+	<sprite name="light" sprite="light" scale="2"/>
+	<sprite name="fg" sprite="fg" scale="2" scroll="1.25"/>
+</stage>

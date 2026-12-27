@@ -1,0 +1,21 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.6" name="winterbreak" folder="stages/winterbreak">
+	<sprite name="bg" sprite="bg" scroll="0.0" zoomfactor="0.0"/>
+	<sprite name="c4" sprite="c4" scroll="0.7" zoomfactor="0.7"/>
+	<sprite name="c3" sprite="c3" scroll="0.8" zoomfactor="0.8"/>
+	<sprite name="c2" sprite="c2" scroll="0.9" zoomfactor="0.9"/>
+	
+    <sprite name="c1" sprite="c1" scroll="0.95"/>
+	<sprite name="gf" sprite="gf" scroll="0.95" x="4000" y="1900"/>
+	<sprite name="carol" sprite="carol" scroll="0.95" x="3600" y="2000"/>
+
+    <dad x="3000" y="700" scroll="0.95"/>
+	<character name="sunday" x="3600" y="800" scroll="0.95"/>
+	<character name="darnell" x="3500" y="1250" scroll="0.95"/>
+	<character name="nene" x="2800" y="1400" scroll="0.95"/>
+
+	<sprite name="c0" sprite="c0"/>
+    <bf scale="2" y="1300" camxoffset="1500"/>
+
+	<combo x="2000" y="1300"/>
+</stage>

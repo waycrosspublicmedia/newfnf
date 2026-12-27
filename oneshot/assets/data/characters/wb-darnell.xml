@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="0" icon="darnell" y="0" isGF="false" color="#8373e7" isPlayer="false" sprite="wb-darnell">
+	<anim x="0" loop="false" y="0" fps="24" anim="idle instancia" name="idle"/>
+	<anim x="-1" loop="false" y="-10" fps="24" anim="left instancia" name="singLEFT"/>
+	<anim x="-1" loop="false" y="-35" fps="24" anim="down instancia" name="singDOWN"/>
+	<anim x="-7" loop="false" y="18" fps="24" anim="up instancia" name="singUP"/>
+	<anim x="-9" loop="false" y="-3" fps="24" anim="right instancia" name="singRIGHT"/>
+</character>

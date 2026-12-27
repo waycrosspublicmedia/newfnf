@@ -1,0 +1,5 @@
+<!DOCTYPE codename-mod-options>
+<!-- TEMPLATE FOR CUSTOM OPTIONS!!! -->
+<menu name="OSC Exclusive" desc="Options for preloading and whatnot">
+	<checkbox id="preloadOSCSprites" name="Preload Sprites" desc="Whether the game should preload the sprites when the title starts loading (RESTART REQUIRED)"/>
+</menu>

@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="0" icon="pico" y="0" isGF="false" color="#a2e772" isPlayer="false" sprite="wb-pico">
+	<anim x="0" loop="false" y="0" fps="24" anim="idle instancia" name="idle"/>
+	<anim x="-23" loop="false" y="44" fps="24" anim="left instancia" name="singLEFT"/>
+	<anim x="-40" loop="false" y="34" fps="24" anim="down instancia" name="singDOWN"/>
+	<anim x="-68" loop="false" y="147" fps="24" anim="up instancia" name="singUP"/>
+	<anim x="-18" loop="false" y="78" fps="24" anim="right instancia" name="singRIGHT"/>
+</character>

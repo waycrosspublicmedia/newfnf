@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="0" icon="krampus" y="0" isGF="false" color="#87434b" isPlayer="false" sprite="non-krampus">
+	<anim x="0" loop="false" y="0" fps="24" anim="idle" name="idle"/>
+	<anim x="85" loop="false" y="-20" fps="24" anim="left" name="singLEFT"/>
+	<anim x="-50" loop="false" y="-25" fps="24" anim="down" name="singDOWN"/>
+	<anim x="-100" loop="false" y="-70" fps="24" anim="up" name="singUP"/>
+	<anim x="295" loop="false" y="-40" fps="24" anim="right" name="singRIGHT"/>
+</character>

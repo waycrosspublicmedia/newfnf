@@ -1,0 +1,187 @@
+{
+    "credits": [
+        {
+            "name" : "Com",
+            "role": "Artist/Director",
+            "text" : [
+                "snowday sprites",
+                "naughty or nice sprites",
+                "winter break idles",
+                "dearest decimation sprites",
+                "holiday simulator bf and gf",
+                "elevated carols sprites",
+                "promo art",
+                "dearest decimation background people",
+                "regular bf sprites"
+            ]
+        }, {
+            "name" : "Tedd",
+            "role": "Artist",
+            "text" : [
+                "elevated carols bg with maple"
+            ]
+        }, {
+            "name" : "NasaDotExe",
+            "role": "Artist",
+            "text" : [
+                "snowday bg",
+                "naughty or nice bg"
+            ]
+        }, {
+            "name" : "MikeFNF",
+            "role": "Artist",
+            "text" : [
+                "winter break bg",
+                "dearest decimation bg"
+            ]
+        }, {
+            "name" : "Zozerkul",
+            "role": "Artist/Animator/Composer",
+            "text" : [
+                "winter break poses",
+                "animated all of winter break (not bf)",
+                "holiday simulator song"
+            ]
+        }, {
+            "name" : "IGJH",
+            "role": "Artist/Animator",
+            "text" : [
+                "senpai sprites and icon",
+                "credit structure concept",
+                "named holiday simulator",
+                "named winter break",
+                "named dearest decimation"
+            ]
+        }, {
+            "name" : "GoodieBag",
+            "role": "Artist",
+            "text" : [
+                "holiday simulator bg"
+            ]
+        }, {
+            "name" : "SmoothDeDeDe",
+            "role": "Artist",
+            "text" : [
+                "made logo",
+                "made menu concepts"
+            ]
+        }, {
+            "name" : "Novasaur",
+            "role": "Artist",
+            "text" : [
+                "made cutscenes",
+                "voiced gf"
+            ]
+        }, {
+            "name" : "Egophobia",
+            "role": "Artist/Composer",
+            "text" : [
+                "made snowday and collabed with biddle",
+                "made concepts for elevated carols song"
+            ]
+        }, {
+            "name" : "Biddle3",
+            "role": "Composer",
+            "text" : [
+                "collabed with ego on snowday",
+                "made holiday remix song"
+            ]
+        }, {
+            "name" : "Division",
+            "role": "Composer",
+            "text" : [
+                "made winter break song"
+            ]
+        }, {
+            "name" : "IAmSii",
+            "role": "Composer",
+            "text" : [
+                "made dearest decimation song"
+            ]
+        }, {
+            "name" : "ItsFellow",
+            "role": "Composer",
+            "text" : [
+                "made naughty or nice song"
+            ]
+        }, {
+            "name" : "ZenyZach",
+            "role": "Composer",
+            "text" : [
+                "made main menu theme"
+            ]
+        }, {
+            "name" : "Mimmchips",
+            "role": "Composer",
+            "text" : [
+                "charted every song"
+            ]
+        }, {
+            "name": "CheeseWithCake",
+            "role": "Composer",
+            "text" : [
+                "Made Cutscene Song",
+                "Made Elevated Carols"
+            ]
+        }, {
+            "name" : "InvertZ",
+            "role": "Programmer/Animator",
+            "text" : [
+                "animated all gf idles",
+                "helped code"
+            ]
+        }, {
+            "name" : "WizardMantis441",
+            "role": "Programmer",
+            "text" : [
+                "coded all songs / stages / characters",
+                "is typing out all of these texts",
+                "com doesnt name his fuckin files man >:("
+            ]
+        }, {
+            "name" : "SlimeyBrooke",
+            "role": "Programmer",
+            "text" : [
+                "coded all in-game events",
+                "helped coding menus"
+            ]
+        }, {
+            "name" : "Vv_luv",
+            "role": "Artist",
+            "text" : [
+                "helped with dearest decimation sprites"
+            ]
+        }, {
+            "name" : "Maple",
+            "role": "Artist",
+            "text" : [
+                "helped with elevated carols bg"
+            ]
+        }, {
+            "name" : "YnGGuNs",
+            "role": "Animator",
+            "text" : [
+                "animated eleveted carols",
+                "animated holiday simulator bf",
+                "animated naughty or nice sprites",
+                "animated dearest decimation sprites",
+                "animated dearest decimation bg characters",
+                "animated snowday bf",
+                "animated snowday gf poses",
+                "animated normal bf"
+            ]
+        }, {
+            "name" : "Bbpanzu",
+            "role": "Inspiration",
+            "text" : [
+                "mod inspired by holiday mod"
+            ]
+        }, {
+            "name" : "Holly",
+            "role": "So Very Important",
+            "text" : [
+                "very important person :]"
+            ]
+        }
+    ]
+}

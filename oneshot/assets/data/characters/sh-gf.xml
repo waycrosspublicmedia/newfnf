@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-character>
+<character x="0" icon="gf" y="0" isGF="true" color="#fe0000" isPlayer="false" sprite="sh-gf">
+	<anim x="0" loop="false" y="0" fps="24" anim="danceleft" name="danceLeft"/>
+	<anim x="-12" loop="false" y="-6" fps="24" anim="danceright" name="danceRight"/>
+	<anim x="-27" loop="false" y="-67" fps="24" anim="left" name="singLEFT"/>
+	<anim x="-54" loop="false" y="-119" fps="24" anim="down" name="singDOWN"/>
+	<anim x="6" loop="false" y="-12" fps="24" anim="up" name="singUP"/>
+	<anim x="-60" loop="false" y="-19" fps="24" anim="right" name="singRIGHT"/>
+</character>

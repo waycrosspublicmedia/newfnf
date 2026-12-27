@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character x="0" icon="bf" y="0" isGF="false" color="#75bae7" isPlayer="false" sprite="wb-bf">
+	<anim x="0" loop="false" y="0" fps="24" anim="idle" name="idle"/>
+	<anim x="30" loop="false" y="-5" fps="24" anim="left0" name="singLEFT"/>
+	<anim x="30" loop="false" y="215" fps="24" anim="leftmiss" name="singLEFTmiss"/>
+	<anim x="-12" loop="false" y="-22" fps="24" anim="down0" name="singDOWN"/>
+	<anim x="-7" loop="false" y="173" fps="24" anim="downmiss" name="singDOWNmiss"/>
+	<anim x="-11" loop="false" y="33" fps="24" anim="up0" name="singUP"/>
+	<anim x="-12" loop="false" y="205" fps="24" anim="upmiss" name="singUPmiss"/>
+	<anim x="-7" loop="false" y="20" fps="24" anim="right0" name="singRIGHT"/>
+	<anim x="-7" loop="false" y="173" fps="24" anim="rightmiss" name="singRIGHTmiss"/>
+</character>

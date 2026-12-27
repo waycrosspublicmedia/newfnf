@@ -1,0 +1,16 @@
+<!DOCTYPE codename-engine-character>
+<character x="0" icon="parents" y="0" isGF="false" color="#bb73e7" isPlayer="false" sprite="dd-parents" scale="1.5">
+	<anim x="0" loop="false" y="0" fps="24" anim="idle" name="idle"/>
+	<anim x="-39" loop="false" y="0" fps="24" anim="ddleft" name="singLEFT"/>
+	<anim x="10" loop="false" y="-15" fps="24" anim="ddown" name="singDOWN"/>
+	<anim x="-51" loop="false" y="-8" fps="24" anim="ddup" name="singUP"/>
+	<anim x="7" loop="false" y="-10" fps="24" anim="ddright" name="singRIGHT"/>
+	<anim x="-40" loop="false" y="-1" fps="24" anim="mmleft" name="singLEFT-alt"/>
+	<anim x="10" loop="false" y="-15" fps="24" anim="mmdown" name="singDOWN-alt"/>
+	<anim x="-52" loop="false" y="-7" fps="24" anim="mmup" name="singUP-alt"/>
+	<anim x="7" loop="false" y="-9" fps="24" anim="mmright" name="singRIGHT-alt"/>
+	<anim x="-40" loop="false" y="-1" fps="24" anim="duetleft" name="singLEFT-duet"/>
+	<anim x="10" loop="false" y="-15" fps="24" anim="duetdown" name="singDOWN-duet"/>
+	<anim x="-52" loop="false" y="-7" fps="24" anim="duetup" name="singUP-duet"/>
+	<anim x="8" loop="false" y="-9" fps="24" anim="duetright" name="singRIGHT-duet"/>
+</character>

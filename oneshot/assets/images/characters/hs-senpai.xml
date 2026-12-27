@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="hs-senpai.png" width="1042" height="94">
+	<SubTexture name="SenDown0000" x="1" y="1" width="61" height="83" frameX="-1" frameY="-11" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenDown0001" x="1" y="1" width="61" height="83" frameX="-1" frameY="-11" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenDown0002" x="65" y="1" width="60" height="84" frameX="-4" frameY="-10" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenDown0003" x="65" y="1" width="60" height="84" frameX="-4" frameY="-10" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenDown0004" x="65" y="1" width="60" height="84" frameX="-4" frameY="-10" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenDown0005" x="65" y="1" width="60" height="84" frameX="-4" frameY="-10" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenDown0006" x="65" y="1" width="60" height="84" frameX="-4" frameY="-10" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenDown0007" x="65" y="1" width="60" height="84" frameX="-4" frameY="-10" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenDown0008" x="65" y="1" width="60" height="84" frameX="-4" frameY="-10" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenDown0009" x="65" y="1" width="60" height="84" frameX="-4" frameY="-10" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenDown0010" x="65" y="1" width="60" height="84" frameX="-4" frameY="-10" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenDown0011" x="65" y="1" width="60" height="84" frameX="-4" frameY="-10" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenDown0012" x="65" y="1" width="60" height="84" frameX="-4" frameY="-10" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenDown0013" x="65" y="1" width="60" height="84" frameX="-4" frameY="-10" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenIdle0000" x="300" y="1" width="53" height="89" frameX="-15" frameY="-5" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenIdle0001" x="300" y="1" width="53" height="89" frameX="-15" frameY="-5" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenIdle0002" x="243" y="1" width="54" height="88" frameX="-15" frameY="-6" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenIdle0003" x="243" y="1" width="54" height="88" frameX="-15" frameY="-6" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenIdle0004" x="356" y="1" width="55" height="89" frameX="-15" frameY="-5" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenIdle0005" x="356" y="1" width="55" height="89" frameX="-15" frameY="-5" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenIdle0006" x="803" y="1" width="54" height="91" frameX="-15" frameY="-3" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenIdle0007" x="803" y="1" width="54" height="91" frameX="-15" frameY="-3" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenIdle0008" x="414" y="1" width="55" height="90" frameX="-14" frameY="-4" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenIdle0009" x="414" y="1" width="55" height="90" frameX="-14" frameY="-4" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenIdle0010" x="860" y="1" width="54" height="91" frameX="-15" frameY="-3" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenIdle0011" x="860" y="1" width="54" height="91" frameX="-15" frameY="-3" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenIdle0012" x="472" y="1" width="54" height="90" frameX="-15" frameY="-4" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenIdle0013" x="472" y="1" width="54" height="90" frameX="-15" frameY="-4" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenLeft0000" x="529" y="1" width="49" height="90" frameX="-10" frameY="-4" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenLeft0001" x="529" y="1" width="49" height="90" frameX="-10" frameY="-4" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenLeft0002" x="581" y="1" width="54" height="90" frameX="-7" frameY="-4" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenLeft0003" x="581" y="1" width="54" height="90" frameX="-7" frameY="-4" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenLeft0004" x="638" y="1" width="54" height="90" frameX="-7" frameY="-4" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenLeft0005" x="638" y="1" width="54" height="90" frameX="-7" frameY="-4" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenLeft0006" x="695" y="1" width="54" height="90" frameX="-7" frameY="-4" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenLeft0007" x="695" y="1" width="54" height="90" frameX="-7" frameY="-4" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenLeft0008" x="752" y="1" width="48" height="90" frameX="-13" frameY="-4" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenLeft0009" x="752" y="1" width="48" height="90" frameX="-13" frameY="-4" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenLeft0010" x="752" y="1" width="48" height="90" frameX="-13" frameY="-4" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenLeft0011" x="752" y="1" width="48" height="90" frameX="-13" frameY="-4" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenLeft0012" x="752" y="1" width="48" height="90" frameX="-13" frameY="-4" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenLeft0013" x="752" y="1" width="48" height="90" frameX="-13" frameY="-4" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenRight0000" x="128" y="1" width="56" height="86" frameX="-12" frameY="-8" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenRight0001" x="128" y="1" width="56" height="86" frameX="-12" frameY="-8" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenRight0002" x="187" y="1" width="53" height="87" frameX="-14" frameY="-7" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenRight0003" x="187" y="1" width="53" height="87" frameX="-14" frameY="-7" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenRight0004" x="187" y="1" width="53" height="87" frameX="-14" frameY="-7" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenRight0005" x="187" y="1" width="53" height="87" frameX="-14" frameY="-7" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenRight0006" x="187" y="1" width="53" height="87" frameX="-14" frameY="-7" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenRight0007" x="187" y="1" width="53" height="87" frameX="-14" frameY="-7" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenRight0008" x="187" y="1" width="53" height="87" frameX="-14" frameY="-7" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenRight0009" x="187" y="1" width="53" height="87" frameX="-14" frameY="-7" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenRight0010" x="187" y="1" width="53" height="87" frameX="-14" frameY="-7" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenRight0011" x="187" y="1" width="53" height="87" frameX="-14" frameY="-7" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenRight0012" x="187" y="1" width="53" height="87" frameX="-14" frameY="-7" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenRight0013" x="187" y="1" width="53" height="87" frameX="-14" frameY="-7" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenUp0000" x="980" y="1" width="61" height="92" frameX="-7" frameY="-1" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenUp0001" x="980" y="1" width="61" height="92" frameX="-7" frameY="-1" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenUp0002" x="917" y="1" width="60" height="91" frameX="-8" frameY="-3" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenUp0003" x="917" y="1" width="60" height="91" frameX="-8" frameY="-3" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenUp0004" x="917" y="1" width="60" height="91" frameX="-8" frameY="-3" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenUp0005" x="917" y="1" width="60" height="91" frameX="-8" frameY="-3" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenUp0006" x="917" y="1" width="60" height="91" frameX="-8" frameY="-3" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenUp0007" x="917" y="1" width="60" height="91" frameX="-8" frameY="-3" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenUp0008" x="917" y="1" width="60" height="91" frameX="-8" frameY="-3" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenUp0009" x="917" y="1" width="60" height="91" frameX="-8" frameY="-3" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenUp0010" x="917" y="1" width="60" height="91" frameX="-8" frameY="-3" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenUp0011" x="917" y="1" width="60" height="91" frameX="-8" frameY="-3" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenUp0012" x="917" y="1" width="60" height="91" frameX="-8" frameY="-3" frameWidth="72" frameHeight="95"/>
+	<SubTexture name="SenUp0013" x="917" y="1" width="60" height="91" frameX="-8" frameY="-3" frameWidth="72" frameHeight="95"/>
+</TextureAtlas>

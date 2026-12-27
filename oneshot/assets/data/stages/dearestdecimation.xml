@@ -1,0 +1,32 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.2" name="dearestdecimation" folder="stages/dearestdecimation">
+	<sprite name="bg" sprite="bg" x="-2000" y="-1000" scale="0.5"/>
+
+    <sprite name="characters" sprite="characters" x="-1000" y="-300" scale="0.6">
+		<anim name="idle" anim="idle" type="onbeat"/>
+	</sprite>
+	<sprite name="bg2" sprite="bg2" x="-2000" y="-1000" scale="0.5"/>
+	
+    <sprite name="bg3" sprite="bg3" x="-2000" y="-1000" scale="0.5"/>
+
+    <sprite name="arch" sprite="arch" x="-100" y="100" scale="0.6">
+		<anim name="idle" anim="blue" type="onbeat"/>
+	</sprite>
+    <sprite name="doxxie" sprite="doxxie" x="50" y="550" scale="0.6">
+		<anim name="idle" anim="little" type="onbeat"/>
+	</sprite>
+    <sprite name="momi" sprite="momi" x="800" y="200" scale="0.6">
+		<anim name="idle" anim="person" type="onbeat"/>
+	</sprite>
+
+	<sprite name="speaker" sprite="speaker" x="1000" y="600" scale="1.25">
+		<anim name="idle" anim="speaker2" type="onbeat"/>
+	</sprite>
+	<sprite name="gf" sprite="gf" x="1150" y="210" scale="1.25"/>
+    <dad x="350" y="420" camyoffset="-75"/>
+    <bf x="1750" y="500" flip="false" camxoffset="-1000" camyoffset="-325"/>
+
+	<sprite name="santa" sprite="santa" x="-950" y="100" scale="0.5" scroll="1.25">
+		<anim name="idle" anim="idle" type="onbeat"/>
+	</sprite>
+</stage>

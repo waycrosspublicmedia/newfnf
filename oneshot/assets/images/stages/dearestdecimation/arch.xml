@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="blue.png">
+	<!-- Created with Adobe Animate version 21.0.7.42652 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="blue0000" x="0" y="0" width="457" height="1060" frameX="0" frameY="-6" frameWidth="457" frameHeight="1067"/>
+	<SubTexture name="blue0001" x="0" y="0" width="457" height="1060" frameX="0" frameY="-6" frameWidth="457" frameHeight="1067"/>
+	<SubTexture name="blue0002" x="462" y="0" width="453" height="1066" frameX="-2" frameY="0" frameWidth="457" frameHeight="1067"/>
+	<SubTexture name="blue0003" x="462" y="0" width="453" height="1066" frameX="-2" frameY="0" frameWidth="457" frameHeight="1067"/>
+	<SubTexture name="blue0004" x="920" y="0" width="451" height="1063" frameX="-3" frameY="-4" frameWidth="457" frameHeight="1067"/>
+	<SubTexture name="blue0005" x="920" y="0" width="451" height="1063" frameX="-3" frameY="-4" frameWidth="457" frameHeight="1067"/>
+	<SubTexture name="blue0006" x="1376" y="0" width="448" height="1061" frameX="-4" frameY="-6" frameWidth="457" frameHeight="1067"/>
+	<SubTexture name="blue0007" x="1376" y="0" width="448" height="1061" frameX="-4" frameY="-6" frameWidth="457" frameHeight="1067"/>
+	<SubTexture name="blue0008" x="1829" y="0" width="446" height="1058" frameX="-4" frameY="-8" frameWidth="457" frameHeight="1067"/>
+	<SubTexture name="blue0009" x="1829" y="0" width="446" height="1058" frameX="-4" frameY="-8" frameWidth="457" frameHeight="1067"/>
+	<SubTexture name="blue0010" x="1829" y="0" width="446" height="1058" frameX="-4" frameY="-8" frameWidth="457" frameHeight="1067"/>
+	<SubTexture name="blue0011" x="1829" y="0" width="446" height="1058" frameX="-4" frameY="-8" frameWidth="457" frameHeight="1067"/>
+	<SubTexture name="blue0012" x="1829" y="0" width="446" height="1058" frameX="-4" frameY="-8" frameWidth="457" frameHeight="1067"/>
+	<SubTexture name="blue0013" x="1829" y="0" width="446" height="1058" frameX="-4" frameY="-8" frameWidth="457" frameHeight="1067"/>
+</TextureAtlas>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="speakerparents.png">
+	<!-- Created with Adobe Animate version 21.0.7.42652 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="speaker20000" x="0" y="0" width="849" height="505"/>
+	<SubTexture name="speaker20001" x="0" y="0" width="849" height="505"/>
+	<SubTexture name="speaker20002" x="854" y="0" width="849" height="505"/>
+	<SubTexture name="speaker20003" x="854" y="0" width="849" height="505"/>
+	<SubTexture name="speaker20004" x="0" y="510" width="849" height="505"/>
+	<SubTexture name="speaker20005" x="0" y="510" width="849" height="505"/>
+	<SubTexture name="speaker20006" x="854" y="510" width="849" height="505"/>
+	<SubTexture name="speaker20007" x="854" y="510" width="849" height="505"/>
+	<SubTexture name="speaker20008" x="0" y="1020" width="849" height="505"/>
+	<SubTexture name="speaker20009" x="0" y="1020" width="849" height="505"/>
+	<SubTexture name="speaker20010" x="0" y="1020" width="849" height="505"/>
+	<SubTexture name="speaker20011" x="0" y="1020" width="849" height="505"/>
+	<SubTexture name="speaker20012" x="0" y="1020" width="849" height="505"/>
+	<SubTexture name="speaker20013" x="0" y="1020" width="849" height="505"/>
+</TextureAtlas>

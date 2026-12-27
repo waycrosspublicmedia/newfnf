@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="0" icon="sunday" y="0" isGF="false" color="#bc9e7a" isPlayer="false" sprite="wb-sunday">
+	<anim x="0" loop="false" y="0" fps="24" anim="idle instancia" name="idle"/>
+	<anim x="13" loop="false" y="-1" fps="24" anim="left instancia" name="singLEFT"/>
+	<anim x="19" loop="false" y="-13" fps="24" anim="down instancia" name="singDOWN"/>
+	<anim x="-19" loop="false" y="10" fps="24" anim="up instancia" name="singUP"/>
+	<anim x="-13" loop="false" y="-4" fps="24" anim="right instancia" name="singRIGHT"/>
+</character>

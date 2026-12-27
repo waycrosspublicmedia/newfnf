@@ -1,0 +1,92 @@
+<!DOCTYPE codename-engine-alphabet-font>
+<alphabetFont fps="24" advance="40" lineGap="75" forceCasing="none" colorMode="tint" antialiasing="true">
+	<spritesheet>menus/alphabet</spritesheet>
+	<anim char="$">$</anim>
+	<anim char="#">#</anim>
+	<anim char="%" y="58">%</anim>
+	<anim char="&amp;">&amp;</anim>
+	<anim char="(" y="53">(</anim>
+	<anim char=")" y="55">)</anim>
+	<anim char="*" y="79">*</anim>
+	<anim char="+" y="71">+</anim>
+	<anim char="-" y="97">-</anim>
+	<anim char="0" y="56">0</anim>
+	<anim char="1" y="57">1</anim>
+	<anim char="2" y="58">2</anim>
+	<anim char="3" y="54">3</anim>
+	<anim char="4" y="55">4</anim>
+	<anim char="5" y="57">5</anim>
+	<anim char="6" y="56">6</anim>
+	<anim char="7" y="61">7</anim>
+	<anim char="8" y="54">8</anim>
+	<anim char="9" y="53">9</anim>
+	<anim char=":" y="70">:</anim>
+	<anim char=";" y="66">;</anim>
+	<anim char="&lt;" y="54">&lt;</anim>
+	<anim char="&gt;" y="49">&gt;</anim>
+	<anim char="=" y="81">=</anim>
+	<anim char="@" y="54">@</anim>
+	<anim char="|" y="40">|</anim>
+	<anim char="~" y="89">~</anim>
+	<anim char="[" y="49">[</anim>
+	<anim char="]" y="47">]</anim>
+	<anim char="→" y="74">right arrow</anim>
+	<anim char="←" y="71">left arrow</anim>
+	<anim char="↓" y="66">down arrow</anim>
+	<anim char="↑" y="68">up arrow</anim>
+	<anim char="." y="96">period</anim>
+	<anim char="?" y="45">question mark</anim>
+	<anim char="&quot;" y="77">start parentheses</anim>
+	<anim char="A" y="51">A capital</anim>
+	<anim char="B" y="51">B capital</anim>
+	<anim char="C" y="53">C capital</anim>
+	<anim char="D" y="54">D capital</anim>
+	<anim char="E" y="57">E capital</anim>
+	<anim char="F" y="59">F capital</anim>
+	<anim char="G" y="55">G capital</anim>
+	<anim char="H" y="57">H capital</anim>
+	<anim char="I" y="58">I capital</anim>
+	<anim char="J" y="56">J capital</anim>
+	<anim char="K" y="58">K capital</anim>
+	<anim char="L" y="57">L capital</anim>
+	<anim char="M" y="60">M capital</anim>
+	<anim char="N" y="60">N capital</anim>
+	<anim char="O" y="56">O capital</anim>
+	<anim char="P" y="59">P capital</anim>
+	<anim char="Q" y="59">Q capital</anim>
+	<anim char="R" y="55">R capital</anim>
+	<anim char="S" y="55">S capital</anim>
+	<anim char="T" y="60">T capital</anim>
+	<anim char="U" y="61">U capital</anim>
+	<anim char="V" y="62">V capital</anim>
+	<anim char="W" y="59">W capital</anim>
+	<anim char="X" y="57">X capital</anim>
+	<anim char="Y" y="58">Y capital</anim>
+	<anim char="Z" y="63">Z capital</anim>
+	<anim char="a" y="72">a lowercase</anim>
+	<anim char="b" y="60">b lowercase</anim>
+	<anim char="c" y="77">c lowercase</anim>
+	<anim char="d" y="57">d lowercase</anim>
+	<anim char="e" y="73">e lowercase</anim>
+	<anim char="f" y="62">f lowercase</anim>
+	<anim char="g" y="69">g lowercase</anim>
+	<anim char="h" y="62">h lowercase</anim>
+	<anim char="i" y="68">i lowercase</anim>
+	<anim char="j" y="62">j lowercase</anim>
+	<anim char="k" y="62">k lowercase</anim>
+	<anim char="l" y="62">l lowercase</anim>
+	<anim char="m" y="83">m lowercase</anim>
+	<anim char="n" y="80">n lowercase</anim>
+	<anim char="o" y="78">o lowercase</anim>
+	<anim char="p" y="67">p lowercase</anim>
+	<anim char="q" y="67">q lowercase</anim>
+	<anim char="r" y="81">r lowercase</anim>
+	<anim char="s" y="75">s lowercase</anim>
+	<anim char="t" y="62">t lowercase</anim>
+	<anim char="u" y="77">u lowercase</anim>
+	<anim char="v" y="79">v lowercase</anim>
+	<anim char="w" y="79">w lowercase</anim>
+	<anim char="x" y="77">x lowercase</anim>
+	<anim char="y" y="68">y lowercase</anim>
+	<anim char="z" y="79">z lowercase</anim>
+</alphabetFont>

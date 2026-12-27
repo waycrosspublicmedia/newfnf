@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="carol.png">
+	<!-- Created with Adobe Animate version 19.2.1.408 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="idle instancia 10000" x="17" y="17" width="312" height="594" frameX="-1" frameY="-10" frameWidth="326" frameHeight="604"/>
+	<SubTexture name="idle instancia 10001" x="17" y="17" width="312" height="594" frameX="-1" frameY="-10" frameWidth="326" frameHeight="604"/>
+	<SubTexture name="idle instancia 10002" x="342" y="17" width="315" height="599" frameX="0" frameY="-5" frameWidth="326" frameHeight="604"/>
+	<SubTexture name="idle instancia 10003" x="342" y="17" width="315" height="599" frameX="0" frameY="-5" frameWidth="326" frameHeight="604"/>
+	<SubTexture name="idle instancia 10004" x="670" y="17" width="310" height="602" frameX="-6" frameY="-2" frameWidth="326" frameHeight="604"/>
+	<SubTexture name="idle instancia 10005" x="670" y="17" width="310" height="602" frameX="-6" frameY="-2" frameWidth="326" frameHeight="604"/>
+	<SubTexture name="idle instancia 10006" x="993" y="17" width="306" height="604" frameX="-9" frameY="0" frameWidth="326" frameHeight="604"/>
+	<SubTexture name="idle instancia 10007" x="993" y="17" width="306" height="604" frameX="-9" frameY="0" frameWidth="326" frameHeight="604"/>
+	<SubTexture name="idle instancia 10008" x="1312" y="17" width="304" height="604" frameX="-10" frameY="0" frameWidth="326" frameHeight="604"/>
+	<SubTexture name="idle instancia 10009" x="1312" y="17" width="304" height="604" frameX="-10" frameY="0" frameWidth="326" frameHeight="604"/>
+	<SubTexture name="idle instancia 10010" x="1312" y="17" width="304" height="604" frameX="-10" frameY="0" frameWidth="326" frameHeight="604"/>
+	<SubTexture name="idle instancia 10011" x="1629" y="17" width="306" height="603" frameX="-10" frameY="-1" frameWidth="326" frameHeight="604"/>
+	<SubTexture name="idle instancia 10012" x="1629" y="17" width="306" height="603" frameX="-10" frameY="-1" frameWidth="326" frameHeight="604"/>
+	<SubTexture name="idle instancia 10013" x="1948" y="17" width="307" height="602" frameX="-10" frameY="-2" frameWidth="326" frameHeight="604"/>
+	<SubTexture name="idle instancia 10014" x="2268" y="17" width="310" height="585" frameX="-13" frameY="-19" frameWidth="326" frameHeight="604"/>
+	<SubTexture name="idle instancia 10015" x="2268" y="17" width="310" height="585" frameX="-13" frameY="-19" frameWidth="326" frameHeight="604"/>
+	<SubTexture name="idle instancia 10016" x="17" y="634" width="310" height="584" frameX="-16" frameY="-20" frameWidth="326" frameHeight="604"/>
+	<SubTexture name="idle instancia 10017" x="17" y="634" width="310" height="584" frameX="-16" frameY="-20" frameWidth="326" frameHeight="604"/>
+	<SubTexture name="idle instancia 10018" x="340" y="634" width="313" height="596" frameX="-13" frameY="-8" frameWidth="326" frameHeight="604"/>
+	<SubTexture name="idle instancia 10019" x="340" y="634" width="313" height="596" frameX="-13" frameY="-8" frameWidth="326" frameHeight="604"/>
+	<SubTexture name="idle instancia 10020" x="666" y="634" width="305" height="604" frameX="-11" frameY="0" frameWidth="326" frameHeight="604"/>
+	<SubTexture name="idle instancia 10021" x="666" y="634" width="305" height="604" frameX="-11" frameY="0" frameWidth="326" frameHeight="604"/>
+	<SubTexture name="idle instancia 10022" x="984" y="634" width="303" height="604" frameX="-9" frameY="0" frameWidth="326" frameHeight="604"/>
+	<SubTexture name="idle instancia 10023" x="984" y="634" width="303" height="604" frameX="-9" frameY="0" frameWidth="326" frameHeight="604"/>
+	<SubTexture name="idle instancia 10024" x="984" y="634" width="303" height="604" frameX="-9" frameY="0" frameWidth="326" frameHeight="604"/>
+	<SubTexture name="idle instancia 10025" x="1300" y="634" width="304" height="603" frameX="-8" frameY="-1" frameWidth="326" frameHeight="604"/>
+	<SubTexture name="idle instancia 10026" x="1300" y="634" width="304" height="603" frameX="-8" frameY="-1" frameWidth="326" frameHeight="604"/>
+	<SubTexture name="idle instancia 10027" x="1300" y="634" width="304" height="603" frameX="-8" frameY="-1" frameWidth="326" frameHeight="604"/>
+</TextureAtlas>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="person.png">
+	<!-- Created with Adobe Animate version 21.0.7.42652 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="person0000" x="0" y="0" width="540" height="944" frameX="-4" frameY="-7" frameWidth="544" frameHeight="952"/>
+	<SubTexture name="person0001" x="0" y="0" width="540" height="944" frameX="-4" frameY="-7" frameWidth="544" frameHeight="952"/>
+	<SubTexture name="person0002" x="545" y="0" width="542" height="951" frameX="0" frameY="0" frameWidth="544" frameHeight="952"/>
+	<SubTexture name="person0003" x="545" y="0" width="542" height="951" frameX="0" frameY="0" frameWidth="544" frameHeight="952"/>
+	<SubTexture name="person0004" x="1092" y="0" width="534" height="949" frameX="-7" frameY="-3" frameWidth="544" frameHeight="952"/>
+	<SubTexture name="person0005" x="1092" y="0" width="534" height="949" frameX="-7" frameY="-3" frameWidth="544" frameHeight="952"/>
+	<SubTexture name="person0006" x="0" y="956" width="528" height="950" frameX="-10" frameY="-2" frameWidth="544" frameHeight="952"/>
+	<SubTexture name="person0007" x="0" y="956" width="528" height="950" frameX="-10" frameY="-2" frameWidth="544" frameHeight="952"/>
+	<SubTexture name="person0008" x="533" y="956" width="519" height="949" frameX="-18" frameY="-3" frameWidth="544" frameHeight="952"/>
+	<SubTexture name="person0009" x="533" y="956" width="519" height="949" frameX="-18" frameY="-3" frameWidth="544" frameHeight="952"/>
+	<SubTexture name="person0010" x="533" y="956" width="519" height="949" frameX="-18" frameY="-3" frameWidth="544" frameHeight="952"/>
+	<SubTexture name="person0011" x="533" y="956" width="519" height="949" frameX="-18" frameY="-3" frameWidth="544" frameHeight="952"/>
+	<SubTexture name="person0012" x="533" y="956" width="519" height="949" frameX="-18" frameY="-3" frameWidth="544" frameHeight="952"/>
+	<SubTexture name="person0013" x="533" y="956" width="519" height="949" frameX="-18" frameY="-3" frameWidth="544" frameHeight="952"/>
+</TextureAtlas>

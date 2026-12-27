@@ -1,0 +1,17 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.5" name="sh" folder="stages/sh">
+	<sprite name="sky" sprite="bg-sky" scale="0.75" x="-1500" y="-900" scroll="0.5"/>
+	<sprite name="bg" sprite="house" scale="0.75" x="-1500" y="-900"/>
+
+	<sprite name="speaker" sprite="speaker" x="0" y="500" scale="1.25">
+		<anim name="idle" anim="speaker1" type="onbeat"/>
+	</sprite>
+	<dad x="0" y="-200" scale="0.75" camxoffset="50" camyoffset="150"/>
+	<bf x="725" y="425" scale="0.75" camxoffset="-150" camyoffset="-100"/>
+	<sprite name="present" sprite="present" x="-2200" y="100" scale="0.75"/>
+	<combo x="1300"/>
+
+	<sprite name="windowLight" sprite="window-light" x="-600" y="-600"/>
+	<sprite name="overlay" sprite="bg-overlay" x="0" y="0" scroll="0" zoomfactor="0"/>
+	<sprite name="light" sprite="light" x="0" y="0" scroll="0" zoomfactor="0"/>
+</stage>

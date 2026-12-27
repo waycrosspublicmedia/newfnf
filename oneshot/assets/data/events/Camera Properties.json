@@ -1,0 +1,14 @@
+{
+	"params": [
+		{
+			"name": "Camera Bump Interval",
+			"type": "String",
+			"defaultValue": "4"
+		},
+		{
+			"name": "Camera Bump Strength",
+			"type": "String",
+			"defaultValue": "1"
+		}
+	]
+}
