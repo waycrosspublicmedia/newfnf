@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="Bflegs.png" width="655" height="650">
+	<SubTexture name="walk0001" x="455" y="225" width="199" height="189" frameX="-540" frameY="-888" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="walk0002" x="1" y="1" width="243" height="203" frameX="-526" frameY="-885" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="walk0003" x="1" y="436" width="220" height="213" frameX="-539" frameY="-893" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="walk0004" x="467" y="1" width="187" height="203" frameX="-541" frameY="-885" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="walk0005" x="224" y="436" width="206" height="205" frameX="-543" frameY="-882" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="walk0006" x="1" y="207" width="243" height="226" frameX="-534" frameY="-881" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="walk0007" x="247" y="1" width="217" height="221" frameX="-539" frameY="-885" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="walk0008" x="247" y="225" width="205" height="200" frameX="-542" frameY="-886" frameWidth="1280" frameHeight="1280"/>
+</TextureAtlas>

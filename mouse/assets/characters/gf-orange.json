@@ -1,0 +1,45 @@
+{
+    "no_antialiasing": false,
+    "image": "characters/Gf-CBP-orange",
+    "position": [
+        -260,
+        -120
+    ],
+    "healthicon": "gf",
+    "flip_x": false,
+    "healthbar_colors": [
+        0,
+        0,
+        0
+    ],
+    "camera_position": [
+        0,
+        0
+    ],
+    "sing_duration": 4,
+    "scale": 0.65,
+    "animations": [
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 10,
+            "anim": "cheer",
+            "indices": [],
+            "name": "extra"
+        },
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 12,
+            "anim": "idle",
+            "indices": [],
+            "name": "dance"
+        }
+    ]
+}

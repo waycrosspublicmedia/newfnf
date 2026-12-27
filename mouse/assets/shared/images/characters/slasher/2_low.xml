@@ -1,0 +1,33 @@
+<?xml version="0.5" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="2.png" width="2531.5" height="2551">
+	<SubTexture name="down0001" x="2088" y="1701.5" width="408.5" height="392.5" frameX="-379" frameY="-89.5" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="down0002" x="407" y="2150" width="402" height="392" frameX="-383" frameY="-90" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="down0003" x="810.5" y="2121" width="400.5" height="395" frameX="-386" frameY="-87" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="down0004" x="0.5" y="2150" width="405" height="400.5" frameX="-384" frameY="-81.5" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="down0005" x="1683.5" y="1701.5" width="403" height="418" frameX="-383.5" frameY="-61.5" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="idle-alt0001" x="1046" y="0.5" width="513.5" height="424" frameX="-372" frameY="-55.5" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="idle-alt0002" x="0.5" y="1262.5" width="512.5" height="421.5" frameX="-372" frameY="-58" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="idle-alt0003" x="1036" y="853.5" width="511.5" height="419.5" frameX="-372" frameY="-61" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="idle-alt0004" x="1561" y="423.5" width="510.5" height="420.5" frameX="-372" frameY="-60" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="idle-alt0005" x="1561" y="0.5" width="511.5" height="421.5" frameX="-372" frameY="-59" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="idle-alt0006" x="522.5" y="844" width="512" height="422.5" frameX="-372" frameY="-57" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="idle-alt0007" x="1042" y="426" width="513" height="426" frameX="-372" frameY="-54.5" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="left0001" x="765" y="1702.5" width="458" height="406.5" frameX="-286" frameY="-66.5" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="left0002" x="1224.5" y="1702.5" width="457.5" height="405.5" frameX="-286" frameY="-68" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="left0003" x="2074" y="0.5" width="457" height="405.5" frameX="-287.5" frameY="-69" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="left0004" x="2074" y="407.5" width="454" height="405.5" frameX="-293" frameY="-70.5" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="left0005" x="765" y="1274.5" width="460.5" height="426.5" frameX="-294.5" frameY="-53" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="right0001" x="0.5" y="0.5" width="521.5" height="419.5" frameX="-371.5" frameY="-63" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="right0002" x="0.5" y="421.5" width="521.5" height="419" frameX="-371.5" frameY="-63.5" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="right0003" x="523.5" y="0.5" width="521" height="420" frameX="-371.5" frameY="-62.5" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="right0004" x="0.5" y="842" width="520.5" height="419" frameX="-371.5" frameY="-64" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="right0005" x="523.5" y="422" width="517" height="420.5" frameX="-371.5" frameY="-62.5" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="up0001" x="0.5" y="1685.5" width="383" height="463" frameX="-364" frameY="-17" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="up0002" x="1556.5" y="845.5" width="382" height="468" frameX="-364.5" frameY="-11.5" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="up0003" x="385" y="1685.5" width="378.5" height="463" frameX="-368" frameY="-16.5" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="up0004" x="2073" y="814.5" width="377.5" height="451.5" frameX="-369" frameY="-27.5" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="up0005" x="1940" y="1267.5" width="447.5" height="432.5" frameX="-316" frameY="-49" frameWidth="960" frameHeight="540"/>
+</TextureAtlas>

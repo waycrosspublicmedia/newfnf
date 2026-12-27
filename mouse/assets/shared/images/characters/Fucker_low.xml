@@ -1,0 +1,15 @@
+<?xml version="0.5" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="Fucker.png" width="1367" height="1469.5">
+	<SubTexture name="down0001" x="1069.5" y="584" width="273.5" height="527.5" frameX="-373" frameY="-376" frameWidth="1088" frameHeight="1088"/>
+	<SubTexture name="down0002" x="1099.5" y="0.5" width="267" height="532" frameX="-376.5" frameY="-371.5" frameWidth="1088" frameHeight="1088"/>
+	<SubTexture name="idle0000" x="369" y="813" width="429" height="587.5" frameX="-298.5" frameY="-324" frameWidth="1088" frameHeight="1088"/>
+	<SubTexture name="left0001" x="0.5" y="817.5" width="367" height="651.5" frameX="-218.5" frameY="-251.5" frameWidth="1088" frameHeight="1088"/>
+	<SubTexture name="left0002" x="465.5" y="0.5" width="363" height="654" frameX="-224" frameY="-248" frameWidth="1088" frameHeight="1088"/>
+	<SubTexture name="right0001" x="830" y="0.5" width="268" height="582" frameX="-519" frameY="-333.5" frameWidth="1088" frameHeight="1088"/>
+	<SubTexture name="right0002" x="799.5" y="656" width="268.5" height="574.5" frameX="-511" frameY="-337.5" frameWidth="1088" frameHeight="1088"/>
+	<SubTexture name="up0001" x="0.5" y="0.5" width="231" height="815.5" frameX="-403.5" frameY="-101" frameWidth="1088" frameHeight="1088"/>
+	<SubTexture name="up0002" x="233" y="0.5" width="231" height="811" frameX="-400" frameY="-105" frameWidth="1088" frameHeight="1088"/>
+</TextureAtlas>

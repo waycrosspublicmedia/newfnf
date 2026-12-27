@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="Pluto.png" width="1858" height="1501">
+	<SubTexture name="pluto0001" x="961" y="247" width="445" height="249" frameX="-888" frameY="-675" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="pluto00010" x="1" y="738" width="471" height="240" frameX="-888" frameY="-675" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="pluto00011" x="1" y="1" width="478" height="242" frameX="-889" frameY="-674" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="pluto00012" x="1" y="246" width="477" height="243" frameX="-892" frameY="-673" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="pluto00013" x="479" y="492" width="472" height="243" frameX="-892" frameY="-673" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="pluto00014" x="961" y="1" width="467" height="243" frameX="-892" frameY="-673" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="pluto00015" x="1" y="492" width="475" height="243" frameX="-892" frameY="-673" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="pluto00016" x="481" y="246" width="477" height="243" frameX="-892" frameY="-673" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="pluto00017" x="482" y="1" width="474" height="242" frameX="-890" frameY="-674" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="pluto0002" x="475" y="738" width="431" height="261" frameX="-887" frameY="-673" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="pluto0003" x="1" y="1238" width="427" height="262" frameX="-887" frameY="-675" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="pluto0004" x="861" y="1017" width="426" height="264" frameX="-887" frameY="-675" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="pluto0005" x="954" y="499" width="437" height="253" frameX="-887" frameY="-675" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="pluto0006" x="431" y="1238" width="427" height="262" frameX="-887" frameY="-675" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="pluto0007" x="1431" y="1" width="426" height="264" frameX="-887" frameY="-675" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="pluto0008" x="909" y="755" width="431" height="259" frameX="-887" frameY="-675" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="pluto0009" x="1" y="981" width="437" height="254" frameX="-887" frameY="-674" frameWidth="1920" frameHeight="1080"/>
+</TextureAtlas>

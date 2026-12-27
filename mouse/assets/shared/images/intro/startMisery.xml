@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="startMisery.png">
+<SubTexture name="three0000" x="0" y="0" width="220" height="124" frameX="0" frameY="0" frameWidth="220" frameHeight="124" />
+<SubTexture name="three0001" x="220" y="0" width="220" height="124" frameX="0" frameY="0" frameWidth="220" frameHeight="124" />
+<SubTexture name="three0002" x="0" y="124" width="220" height="124" frameX="0" frameY="0" frameWidth="220" frameHeight="124" />
+<SubTexture name="three0003" x="220" y="124" width="220" height="124" frameX="0" frameY="0" frameWidth="220" frameHeight="124" />
+<SubTexture name="three0004" x="0" y="248" width="220" height="124" frameX="0" frameY="0" frameWidth="220" frameHeight="124" />
+<SubTexture name="three0005" x="220" y="248" width="220" height="124" frameX="0" frameY="0" frameWidth="220" frameHeight="124" />
+<SubTexture name="three0006" x="440" y="0" width="220" height="124" frameX="0" frameY="0" frameWidth="220" frameHeight="124" />
+<SubTexture name="two0000" x="440" y="124" width="220" height="124" frameX="0" frameY="0" frameWidth="220" frameHeight="124" />
+<SubTexture name="two0001" x="440" y="248" width="220" height="124" frameX="0" frameY="0" frameWidth="220" frameHeight="124" />
+<SubTexture name="two0002" x="0" y="372" width="220" height="124" frameX="0" frameY="0" frameWidth="220" frameHeight="124" />
+<SubTexture name="two0003" x="220" y="372" width="220" height="124" frameX="0" frameY="0" frameWidth="220" frameHeight="124" />
+<SubTexture name="two0004" x="440" y="372" width="220" height="124" frameX="0" frameY="0" frameWidth="220" frameHeight="124" />
+<SubTexture name="two0005" x="0" y="496" width="220" height="124" frameX="0" frameY="0" frameWidth="220" frameHeight="124" />
+<SubTexture name="two0006" x="220" y="496" width="220" height="124" frameX="0" frameY="0" frameWidth="220" frameHeight="124" />
+<SubTexture name="one0000" x="440" y="496" width="220" height="124" frameX="0" frameY="0" frameWidth="220" frameHeight="124" />
+<SubTexture name="one0001" x="660" y="0" width="220" height="124" frameX="0" frameY="0" frameWidth="220" frameHeight="124" />
+<SubTexture name="one0002" x="660" y="124" width="220" height="124" frameX="0" frameY="0" frameWidth="220" frameHeight="124" />
+<SubTexture name="one0003" x="660" y="248" width="220" height="124" frameX="0" frameY="0" frameWidth="220" frameHeight="124" />
+<SubTexture name="one0004" x="660" y="372" width="220" height="124" frameX="0" frameY="0" frameWidth="220" frameHeight="124" />
+<SubTexture name="go0000" x="660" y="496" width="220" height="124" frameX="0" frameY="0" frameWidth="220" frameHeight="124" />
+<SubTexture name="go0001" x="0" y="620" width="220" height="124" frameX="0" frameY="0" frameWidth="220" frameHeight="124" />
+<SubTexture name="go0002" x="220" y="620" width="220" height="124" frameX="0" frameY="0" frameWidth="220" frameHeight="124" />
+<SubTexture name="go0003" x="440" y="620" width="220" height="124" frameX="0" frameY="0" frameWidth="220" frameHeight="124" />
+<SubTexture name="go0004" x="660" y="620" width="220" height="124" frameX="0" frameY="0" frameWidth="220" frameHeight="124" />
+<SubTexture name="go0005" x="0" y="744" width="220" height="124" frameX="0" frameY="0" frameWidth="220" frameHeight="124" />
+<SubTexture name="go0006" x="220" y="744" width="220" height="124" frameX="0" frameY="0" frameWidth="220" frameHeight="124" />
+</TextureAtlas>

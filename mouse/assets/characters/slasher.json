@@ -1,0 +1,89 @@
+{
+    "no_antialiasing": false,
+    "image": "characters/slasher/1, characters/slasher/2",
+    "position": [
+        -500,
+        -260
+    ],
+    "healthicon": "slasher",
+    "flip_x": false,
+    "healthbar_colors": [
+        241,
+        76,
+        0
+    ],
+    "camera_position": [
+        -100,
+        40
+    ],
+    "sing_duration": 6.1,
+    "scale": 0.8,
+    "animations": [
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": true,
+            "fps": 10,
+            "anim": "idle",
+            "indices": [],
+            "name": "idle0"
+        },
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 10,
+            "anim": "singUP",
+            "indices": [],
+            "name": "up"
+        },
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 10,
+            "anim": "singLEFT",
+            "indices": [],
+            "name": "left"
+        },
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 10,
+            "anim": "singRIGHT",
+            "indices": [],
+            "name": "right"
+        },
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 10,
+            "anim": "singDOWN",
+            "indices": [],
+            "name": "down"
+        },
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 10,
+            "anim": "idle-alt",
+            "indices": [],
+            "name": "idle-alt"
+        }
+    ]
+}

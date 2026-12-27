@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="ticklemehard.png">
+<SubTexture name="ticklemehard idle0000" x="0" y="0" width="173.75" height="198" frameX="-38.25" frameY="-52" frameWidth="250" frameHeight="250" />
+<SubTexture name="ticklemehard idle0001" x="173.75" y="0" width="142" height="198" frameX="-31" frameY="-52" frameWidth="250" frameHeight="250" />
+<SubTexture name="ticklemehard idle0002" x="315.75" y="0" width="142" height="123" frameX="-31" frameY="-127" frameWidth="250" frameHeight="250" />
+<SubTexture name="ticklemehard idle0003" x="0" y="198" width="119.75" height="107.75" frameX="-26" frameY="-142.25" frameWidth="250" frameHeight="250" />
+<SubTexture name="ticklemehard idle0004" x="315.75" y="123" width="119.75" height="70.5" frameX="-26" frameY="-179.5" frameWidth="250" frameHeight="250" />
+<SubTexture name="ticklemehard idle0005" x="119.75" y="198" width="97.75" height="70.5" frameX="-21.25" frameY="-179.5" frameWidth="250" frameHeight="250" />
+<SubTexture name="ticklemehard idle0006" x="315.75" y="123" width="119.75" height="70.5" frameX="-26" frameY="-179.5" frameWidth="250" frameHeight="250" />
+<SubTexture name="ticklemehard idle0007" x="0" y="198" width="119.75" height="107.75" frameX="-26" frameY="-142.25" frameWidth="250" frameHeight="250" />
+<SubTexture name="ticklemehard idle0008" x="315.75" y="0" width="142" height="123" frameX="-31" frameY="-127" frameWidth="250" frameHeight="250" />
+<SubTexture name="ticklemehard idle0009" x="173.75" y="0" width="142" height="198" frameX="-31" frameY="-52" frameWidth="250" frameHeight="250" />
+<SubTexture name="ticklemehard idle0010" x="0" y="0" width="173.75" height="198" frameX="-38.25" frameY="-52" frameWidth="250" frameHeight="250" />
+</TextureAtlas>

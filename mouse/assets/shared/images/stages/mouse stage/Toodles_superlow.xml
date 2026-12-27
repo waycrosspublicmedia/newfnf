@@ -1,0 +1,35 @@
+<?xml version="0.25" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="Toodles.png" width="390.5" height="418.5">
+	<SubTexture name="toodles0001" x="369.75" y="198.5" width="14.25" height="12.25" frameX="-211.5" frameY="-124.75" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="toodles00010" x="359" y="157" width="30.25" height="26" frameX="-169.25" frameY="-115.25" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="toodles00011" x="243.5" y="332.75" width="39.25" height="33.75" frameX="-160.5" frameY="-95" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="toodles00012" x="285.25" y="284.5" width="40.75" height="35" frameX="-159" frameY="-92.5" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="toodles00013" x="243.5" y="297" width="40.75" height="35" frameX="-158.75" frameY="-92.25" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="toodles00014" x="326.75" y="285.25" width="40.75" height="35" frameX="-158.75" frameY="-92" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="toodles00015" x="285" y="320.25" width="40.75" height="35" frameX="-158.75" frameY="-92" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="toodles00016" x="315" y="173.25" width="43.25" height="35.25" frameX="-157.25" frameY="-93.75" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="toodles00017" x="243.5" y="259" width="41" height="37.25" frameX="-161.75" frameY="-82.25" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="toodles00018" x="328" y="246.5" width="41" height="38" frameX="-162.25" frameY="-81.25" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="toodles00019" x="286" y="246.5" width="41.25" height="37.25" frameX="-161" frameY="-84" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="toodles0002" x="243.5" y="199.5" width="14.75" height="16.75" frameX="-211" frameY="-114.25" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="toodles00020" x="348.25" y="119.75" width="42" height="36.5" frameX="-159.5" frameY="-88.5" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="toodles00021" x="315" y="209.25" width="41.75" height="36.5" frameX="-159.75" frameY="-87.75" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="toodles00022" x="243.5" y="221.75" width="41.75" height="36.5" frameX="-160" frameY="-88" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="toodles00023" x="348.25" y="75" width="41.75" height="44" frameX="-161.75" frameY="-89.75" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="toodles00024" x="259.5" y="173.25" width="54.75" height="47.75" frameX="-168.5" frameY="-128.5" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="toodles00025" x="259.5" y="75" width="88" height="97.5" frameX="-174.75" frameY="-127" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="toodles00026" x="0.25" y="199.5" width="242.5" height="218.75" frameX="-149.25" frameY="-34.5" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="toodles00027" x="0.25" y="0.25" width="258.5" height="198.5" frameX="-221.5" frameY="0" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="toodles00028" x="259.5" y="0.25" width="130.75" height="74" frameX="-349.25" frameY="0" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="toodles00029" x="390" y="157" width="0.25" height="0.25" frameX="0" frameY="0" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="toodles0003" x="369.75" y="211.5" width="14.25" height="12.25" frameX="-211.25" frameY="-114" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="toodles0004" x="369.75" y="224.5" width="14.25" height="12.25" frameX="-211.25" frameY="-113.5" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="toodles0005" x="369.75" y="237.5" width="14.25" height="12.25" frameX="-211.25" frameY="-113.25" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="toodles0006" x="369.75" y="250.5" width="14.25" height="12.25" frameX="-211.25" frameY="-113" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="toodles0007" x="369.75" y="263.5" width="14.25" height="12.25" frameX="-211.25" frameY="-113.25" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="toodles0008" x="369.75" y="183.75" width="16.25" height="14" frameX="-207.75" frameY="-116.25" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="toodles0009" x="286" y="221.75" width="24.25" height="21" frameX="-190.75" frameY="-120" frameWidth="480" frameHeight="270"/>
+</TextureAtlas>

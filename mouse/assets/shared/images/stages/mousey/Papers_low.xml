@@ -1,0 +1,19 @@
+<?xml version="0.5" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="Papers.png" width="1851" height="2010.5">
+	<SubTexture name="papers0001" x="962" y="0.5" width="888.5" height="211.5" frameX="-71.5" frameY="-220.5" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="papers00010" x="0.5" y="1478.5" width="759" height="254" frameX="-201" frameY="-131.5" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="papers00011" x="794" y="1223" width="783.5" height="253" frameX="-117" frameY="-134" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="papers00012" x="0.5" y="1223" width="792" height="254" frameX="-11" frameY="-143" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="papers00013" x="761" y="1478.5" width="714.5" height="249.5" frameX="0" frameY="-172" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="papers0002" x="0.5" y="676.5" width="941" height="147" frameX="0" frameY="-229.5" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="papers0003" x="962" y="509" width="830.5" height="159" frameX="0" frameY="-239" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="papers0004" x="0.5" y="0.5" width="960" height="318.5" frameX="0" frameY="-56" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="papers0005" x="962" y="669.5" width="830.5" height="303.5" frameX="-124" frameY="-66.5" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="papers0006" x="0.5" y="825" width="916" height="396.5" frameX="-44" frameY="-87.5" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="papers0007" x="0.5" y="320.5" width="960" height="354.5" frameX="0" frameY="-106.5" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="papers0008" x="962" y="213.5" width="874.5" height="294" frameX="0" frameY="-126" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="papers0009" x="0.5" y="1734" width="613" height="276" frameX="-347" frameY="-137" frameWidth="960" frameHeight="540"/>
+</TextureAtlas>

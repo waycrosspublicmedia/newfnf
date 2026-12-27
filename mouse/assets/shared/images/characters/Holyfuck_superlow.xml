@@ -1,0 +1,10 @@
+<?xml version="0.25" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="Holyfuck.png" width="216.75" height="153.25">
+	<SubTexture name="holyfuck0001" x="115" y="56" width="100.5" height="84.25" frameX="-105.5" frameY="-119.75" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="holyfuck0002" x="0.25" y="83.75" width="110.25" height="69.25" frameX="-104" frameY="-111.5" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="holyfuck0003" x="0.25" y="0.25" width="114" height="82.75" frameX="-111" frameY="-113" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="holyfuck0004" x="115" y="0.25" width="101.5" height="55" frameX="-123.25" frameY="-119" frameWidth="320" frameHeight="320"/>
+</TextureAtlas>

@@ -1,0 +1,43 @@
+<?xml version="0.5" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="Start.png" width="3553" height="3495">
+	<SubTexture name="start0001" x="0.5" y="0.5" width="960" height="540" frameX="0" frameY="0" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start00010" x="1054" y="2150" width="518.5" height="443.5" frameX="-221.5" frameY="-44" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start00011" x="2514" y="0.5" width="518.5" height="443.5" frameX="-221.5" frameY="-44" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start00012" x="2514" y="445.5" width="518.5" height="443.5" frameX="-221.5" frameY="-44" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start00013" x="2476.5" y="890.5" width="518.5" height="443.5" frameX="-221.5" frameY="-44" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start00014" x="2456" y="1335.5" width="518.5" height="443.5" frameX="-221.5" frameY="-44" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start00015" x="2036" y="1780.5" width="518.5" height="443.5" frameX="-221.5" frameY="-44" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start00016" x="0.5" y="2606" width="518.5" height="443.5" frameX="-221.5" frameY="-44" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start00017" x="520.5" y="2606" width="518.5" height="443.5" frameX="-221.5" frameY="-44" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start00018" x="1040.5" y="2603.5" width="518.5" height="443.5" frameX="-221.5" frameY="-44" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start00019" x="1560.5" y="2595" width="518.5" height="443.5" frameX="-221.5" frameY="-44" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start0002" x="0.5" y="542" width="960" height="540" frameX="0" frameY="0" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start00020" x="2080.5" y="2225.5" width="518.5" height="443.5" frameX="-221.5" frameY="-44" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start00021" x="2556" y="1780.5" width="518.5" height="443.5" frameX="-221.5" frameY="-44" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start00022" x="2976" y="1335.5" width="518.5" height="443.5" frameX="-221.5" frameY="-44" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start00023" x="2996.5" y="890.5" width="518.5" height="443.5" frameX="-221.5" frameY="-44" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start00024" x="3034" y="0.5" width="518.5" height="443.5" frameX="-221.5" frameY="-44" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start00025" x="3034" y="445.5" width="518.5" height="443.5" frameX="-221.5" frameY="-44" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start00026" x="2600.5" y="2225.5" width="518.5" height="443.5" frameX="-221.5" frameY="-44" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start00027" x="0.5" y="3051" width="518.5" height="443.5" frameX="-221.5" frameY="-44" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start00028" x="1923.5" y="994.5" width="531" height="432" frameX="-216.5" frameY="-50" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start00029" x="962" y="1625" width="612.5" height="523.5" frameX="-174.5" frameY="-4" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start0003" x="962" y="0.5" width="960" height="540" frameX="0" frameY="0" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start00030" x="1923.5" y="0.5" width="589" height="518.5" frameX="-187.5" frameY="-6.5" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start00031" x="1923.5" y="520.5" width="551.5" height="472.5" frameX="-205" frameY="-29.5" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start00032" x="520.5" y="3051" width="518.5" height="443.5" frameX="-221.5" frameY="-44" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start00033" x="0.5" y="2166.5" width="531" height="438" frameX="-214" frameY="-50" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start00034" x="533" y="2166.5" width="519.5" height="435.5" frameX="-221" frameY="0" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start00035" x="2070.5" y="3040" width="502" height="434" frameX="-230" frameY="0" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start00036" x="1576" y="1625" width="458.5" height="540" frameX="-255.5" frameY="0" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start00037" x="1574" y="2166.5" width="452.5" height="218" frameX="-255" frameY="-322" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start0004" x="962" y="542" width="960" height="540" frameX="0" frameY="0" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start0005" x="0.5" y="1083.5" width="960" height="540" frameX="0" frameY="0" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start0006" x="962" y="1083.5" width="960" height="540" frameX="0" frameY="0" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start0007" x="0.5" y="1625" width="960" height="540" frameX="0" frameY="0" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start0008" x="1560.5" y="3040" width="508.5" height="435.5" frameX="-226.5" frameY="-48" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="start0009" x="1040.5" y="3048.5" width="518.5" height="443.5" frameX="-221.5" frameY="-44" frameWidth="960" frameHeight="540"/>
+</TextureAtlas>

@@ -1,0 +1,78 @@
+{
+    "no_antialiasing": false,
+    "image": "characters/Fucker",
+    "position": [
+        -900,
+        -720
+    ],
+    "healthicon": "Fucker",
+    "flip_x": false,
+    "healthbar_colors": [
+        24,
+        24,
+        41
+    ],
+    "camera_position": [
+        500,
+        600
+    ],
+    "sing_duration": 6.1,
+    "scale": 0.5,
+    "animations": [
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 12,
+            "anim": "idle",
+            "indices": [],
+            "name": "idle"
+        },
+        {
+            "offsets": [
+                8,
+                0
+            ],
+            "loop": false,
+            "fps": 12,
+            "anim": "singUP",
+            "indices": [],
+            "name": "up"
+        },
+        {
+            "offsets": [
+                77.5,
+                15
+            ],
+            "loop": false,
+            "fps": 12,
+            "anim": "singLEFT",
+            "indices": [],
+            "name": "left"
+        },
+        {
+            "offsets": [
+                -34.5,
+                -6
+            ],
+            "loop": false,
+            "fps": 12,
+            "anim": "singRIGHT",
+            "indices": [],
+            "name": "right"
+        },
+        {
+            "offsets": [
+                30,
+                2.5
+            ],
+            "loop": false,
+            "fps": 12,
+            "anim": "singDOWN",
+            "indices": [],
+            "name": "down"
+        }
+    ]
+}

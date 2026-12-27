@@ -1,0 +1,24 @@
+<?xml version="0.25" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="Markusblack.png" width="1442" height="1624.25">
+	<SubTexture name="down0001" x="0.25" y="0.25" width="480" height="270" frameX="0" frameY="0" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="down0002" x="0.25" y="271" width="480" height="270" frameX="0" frameY="0" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="down0003" x="481" y="0.25" width="480" height="270" frameX="0" frameY="0" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="idle0001" x="481" y="271" width="480" height="270" frameX="0" frameY="0" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="idle0002" x="0.25" y="541.75" width="480" height="270" frameX="0" frameY="0" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="idle0003" x="481" y="541.75" width="480" height="270" frameX="0" frameY="0" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="idle0004" x="0.25" y="812.5" width="480" height="270" frameX="0" frameY="0" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="idle0005" x="481" y="812.5" width="480" height="270" frameX="0" frameY="0" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="idle0006" x="961.75" y="0.25" width="480" height="270" frameX="0" frameY="0" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="left0001" x="961.75" y="271" width="480" height="270" frameX="0" frameY="0" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="left0002" x="961.75" y="541.75" width="480" height="270" frameX="0" frameY="0" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="left0003" x="961.75" y="812.5" width="480" height="270" frameX="0" frameY="0" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="right0001" x="0.25" y="1083.25" width="480" height="270" frameX="0" frameY="0" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="right0002" x="481" y="1083.25" width="480" height="270" frameX="0" frameY="0" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="right0003" x="961.75" y="1083.25" width="480" height="270" frameX="0" frameY="0" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="up0001" x="0.25" y="1354" width="480" height="270" frameX="0" frameY="0" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="up0002" x="481" y="1354" width="480" height="270" frameX="0" frameY="0" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="up0003" x="961.75" y="1354" width="480" height="270" frameX="0" frameY="0" frameWidth="480" frameHeight="270"/>
+</TextureAtlas>

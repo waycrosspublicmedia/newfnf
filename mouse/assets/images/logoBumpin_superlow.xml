@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="mouselogoidle.png">
+<SubTexture name="logo bumpin0000" x="233.5" y="223.75" width="230.25" height="212.75" frameX="-41.25" frameY="-30.25" frameWidth="404.5" frameHeight="318" />
+<SubTexture name="logo bumpin0001" x="0" y="0" width="242.25" height="223.75" frameX="-35" frameY="-23.5" frameWidth="404.5" frameHeight="318" />
+<SubTexture name="logo bumpin0002" x="0" y="0" width="242.25" height="223.75" frameX="-35" frameY="-23.5" frameWidth="404.5" frameHeight="318" />
+<SubTexture name="logo bumpin0003" x="242.25" y="0" width="235.25" height="217.25" frameX="-39" frameY="-27.5" frameWidth="404.5" frameHeight="318" />
+<SubTexture name="logo bumpin0004" x="242.25" y="0" width="235.25" height="217.25" frameX="-39" frameY="-27.5" frameWidth="404.5" frameHeight="318" />
+<SubTexture name="logo bumpin0005" x="0" y="223.75" width="233.5" height="215.5" frameX="-39.5" frameY="-28.75" frameWidth="404.5" frameHeight="318" />
+<SubTexture name="logo bumpin0006" x="0" y="223.75" width="233.5" height="215.5" frameX="-39.5" frameY="-28.75" frameWidth="404.5" frameHeight="318" />
+<SubTexture name="logo bumpin0007" x="0" y="223.75" width="233.5" height="215.5" frameX="-39.5" frameY="-28.75" frameWidth="404.5" frameHeight="318" />
+<SubTexture name="logo bumpin0008" x="0" y="223.75" width="233.5" height="215.5" frameX="-39.5" frameY="-28.75" frameWidth="404.5" frameHeight="318" />
+<SubTexture name="logo bumpin0009" x="0" y="223.75" width="233.5" height="215.5" frameX="-39.5" frameY="-28.75" frameWidth="404.5" frameHeight="318" />
+<SubTexture name="logo bumpin0010" x="0" y="223.75" width="233.5" height="215.5" frameX="-39.5" frameY="-28.75" frameWidth="404.5" frameHeight="318" />
+<SubTexture name="logo bumpin0011" x="0" y="223.75" width="233.5" height="215.5" frameX="-39.5" frameY="-28.75" frameWidth="404.5" frameHeight="318" />
+<SubTexture name="logo bumpin0012" x="0" y="223.75" width="233.5" height="215.5" frameX="-39.5" frameY="-28.75" frameWidth="404.5" frameHeight="318" />
+<SubTexture name="logo bumpin0013" x="0" y="223.75" width="233.5" height="215.5" frameX="-39.5" frameY="-28.75" frameWidth="404.5" frameHeight="318" />
+<SubTexture name="logo bumpin0014" x="0" y="223.75" width="233.5" height="215.5" frameX="-39.5" frameY="-28.75" frameWidth="404.5" frameHeight="318" />
+</TextureAtlas>

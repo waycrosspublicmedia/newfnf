@@ -1,0 +1,16 @@
+<?xml version="0.5" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="Miserylegs.png" width="696" height="656.5">
+	<SubTexture name="walk0001" x="322.5" y="160.5" width="189" height="162.5" frameX="-179" frameY="-397" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="walk00010" x="363.5" y="490.5" width="148.5" height="164.5" frameX="-203.5" frameY="-399" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="walk0002" x="322.5" y="0.5" width="194.5" height="158.5" frameX="-180.5" frameY="-402" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="walk0003" x="182.5" y="494.5" width="179.5" height="154.5" frameX="-183.5" frameY="-407" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="walk0004" x="511.5" y="324.5" width="126" height="156.5" frameX="-199.5" frameY="-399" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="walk0005" x="513" y="167" width="148.5" height="151" frameX="-203.5" frameY="-412.5" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="walk0006" x="0.5" y="494.5" width="180.5" height="161.5" frameX="-180.5" frameY="-405" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="walk0007" x="322.5" y="324.5" width="187.5" height="164.5" frameX="-181.5" frameY="-402.5" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="walk0008" x="518.5" y="0.5" width="177" height="165" frameX="-182" frameY="-400" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="walk0009" x="0.5" y="0.5" width="320.5" height="492.5" frameX="0" frameY="-64.5" frameWidth="640" frameHeight="640"/>
+</TextureAtlas>

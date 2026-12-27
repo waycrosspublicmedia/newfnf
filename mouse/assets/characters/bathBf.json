@@ -1,0 +1,122 @@
+{
+    "no_antialiasing": false,
+    "image": "characters/bathBf",
+    "position": [
+        -1170,
+        -310
+    ],
+    "healthicon": "bathBf",
+    "flip_x": true,
+    "healthbar_colors": [
+        102,
+        47,
+        9
+    ],
+    "camera_position": [
+        100,
+        100
+    ],
+    "sing_duration": 4,
+    "scale": 0.8,
+    "animations": [
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 10,
+            "anim": "idle",
+            "indices": [],
+            "name": "idle"
+        },
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 10,
+            "anim": "singUP",
+            "indices": [],
+            "name": "up"
+        },
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 10,
+            "anim": "singLEFT",
+            "indices": [],
+            "name": "left"
+        },
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 10,
+            "anim": "singRIGHT",
+            "indices": [],
+            "name": "right"
+        },
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 10,
+            "anim": "singDOWN",
+            "indices": [],
+            "name": "down"
+        },
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 5,
+            "anim": "singUPmiss",
+            "indices": [],
+            "name": "miss"
+        },
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 5,
+            "anim": "singLEFTmiss",
+            "indices": [],
+            "name": "miss"
+        },
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 5,
+            "anim": "singRIGHTmiss",
+            "indices": [],
+            "name": "miss"
+        },
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 5,
+            "anim": "singDOWNmiss",
+            "indices": [],
+            "name": "miss"
+        }
+    ]
+}

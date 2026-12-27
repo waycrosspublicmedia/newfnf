@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="Donald0.png" width="2466" height="2387">
+	<SubTexture name="GIF_20250408_061835_380" x="2313" y="175" width="102" height="163" frameX="-28" frameY="-163" frameWidth="746" frameHeight="420"/>
+	<SubTexture name="GIF_20250408_061904_274" x="2313" y="341" width="99" height="161" frameX="-0" frameY="-165" frameWidth="746" frameHeight="420"/>
+	<SubTexture name="ani0001" x="2167" y="1170" width="105" height="328" frameX="-1815" frameY="-752" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="ani00010" x="1160" y="1180" width="568" height="380" frameX="-1102" frameY="-700" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="ani00011" x="583" y="807" width="574" height="390" frameX="-1018" frameY="-690" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="ani00012" x="1" y="1" width="579" height="400" frameX="-935" frameY="-680" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="ani00013" x="1" y="404" width="579" height="400" frameX="-855" frameY="-680" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="ani00014" x="1165" y="1" width="574" height="390" frameX="-778" frameY="-690" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="ani00015" x="1" y="1603" width="568" height="380" frameX="-702" frameY="-700" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="ani00016" x="572" y="1603" width="568" height="380" frameX="-622" frameY="-700" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="ani00017" x="1165" y="394" width="574" height="390" frameX="-538" frameY="-690" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="ani00018" x="583" y="1" width="579" height="400" frameX="-455" frameY="-680" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="ani00019" x="583" y="404" width="579" height="400" frameX="-375" frameY="-680" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="ani0002" x="873" y="1986" width="182" height="380" frameX="-1738" frameY="-700" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="ani00020" x="1165" y="787" width="574" height="390" frameX="-298" frameY="-690" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="ani00021" x="1143" y="1603" width="568" height="380" frameX="-222" frameY="-700" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="ani00022" x="1742" y="1" width="568" height="380" frameX="-142" frameY="-700" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="ani00023" x="1" y="1210" width="574" height="390" frameX="-58" frameY="-690" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="ani00024" x="1742" y="767" width="554" height="400" frameX="-0" frameY="-680" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="ani00025" x="1" y="1986" width="474" height="400" frameX="-0" frameY="-680" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="ani00026" x="478" y="1986" width="392" height="390" frameX="-0" frameY="-690" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="ani00027" x="1660" y="1986" width="310" height="377" frameX="-0" frameY="-703" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="ani00028" x="1973" y="1966" width="230" height="334" frameX="-0" frameY="-746" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="ani00029" x="2313" y="1" width="152" height="171" frameX="-0" frameY="-909" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="ani0003" x="1058" y="1986" width="258" height="380" frameX="-1662" frameY="-700" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="ani00030" x="2313" y="505" width="74" height="126" frameX="-0" frameY="-954" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="ani0004" x="1319" y="1986" width="338" height="380" frameX="-1582" frameY="-700" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="ani0005" x="1742" y="1170" width="422" height="390" frameX="-1498" frameY="-690" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="ani0006" x="1714" y="1563" width="505" height="400" frameX="-1415" frameY="-680" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="ani0007" x="1" y="807" width="579" height="400" frameX="-1335" frameY="-680" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="ani0008" x="578" y="1210" width="574" height="390" frameX="-1258" frameY="-690" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="ani0009" x="1742" y="384" width="568" height="380" frameX="-1182" frameY="-700" frameWidth="1920" frameHeight="1080"/>
+</TextureAtlas>

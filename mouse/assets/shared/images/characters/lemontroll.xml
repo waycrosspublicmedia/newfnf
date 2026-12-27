@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="lemontroll.png">
+<SubTexture name="lemontroll down0000" x="2985" y="1163" width="750" height="1126" frameX="-215" frameY="-235" frameWidth="1302" frameHeight="1590" />
+<SubTexture name="lemontroll down0001" x="2985" y="0" width="755" height="1163" frameX="-214" frameY="-206" frameWidth="1302" frameHeight="1590" />
+<SubTexture name="lemontroll idle0000" x="1488" y="0" width="756" height="1211" frameX="-242" frameY="-152" frameWidth="1302" frameHeight="1590" />
+<SubTexture name="lemontroll left0000" x="1504" y="1273" width="739" height="1179" frameX="0" frameY="-188" frameWidth="1302" frameHeight="1590" />
+<SubTexture name="lemontroll left0001" x="751" y="1273" width="753" height="1200" frameX="-31" frameY="-165" frameWidth="1302" frameHeight="1590" />
+<SubTexture name="lemontroll right0000" x="2244" y="0" width="741" height="1207" frameX="-345" frameY="-161" frameWidth="1302" frameHeight="1590" />
+<SubTexture name="lemontroll right0001" x="0" y="1273" width="751" height="1205" frameX="-279" frameY="-163" frameWidth="1302" frameHeight="1590" />
+<SubTexture name="lemontroll up0000" x="0" y="0" width="738" height="1273" frameX="-175" frameY="-85" frameWidth="1302" frameHeight="1590" />
+<SubTexture name="lemontroll up0001" x="738" y="0" width="750" height="1245" frameX="-181" frameY="-113" frameWidth="1302" frameHeight="1590" />
+<SubTexture name="lemontroll miss0000" x="0" y="2478" width="975" height="1107" frameX="-212" frameY="-235" frameWidth="1302" frameHeight="1590" />
+</TextureAtlas>

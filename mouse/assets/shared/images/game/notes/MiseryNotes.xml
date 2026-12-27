@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="MiseryNotes.png">
+<SubTexture name="arrowLEFT0000" x="466" y="111" width="93" height="102" frameX="-35" frameY="-32" frameWidth="156" frameHeight="159" />
+<SubTexture name="arrowLEFT0001" x="466" y="111" width="93" height="102" frameX="-35" frameY="-32" frameWidth="156" frameHeight="159" />
+<SubTexture name="arrowLEFT0002" x="466" y="315" width="93" height="101" frameX="-35" frameY="-33" frameWidth="156" frameHeight="159" />
+<SubTexture name="arrowLEFT0003" x="466" y="315" width="93" height="101" frameX="-35" frameY="-33" frameWidth="156" frameHeight="159" />
+<SubTexture name="left press0000" x="566" y="181" width="89" height="87" frameX="-37" frameY="-40" frameWidth="156" frameHeight="159" />
+<SubTexture name="left press0001" x="117" y="424" width="97" height="101" frameX="-33" frameY="-33" frameWidth="156" frameHeight="159" />
+<SubTexture name="left confirm0000" x="334" y="293" width="108" height="117" frameX="-28" frameY="-25" frameWidth="156" frameHeight="159" />
+<SubTexture name="left confirm0001" x="466" y="0" width="100" height="111" frameX="-31" frameY="-28" frameWidth="156" frameHeight="159" />
+<SubTexture name="purple0000" x="466" y="213" width="93" height="102" frameX="-35" frameY="-32" frameWidth="156" frameHeight="159" />
+<SubTexture name="purple hold piece0000" x="566" y="354" width="24" height="62" frameX="-13" frameY="0" frameWidth="50" frameHeight="62" />
+<SubTexture name="pruple end hold0000" x="590" y="354" width="24" height="57" frameX="-13" frameY="0" frameWidth="50" frameHeight="62" />
+<SubTexture name="arrowDOWN0000" x="379" y="131" width="87" height="130" frameX="-30" frameY="-19" frameWidth="156" frameHeight="159" />
+<SubTexture name="arrowDOWN0001" x="379" y="131" width="87" height="130" frameX="-30" frameY="-19" frameWidth="156" frameHeight="159" />
+<SubTexture name="arrowDOWN0002" x="379" y="0" width="87" height="131" frameX="-30" frameY="-18" frameWidth="156" frameHeight="159" />
+<SubTexture name="arrowDOWN0003" x="379" y="0" width="87" height="131" frameX="-30" frameY="-18" frameWidth="156" frameHeight="159" />
+<SubTexture name="down press0000" x="251" y="293" width="83" height="122" frameX="-32" frameY="-23" frameWidth="156" frameHeight="159" />
+<SubTexture name="down press0001" x="0" y="293" width="89" height="131" frameX="-29" frameY="-18" frameWidth="156" frameHeight="159" />
+<SubTexture name="down confirm0000" x="94" y="0" width="101" height="148" frameX="-23" frameY="-10" frameWidth="156" frameHeight="159" />
+<SubTexture name="down confirm0001" x="284" y="0" width="95" height="140" frameX="-26" frameY="-14" frameWidth="156" frameHeight="159" />
+<SubTexture name="blue0000" x="89" y="293" width="87" height="130" frameX="-30" frameY="-19" frameWidth="156" frameHeight="159" />
+<SubTexture name="arrowUP0000" x="0" y="155" width="81" height="138" frameX="-35" frameY="-9" frameWidth="156" frameHeight="159" />
+<SubTexture name="arrowUP0001" x="0" y="155" width="81" height="138" frameX="-35" frameY="-9" frameWidth="156" frameHeight="159" />
+<SubTexture name="arrowUP0002" x="81" y="155" width="81" height="138" frameX="-35" frameY="-9" frameWidth="156" frameHeight="159" />
+<SubTexture name="arrowUP0003" x="81" y="155" width="81" height="138" frameX="-35" frameY="-9" frameWidth="156" frameHeight="159" />
+<SubTexture name="up press0000" x="176" y="293" width="75" height="123" frameX="-38" frameY="-16" frameWidth="156" frameHeight="159" />
+<SubTexture name="up press0001" x="243" y="155" width="81" height="136" frameX="-35" frameY="-10" frameWidth="156" frameHeight="159" />
+<SubTexture name="up confirm0000" x="0" y="0" width="94" height="155" frameX="-28" frameY="-1" frameWidth="156" frameHeight="159" />
+<SubTexture name="up confirm0001" x="195" y="0" width="89" height="148" frameX="-31" frameY="-4" frameWidth="156" frameHeight="159" />
+<SubTexture name="green0000" x="162" y="155" width="81" height="138" frameX="-35" frameY="-9" frameWidth="156" frameHeight="159" />
+<SubTexture name="blue hold piece0000" x="566" y="354" width="24" height="62" frameX="-13" frameY="0" frameWidth="50" frameHeight="62" />
+<SubTexture name="blue hold end0000" x="590" y="354" width="24" height="57" frameX="-13" frameY="0" frameWidth="50" frameHeight="62" />
+<SubTexture name="green hold piece0000" x="566" y="354" width="24" height="62" frameX="-13" frameY="0" frameWidth="50" frameHeight="62" />
+<SubTexture name="green hold end0000" x="590" y="354" width="24" height="57" frameX="-13" frameY="0" frameWidth="50" frameHeight="62" />
+<SubTexture name="arrowRIGHT0000" x="566" y="91" width="100" height="90" frameX="-29" frameY="-38" frameWidth="156" frameHeight="159" />
+<SubTexture name="arrowRIGHT0001" x="566" y="91" width="100" height="90" frameX="-29" frameY="-38" frameWidth="156" frameHeight="159" />
+<SubTexture name="arrowRIGHT0002" x="418" y="424" width="101" height="91" frameX="-28" frameY="-38" frameWidth="156" frameHeight="159" />
+<SubTexture name="arrowRIGHT0003" x="418" y="424" width="101" height="91" frameX="-28" frameY="-38" frameWidth="156" frameHeight="159" />
+<SubTexture name="right press0000" x="566" y="268" width="93" height="86" frameX="-32" frameY="-40" frameWidth="156" frameHeight="159" />
+<SubTexture name="right press0001" x="321" y="424" width="97" height="93" frameX="-30" frameY="-37" frameWidth="156" frameHeight="159" />
+<SubTexture name="right confirm0000" x="0" y="424" width="117" height="105" frameX="-20" frameY="-31" frameWidth="156" frameHeight="159" />
+<SubTexture name="right confirm0001" x="214" y="424" width="107" height="99" frameX="-25" frameY="-34" frameWidth="156" frameHeight="159" />
+<SubTexture name="red0000" x="566" y="0" width="101" height="91" frameX="-28" frameY="-38" frameWidth="156" frameHeight="159" />
+<SubTexture name="red hold piece0000" x="566" y="354" width="24" height="62" frameX="-13" frameY="0" frameWidth="50" frameHeight="62" />
+<SubTexture name="red hold end0000" x="590" y="354" width="24" height="57" frameX="-13" frameY="0" frameWidth="50" frameHeight="62" />
+</TextureAtlas>

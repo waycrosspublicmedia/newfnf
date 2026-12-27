@@ -1,0 +1,13 @@
+<?xml version="0.5" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="Goofy.png" width="450.5" height="564">
+	<SubTexture name="goofy0001" x="0.5" y="0.5" width="110.5" height="281" frameX="-366.5" frameY="-102.5" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="goofy0002" x="224.5" y="0.5" width="111.5" height="280.5" frameX="-365.5" frameY="-103" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="goofy0003" x="337.5" y="0.5" width="112.5" height="279.5" frameX="-364.5" frameY="-104" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="goofy0004" x="337.5" y="281.5" width="111.5" height="279.5" frameX="-365.5" frameY="-104" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="goofy0005" x="0.5" y="283" width="111" height="280.5" frameX="-366" frameY="-103" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="goofy0006" x="113" y="283" width="111" height="280.5" frameX="-366" frameY="-103" frameWidth="960" frameHeight="540"/>
+	<SubTexture name="goofy0007" x="112.5" y="0.5" width="110.5" height="281" frameX="-366.5" frameY="-102.5" frameWidth="960" frameHeight="540"/>
+</TextureAtlas>

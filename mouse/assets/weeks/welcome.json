@@ -1,0 +1,32 @@
+{
+    "storyName": "welcome",
+    "difficulties": "hard",
+    "hideFreeplay": false,
+    "weekBackground": "welcome",
+    "weekBefore": "tutorial",
+    "freeplayColor": [
+        146,
+        113,
+        253
+    ],
+    "startUnlocked": true,
+    "hideStoryMode": false,
+    "songs": [
+        [
+            "welcome",
+            "Markus",
+            [
+                146,
+                113,
+                253
+            ]
+        ]
+    ],
+    "weekCharacters": [
+        "",
+        "",
+        ""
+    ],
+    "hiddenUntilUnlocked": false,
+    "weekName": ""
+}

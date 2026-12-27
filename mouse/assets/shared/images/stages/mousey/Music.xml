@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="Music.png" width="3845" height="2338">
+	<SubTexture name="music0001" x="1" y="1" width="1920" height="434" frameX="-0" frameY="-322" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="music00010" x="1" y="438" width="1920" height="436" frameX="-0" frameY="-320" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="music0002" x="1" y="877" width="1920" height="432" frameX="-0" frameY="-325" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="music0003" x="1" y="1312" width="1920" height="434" frameX="-0" frameY="-327" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="music0004" x="1" y="1749" width="1920" height="426" frameX="-0" frameY="-330" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="music0005" x="1924" y="1" width="1920" height="461" frameX="-0" frameY="-296" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="music0006" x="1924" y="465" width="1920" height="467" frameX="-0" frameY="-302" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="music0007" x="1924" y="935" width="1920" height="461" frameX="-0" frameY="-310" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="music0008" x="1924" y="1399" width="1920" height="475" frameX="-0" frameY="-297" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="music0009" x="1924" y="1877" width="1920" height="460" frameX="-0" frameY="-299" frameWidth="1920" frameHeight="1080"/>
+</TextureAtlas>

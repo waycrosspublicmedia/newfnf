@@ -1,0 +1,122 @@
+{
+    "no_antialiasing": false,
+    "image": "characters/lemontroll",
+    "position": [
+        -400,
+        -240
+    ],
+    "healthicon": "Lemon",
+    "flip_x": true,
+    "healthbar_colors": [
+        255,
+        221,
+        0
+    ],
+    "camera_position": [
+        180,
+        400
+    ],
+    "sing_duration": 4,
+    "scale": 0.4,
+    "animations": [
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 12,
+            "anim": "idle",
+            "indices": [],
+            "name": "lemontroll idle"
+        },
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 12,
+            "anim": "singUP",
+            "indices": [],
+            "name": "lemontroll up"
+        },
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 12,
+            "anim": "singLEFT",
+            "indices": [],
+            "name": "lemontroll left"
+        },
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 12,
+            "anim": "singRIGHT",
+            "indices": [],
+            "name": "lemontroll right"
+        },
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 12,
+            "anim": "singDOWN",
+            "indices": [],
+            "name": "lemontroll down"
+        },
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 12,
+            "anim": "singUPmiss",
+            "indices": [],
+            "name": "lemontroll miss"
+        },
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 12,
+            "anim": "singLEFTmiss",
+            "indices": [],
+            "name": "lemontroll miss"
+        },
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 12,
+            "anim": "singRIGHTmiss",
+            "indices": [],
+            "name": "lemontroll miss"
+        },
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 12,
+            "anim": "singDOWNmiss",
+            "indices": [],
+            "name": "lemontroll miss"
+        }
+    ]
+}

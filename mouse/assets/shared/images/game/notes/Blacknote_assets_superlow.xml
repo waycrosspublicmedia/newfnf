@@ -1,0 +1,34 @@
+<?xml version="0.25" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="Blacknote_assets.png" width="347.75" height="316.25">
+	<SubTexture name="arrowDOWN0000" x="165.25" y="215.75" width="67.75" height="99" frameX="-86.5" frameY="-125" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="arrowLEFT0000" x="300.5" y="160" width="44.5" height="51.5" frameX="-42.25" frameY="-162.75" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="arrowRIGHT0000" x="251.5" y="164.5" width="41" height="49.25" frameX="-230.25" frameY="-170.75" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="arrowUP0000" x="177.25" y="0.25" width="83" height="107" frameX="-152.5" frameY="-112.25" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="blue hold end0000" x="76" y="219.5" width="7.25" height="38.5" frameX="-62" frameY="-277.5" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="blue hold piece0000" x="76" y="258.75" width="6.75" height="41.25" frameX="-62" frameY="-228" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="blue0000" x="233.75" y="215.75" width="66.75" height="93.75" frameX="-89.5" frameY="-130.5" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="down confirm0001" x="177.25" y="108" width="73.5" height="107" frameX="-83.5" frameY="-121.25" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="down confirm0002" x="0.25" y="0.25" width="110.25" height="102" frameX="-70" frameY="-123.5" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="down press0000" x="111.25" y="0.25" width="61.25" height="89.5" frameX="-89.75" frameY="-129.75" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="green hold end0000" x="76" y="219.5" width="7.25" height="38.5" frameX="-62" frameY="-277.5" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="green hold piece0000" x="76" y="258.75" width="6.75" height="41.25" frameX="-62" frameY="-228" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="green0000" x="90.75" y="214" width="73.75" height="100.5" frameX="-159.75" frameY="-117" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="left confirm0001" x="251.5" y="108" width="48.25" height="55.75" frameX="-40.5" frameY="-160.75" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="left confirm0002" x="261" y="0.25" width="46" height="53.25" frameX="-41.75" frameY="-161.75" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="left press0000" x="301.25" y="264" width="40.5" height="46.5" frameX="-44.25" frameY="-165.25" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="pruple end hold0000" x="76" y="219.5" width="7.25" height="38.5" frameX="-62" frameY="-277.5" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="purple hold piece0000" x="76" y="258.75" width="6.75" height="41.25" frameX="-62" frameY="-228" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="purple0000" x="300.5" y="108.5" width="45.75" height="50.75" frameX="-43" frameY="-165" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="red hold end0000" x="76" y="219.5" width="7.25" height="38.5" frameX="-62" frameY="-277.5" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="red hold piece0000" x="76" y="258.75" width="6.75" height="41.25" frameX="-62" frameY="-228" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="red0000" x="307.75" y="0.25" width="39.75" height="49.25" frameX="-231" frameY="-171.25" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="right confirm0001" x="300.5" y="54.25" width="44.25" height="53.5" frameX="-228.5" frameY="-168.25" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="right confirm0002" x="301.25" y="212.25" width="42.5" height="51" frameX="-229.25" frameY="-169.75" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="right press0000" x="261" y="54.25" width="37" height="44.75" frameX="-232.25" frameY="-173" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="up confirm0001" x="0.25" y="103" width="89.75" height="115.75" frameX="-148.5" frameY="-107.5" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="up confirm0002" x="90.75" y="103" width="85.75" height="110.25" frameX="-151" frameY="-110.25" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="up press0000" x="0.25" y="219.5" width="75" height="96.5" frameX="-156.5" frameY="-117.5" frameWidth="320" frameHeight="320"/>
+</TextureAtlas>

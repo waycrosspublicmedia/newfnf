@@ -1,0 +1,30 @@
+<?xml version="0.25" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="Gf-CBP-orange.png" width="584" height="597.75">
+	<SubTexture name="dance0001" x="0.25" y="0.25" width="81.25" height="149" frameX="-97.5" frameY="-76" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="dance0002" x="172" y="449.5" width="85.25" height="146.5" frameX="-95.25" frameY="-78.5" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="dance0003" x="258" y="449.5" width="88.75" height="146.25" frameX="-95.25" frameY="-78.75" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="dance0004" x="0.25" y="449.5" width="88.5" height="148" frameX="-96.5" frameY="-77" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="dance0005" x="327.25" y="299.75" width="89.5" height="148.75" frameX="-97.5" frameY="-76.25" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="dance0006" x="82.25" y="0.25" width="91" height="149" frameX="-97.75" frameY="-76" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="dance0007" x="0.25" y="150" width="91.75" height="149" frameX="-97.75" frameY="-76" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="dance0008" x="92.75" y="150" width="81" height="149" frameX="-97.75" frameY="-76" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="dance0009" x="174" y="0.25" width="81" height="149" frameX="-97.75" frameY="-76" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="extra0001" x="174.5" y="150" width="81" height="149" frameX="-97.75" frameY="-76" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="extra00010" x="501.25" y="0.25" width="82.5" height="145.5" frameX="-95.75" frameY="-79.5" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="extra00011" x="500.5" y="149.75" width="83" height="145.25" frameX="-95.75" frameY="-79.75" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="extra00012" x="417.5" y="298.75" width="82.25" height="146.5" frameX="-96.5" frameY="-78.5" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="extra00013" x="338" y="149.75" width="81.25" height="148.25" frameX="-97.5" frameY="-76.75" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="extra00014" x="337.5" y="0.25" width="81" height="148.75" frameX="-97.75" frameY="-76.25" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="extra00015" x="255.75" y="0.25" width="81" height="149" frameX="-97.75" frameY="-76" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="extra0002" x="0.25" y="299.75" width="81" height="149" frameX="-97.75" frameY="-76" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="extra0003" x="82" y="299.75" width="81" height="149" frameX="-97.75" frameY="-76" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="extra0004" x="163.75" y="299.75" width="81" height="149" frameX="-97.75" frameY="-76" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="extra0005" x="245.5" y="299.75" width="81" height="149" frameX="-97.75" frameY="-76" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="extra0006" x="256.25" y="150" width="81" height="149" frameX="-97.75" frameY="-76" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="extra0007" x="419.25" y="0.25" width="81.25" height="148.75" frameX="-97.5" frameY="-76.25" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="extra0008" x="89.5" y="449.5" width="81.75" height="148" frameX="-97" frameY="-77" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="extra0009" x="417.5" y="446" width="82" height="146" frameX="-96.25" frameY="-79" frameWidth="320" frameHeight="320"/>
+</TextureAtlas>
