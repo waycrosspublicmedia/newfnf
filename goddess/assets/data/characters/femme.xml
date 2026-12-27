@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="10" y="-600" scale="0.75" camx="-430" camy="-50" icon="femme" color="#FF437B">
+	<anim name="idle" anim="femmeIDLE" x="350" y="70"/>
+	<anim name="singDOWN" anim="femmeDOWN" x="350" y="46.33"/>
+	<anim name="singLEFT" anim="femmeLEFT" x="881.33" y="119.01"/>
+	<anim name="singRIGHT" anim="femmeRIGHT" x="65" y="95.34"/>
+	<anim name="singUP" anim="femmeUP" x="684" y="257.67"/>
+</character>

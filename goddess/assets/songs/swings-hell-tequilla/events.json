@@ -1,0 +1,106 @@
+{
+	"events": [
+		{
+			"params": [
+				false,
+				1.5,
+				4,
+				"linear",
+				"In"
+			],
+			"name": "Saturation Effect",
+			"time": 67500
+		},
+		{
+			"params": [
+				true,
+				0,
+				8,
+				"quart",
+				"Out",
+				"camHUD"
+			],
+			"name": "Cinematic Bars",
+			"time": 67500
+		},
+		{
+			"params": [
+				true,
+				1,
+				8,
+				"quart",
+				"Out"
+			],
+			"name": "Saturation Effect",
+			"time": 67517.578125
+		},
+		{
+			"params": [
+				false,
+				1.5,
+				4,
+				"linear",
+				"In"
+			],
+			"time": 97500,
+			"name": "Saturation Effect"
+		},
+		{
+			"params": [
+				true,
+				0,
+				8,
+				"quart",
+				"Out",
+				"camHUD"
+			],
+			"time": 97500,
+			"name": "Cinematic Bars"
+		},
+		{
+			"params": [
+				true,
+				1,
+				8,
+				"quart",
+				"Out"
+			],
+			"time": 97517.578125,
+			"name": "Saturation Effect"
+		},
+		{
+			"params": [
+				false,
+				1.5,
+				4,
+				"linear",
+				"In"
+			],
+			"name": "Saturation Effect",
+			"time": 129375
+		},
+		{
+			"params": [
+				true,
+				0,
+				8,
+				"quart",
+				"Out",
+				"camHUD"
+			],
+			"name": "Cinematic Bars",
+			"time": 129375
+		},
+		{
+			"params": [
+				true,
+				1.2,
+				8,
+				"quart",
+				"Out"
+			],
+			"name": "Saturation Effect",
+			"time": 129392.578125
+		}
+	]
+}

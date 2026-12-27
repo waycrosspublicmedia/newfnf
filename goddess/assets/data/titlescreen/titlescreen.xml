@@ -1,0 +1,55 @@
+<!DOCTYPE codename-titlestate >
+<titlestate>
+	<intro length="16">
+		<text beat="1">
+			<line text="Goddess Reflux Funkin by" />
+		</text>
+
+		<text beat="3">
+			<line text="Goddess Reflux Funkin by" />
+			<line text="Enoki" />
+			<line text="presents" />
+		</text>
+
+		<text beat="4" /> <!-- clears the screen !-->
+
+		<text beat="5">
+			<line text="A FNF mod" />
+			<line text="for" />
+		</text>
+
+		<text beat="7">
+			<line text="A FNF mod" />
+			<line text="for" />
+			<line text="Drunken Goddess Reflux" />
+		</text>
+
+		<text beat="8" /> <!-- clears the screen !-->
+
+		<text beat="9">
+			<line text="Abandon all despair" />
+		</text>
+
+		<text beat="11">
+			<line text="Abandon all despair" />
+			<line text="Ye who enter here" />
+		</text>
+
+		<text beat="12"/>
+
+		<text beat="13">
+			<line text="Friday" />
+		</text>
+
+		<text beat="14">
+			<line text="Friday" />
+			<line text="Night" />
+		</text>
+
+		<text beat="15">
+			<line text="Friday" />
+			<line text="Night" />
+			<line text="Funkin'" />
+		</text>
+	</intro>
+</titlestate>

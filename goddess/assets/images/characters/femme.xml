@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="femme.png">
+<SubTexture name="femmeDOWN0000" x="1838" y="5210" width="1665" height="1597" frameX="-2" frameY="-30" frameWidth="1667" frameHeight="1632" />
+<SubTexture name="femmeDOWN0001" x="1838" y="5210" width="1665" height="1597" frameX="-2" frameY="-30" frameWidth="1667" frameHeight="1632" />
+<SubTexture name="femmeDOWN0002" x="4419" y="1718" width="1666" height="1602" frameX="0" frameY="-30" frameWidth="1667" frameHeight="1632" />
+<SubTexture name="femmeDOWN0003" x="4419" y="1718" width="1666" height="1602" frameX="0" frameY="-30" frameWidth="1667" frameHeight="1632" />
+<SubTexture name="femmeDOWN0004" x="5142" y="5210" width="1629" height="1572" frameX="-31" frameY="-4" frameWidth="1667" frameHeight="1632" />
+<SubTexture name="femmeDOWN0005" x="5142" y="5210" width="1629" height="1572" frameX="-31" frameY="-4" frameWidth="1667" frameHeight="1632" />
+<SubTexture name="femmeDOWN0006" x="3503" y="5210" width="1639" height="1583" frameX="-25" frameY="0" frameWidth="1667" frameHeight="1632" />
+<SubTexture name="femmeDOWN0007" x="3503" y="5210" width="1639" height="1583" frameX="-25" frameY="0" frameWidth="1667" frameHeight="1632" />
+<SubTexture name="femmeIDLE0000" x="8122" y="0" width="1708" height="1572" frameX="-2" frameY="-19" frameWidth="1710" frameHeight="1591" />
+<SubTexture name="femmeIDLE0001" x="8122" y="0" width="1708" height="1572" frameX="-2" frameY="-19" frameWidth="1710" frameHeight="1591" />
+<SubTexture name="femmeIDLE0002" x="0" y="6864" width="1710" height="1561" frameX="0" frameY="-20" frameWidth="1710" frameHeight="1591" />
+<SubTexture name="femmeIDLE0003" x="0" y="6864" width="1710" height="1561" frameX="0" frameY="-20" frameWidth="1710" frameHeight="1591" />
+<SubTexture name="femmeIDLE0004" x="8122" y="1572" width="1699" height="1565" frameX="-11" frameY="-8" frameWidth="1710" frameHeight="1591" />
+<SubTexture name="femmeIDLE0005" x="8122" y="1572" width="1699" height="1565" frameX="-11" frameY="-8" frameWidth="1710" frameHeight="1591" />
+<SubTexture name="femmeIDLE0006" x="8122" y="3137" width="1698" height="1562" frameX="-12" frameY="-4" frameWidth="1710" frameHeight="1591" />
+<SubTexture name="femmeIDLE0007" x="8122" y="3137" width="1698" height="1562" frameX="-12" frameY="-4" frameWidth="1710" frameHeight="1591" />
+<SubTexture name="femmeIDLE0008" x="8122" y="4699" width="1697" height="1561" frameX="-13" frameY="-1" frameWidth="1710" frameHeight="1591" />
+<SubTexture name="femmeIDLE0009" x="8122" y="4699" width="1697" height="1561" frameX="-13" frameY="-1" frameWidth="1710" frameHeight="1591" />
+<SubTexture name="femmeIDLE0010" x="1710" y="6864" width="1696" height="1561" frameX="-12" frameY="0" frameWidth="1710" frameHeight="1591" />
+<SubTexture name="femmeIDLE0011" x="1710" y="6864" width="1696" height="1561" frameX="-12" frameY="0" frameWidth="1710" frameHeight="1591" />
+<SubTexture name="femmeLEFT0000" x="4250" y="3492" width="1884" height="1683" frameX="-7" frameY="0" frameWidth="1891" frameHeight="1683" />
+<SubTexture name="femmeLEFT0001" x="4250" y="3492" width="1884" height="1683" frameX="-7" frameY="0" frameWidth="1891" frameHeight="1683" />
+<SubTexture name="femmeLEFT0002" x="6232" y="1683" width="1884" height="1680" frameX="-7" frameY="-3" frameWidth="1891" frameHeight="1683" />
+<SubTexture name="femmeLEFT0003" x="6232" y="1683" width="1884" height="1680" frameX="-7" frameY="-3" frameWidth="1891" frameHeight="1683" />
+<SubTexture name="femmeLEFT0004" x="6232" y="3363" width="1847" height="1665" frameX="-6" frameY="-10" frameWidth="1891" frameHeight="1683" />
+<SubTexture name="femmeLEFT0005" x="6232" y="3363" width="1847" height="1665" frameX="-6" frameY="-10" frameWidth="1891" frameHeight="1683" />
+<SubTexture name="femmeLEFT0006" x="0" y="5210" width="1838" height="1654" frameX="0" frameY="-11" frameWidth="1891" frameHeight="1683" />
+<SubTexture name="femmeLEFT0007" x="0" y="5210" width="1838" height="1654" frameX="0" frameY="-11" frameWidth="1891" frameHeight="1683" />
+<SubTexture name="femmeRIGHT0000" x="6232" y="0" width="1890" height="1683" frameX="0" frameY="-2" frameWidth="1898" frameHeight="1782" />
+<SubTexture name="femmeRIGHT0001" x="6232" y="0" width="1890" height="1683" frameX="0" frameY="-2" frameWidth="1898" frameHeight="1782" />
+<SubTexture name="femmeRIGHT0002" x="2352" y="3492" width="1898" height="1691" frameX="0" frameY="0" frameWidth="1898" frameHeight="1782" />
+<SubTexture name="femmeRIGHT0003" x="2352" y="3492" width="1898" height="1691" frameX="0" frameY="0" frameWidth="1898" frameHeight="1782" />
+<SubTexture name="femmeRIGHT0004" x="0" y="1767" width="1831" height="1725" frameX="-26" frameY="-49" frameWidth="1898" frameHeight="1782" />
+<SubTexture name="femmeRIGHT0005" x="0" y="1767" width="1831" height="1725" frameX="-26" frameY="-49" frameWidth="1898" frameHeight="1782" />
+<SubTexture name="femmeRIGHT0006" x="4419" y="0" width="1813" height="1718" frameX="-42" frameY="-64" frameWidth="1898" frameHeight="1782" />
+<SubTexture name="femmeRIGHT0007" x="4419" y="0" width="1813" height="1718" frameX="-42" frameY="-64" frameWidth="1898" frameHeight="1782" />
+<SubTexture name="femmeUP0000" x="0" y="0" width="2217" height="1767" frameX="-105" frameY="0" frameWidth="2352" frameHeight="1767" />
+<SubTexture name="femmeUP0001" x="0" y="0" width="2217" height="1767" frameX="-105" frameY="0" frameWidth="2352" frameHeight="1767" />
+<SubTexture name="femmeUP0002" x="2217" y="0" width="2202" height="1765" frameX="-113" frameY="-1" frameWidth="2352" frameHeight="1767" />
+<SubTexture name="femmeUP0003" x="2217" y="0" width="2202" height="1765" frameX="-113" frameY="-1" frameWidth="2352" frameHeight="1767" />
+<SubTexture name="femmeUP0004" x="1831" y="1767" width="2340" height="1723" frameX="-9" frameY="-42" frameWidth="2352" frameHeight="1767" />
+<SubTexture name="femmeUP0005" x="1831" y="1767" width="2340" height="1723" frameX="-9" frameY="-42" frameWidth="2352" frameHeight="1767" />
+<SubTexture name="femmeUP0006" x="0" y="3492" width="2352" height="1718" frameX="0" frameY="-47" frameWidth="2352" frameHeight="1767" />
+<SubTexture name="femmeUP0007" x="0" y="3492" width="2352" height="1718" frameX="0" frameY="-47" frameWidth="2352" frameHeight="1767" />
+</TextureAtlas>

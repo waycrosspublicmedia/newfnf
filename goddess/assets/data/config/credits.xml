@@ -1,0 +1,56 @@
+<menu name="Goddess Reflux Funkin">
+    <credit
+        name="Enoki"
+        desc="Director / Artist"
+        icon="Enoki"
+        portrait="false"
+        color="#ffffff"
+        size="140"
+        url="https://x.com/enoki_0822"
+    />
+    <credit
+        name="DJNoiseKitty"
+        desc="Composer"
+        icon="DJNoiseKitty"
+        portrait="false"
+        color="#ffffff"
+        size="120"
+        url="https://x.com/ThisIsCYANCAT"
+    />
+    <credit
+        name="LiruSapphire"
+        desc="Coder"
+        icon="LiruSapphire"
+        portrait="false"
+        color="#ffffff"
+        size="170"
+        url="https://x.com/LiruSapphire"
+    />
+    <credit
+        name="Buruaru"
+        desc="Menu Music Composer"
+        icon="buruaru"
+        portrait="false"
+        color="#ffffff"
+        size="120"
+        url="https://x.com/Buruaru1001"
+    />
+    <credit
+        name="Wakame"
+        desc="Charter"
+        icon="Wakame"
+        portrait="false"
+        color="#ffffff"
+        size="120"
+        url="https://www.youtube.com/@wakame-v2x"
+    />
+    <credit
+        name="Okuto"
+        desc="Voice actor"
+        icon="Okuto"
+        portrait="false"
+        color="#ffffff"
+        size="120"
+        url="https://x.com/okutobousou2"
+    />
+</menu>
