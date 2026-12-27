@@ -21,10 +21,45 @@
 
  // Files over 15 MB are stored in parts ([size, width, height, parts] in files.json).
  const split = {};
- const download = async url => {
+ // jsDelivr has several servers with the same files: when one is slow or refuses a file, the next one gets it.
+ const HOSTS = ['cdn.jsdelivr.net', 'testingcf.jsdelivr.net', 'fastly.jsdelivr.net', 'gcore.jsdelivr.net'];
+ const pause = ms => new Promise(r => setTimeout(r, ms));
+ const once = async (u, wait) => {
+  const stop = new AbortController(); let timer = setTimeout(() => stop.abort(), wait);
+  try {
+   const r = await fetch(u, {signal:stop.signal}); if (!r.ok) throw Error(r.status + ' ' + u);
+   clearTimeout(timer); timer = setTimeout(() => stop.abort(), wait * 4);
+   return await r.blob();
+  } finally { clearTimeout(timer); }
+ };
+ const sturdy = async u => {
+  const full = new URL(u, document.baseURI), at = HOSTS.indexOf(full.host);
+  for (let i = 0; ; i++) {
+   if (at >= 0) full.host = HOSTS[(at + i) % HOSTS.length];
+   try { return await once(full.href, 12000); } catch (e) { if (i >= 5) throw e; await pause(300 * (i + 1)); }
+  }
+ };
+ api.sturdy = sturdy;
+ const fetchAll = async url => {
   const list = split[url] ? Array.from({length:split[url]}, (_, i) => url.replace(/(\?|$)/, '.part' + i + '$1')) : [url];
-  const blobs = await Promise.all(list.map(async u => { const r = await fetch(u); if (!r.ok) throw Error(r.status + ' ' + u); return r.blob(); }));
+  const blobs = await Promise.all(list.map(sturdy));
   return blobs.length > 1 ? new Blob(blobs, {type:'image/png'}) : blobs[0];
+ };
+ // Every menu picture is downloaded once, while the start page shows, and stays here: no menu has to download again.
+ const kept = new Map();
+ const download = url => {
+  const have = kept.get(url); if (!have) return fetchAll(url);
+  if (!have.job) have.job = fetchAll(url).catch(e => { have.job = null; throw e; });
+  return have.job;
+ };
+ const MENU = /^assets\/(?:shared\/)?images\/(?:[^/]+\.png$|(?:fonts|ui|cursor|mainmenu|menu[^/]*|freeplay|storymenu|transitionSwag|icons|charSelect|resultScreen)\/[^]*\.png$)/i;
+ api.isMenu = id => MENU.test(id) && !/mainmenu\/upgrade/.test(id);
+ const keepMenus = () => {
+  const list = Object.keys(api.files).filter(api.isMenu).sort((a, b) => /resultScreen|charSelect/.test(a) - /resultScreen|charSelect/.test(b));
+  for (const id of list) kept.set(api.url(id), {job:null});
+  return () => { let next = 0;
+  const worker = async () => { while (next < list.length) { const u = api.url(list[next++]); try { await download(u); } catch (e) {} } };
+  for (let i = 0; i < 12; i++) worker(); };
  };
  // The largest sheets take over 100 MB of graphics memory each. Phones get those at half size (the game keeps using
  // the full size, so nothing moves), and so does any graphics card that can't hold the picture at all.
@@ -33,11 +68,11 @@
   if (!maxSide) { const gl = document.createElement('canvas').getContext('webgl'); maxSide = gl ? gl.getParameter(gl.MAX_TEXTURE_SIZE) : 4096; gl?.getExtension('WEBGL_lose_context')?.loseContext(); }
   return maxSide;
  };
- const smaller = async blob => {
+ const smaller = async (blob, menu) => {
   const v = new DataView(await blob.slice(0, 24).arrayBuffer());
   if (v.byteLength < 24 || v.getUint32(0) !== 0x89504e47) return null;
   const w = v.getUint32(16), h = v.getUint32(20); let k = 1;
-  while (Math.max(w, h) / k > limit() || api.mobile && w * h / k / k > 17e6) k *= 2;
+  while (Math.max(w, h) / k > limit() || api.mobile && w * h / k / k > (menu ? 6e6 : 17e6)) k *= 2;
   if (api.potato && w * h > 40000) k *= 2;
   return k > 1 ? {resizeWidth:Math.ceil(w / k), resizeHeight:Math.ceil(h / k), resizeQuality:'high'} : null;
  };
@@ -45,7 +80,7 @@
  api.picture = async url => {
   const blob = await download(url), base = {premultiplyAlpha:'premultiply'};
   if (window.createImageBitmap) {
-   const size = await smaller(blob);
+   const size = await smaller(blob, kept.has(url));
    if (size) try { return await createImageBitmap(blob, {...base, ...size}); } catch (e) {}
    try { return await createImageBitmap(blob, base); } catch (e) {}
   }
@@ -74,22 +109,25 @@
 
  api.stamp = document.querySelector('meta[name="game-stamp"]')?.content || '';
  const mb = v => (Math.round(v / 104857.6) / 10).toFixed(1);
- api.loading = (done, total, bytes = 0, all = 0) => {
+ api.loading = (done, total, bytes = 0, all = 0, message = '') => {
   const box = $('loading');
   if (done < 0) { box.hidden = true; $('progress').style.transform = 'scaleX(0)'; return; }
   box.hidden = false;
-  const p = all ? bytes / all : total ? done / total : 0;
+  const p = all ? bytes / all : message === 'Loading menus' || !total ? 0 : done / total;
   $('progress').style.transform = 'scaleX(' + p + ')';
-  $('load-text').textContent = Math.floor(p * 100) + '%' + (all ? '   |   ' + mb(bytes) + ' / ' + mb(all) + ' MB' : '');
+  $('status').textContent = message;
+  $('load-percent').textContent = Math.floor(p * 100) + '%';
+  $('load-bytes').textContent = all ? mb(bytes) + ' / ' + mb(all) + ' MB' : '';
  };
  // A tap nudges the picture, like in the other ports.
  $('loading').addEventListener('pointerdown', () => { const b = $('loading'); b.classList.remove('bump'); void b.offsetWidth; b.classList.add('bump'); });
  api.fail = e => { const p = $('error'); $('loading').hidden = true; p.textContent = e?.stack || String(e); p.hidden = false; console.error(e); };
 
- const get = async name => { const r = await fetch(name + '?v=' + build); if (!r.ok) throw Error(r.status + ' ' + name); return r.json(); };
+ const get = async name => { return JSON.parse(await (await sturdy(name + '?v=' + build)).text()); };
  async function init() {
   const index = await get('files.json');
   api.files = index.files; for (const [id, f] of Object.entries(api.files)) if (f[3]) split[api.url(id)] = f[3];
+  const startMenus = keepMenus();
   api.save = index.name || ''; api.fonts = index.fonts || {};
   const mobile = api.mobile = new URLSearchParams(location.search).has('mobile') || $('touch-option').checked;
   let done = 0; const total = index.packs.length + 1;
@@ -99,9 +137,11 @@
    return face.load().catch(e => console.warn('Font not loaded: ' + file, e));
   });
   await Promise.all([...index.packs.map(async p => { Object.assign(api.texts, await get(p)); api.boot(++done / total); }), Promise.all(fonts).then(() => api.boot(++done / total))]);
+  startMenus();
  }
  api.boot = p => { const b = $('play'); if (p < 1) b.textContent = 'Loading ' + Math.floor(p * 100) + '%'; };
- const script = src => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src + '?v=' + build; s.onload = ok; s.onerror = () => no(Error('Could not load ' + src)); document.head.append(s); });
+ const script = async src => { for (let i = 0; ; i++) try { return await addScript(src, i); } catch (e) { if (i >= 4) throw e; await pause(500 * (i + 1)); } };
+ const addScript = (src, i) => new Promise((ok, no) => { const s = document.createElement('script'); const u = new URL(src + '?v=' + build, document.baseURI), at = HOSTS.indexOf(u.host); if (at >= 0) u.host = HOSTS[(at + i) % HOSTS.length]; s.src = u.href; s.onload = ok; s.onerror = () => no(Error('Could not load ' + src)); document.head.append(s); });
 
  // How sharp the picture is: at least 720 lines like the other ports, up to 1080 on computers. Touch screens are small: 720 there.
  // The engine reads devicePixelRatio once, when it starts. A device that is too slow for it gets fewer lines next time.
@@ -130,6 +170,13 @@
   requestAnimationFrame(frame);
  };
 
+ // A phone short of memory can take the game's graphics away for good; then only a fresh start helps.
+ const watchGraphics = () => {
+  const canvas = document.querySelector('#openfl-content canvas'); if (!canvas) return setTimeout(watchGraphics, 500);
+  canvas.addEventListener('webglcontextlost', () => { $('lost').hidden = false; });
+ };
+ $('lost-reload').onclick = () => location.reload();
+
  const coarse = matchMedia('(pointer:coarse)').matches;
  const saved = localStorage.getItem('vslice-touch');
  for (const [id, key] of [['potato-option', 'vslice-potato'], ['shaders-option', 'vslice-no-shaders']]) $(id).checked = localStorage.getItem(key) === 'true';
@@ -151,6 +198,7 @@
    await script(wanted());
    $('start').hidden = true;
    watchSpeed();
+   watchGraphics();
    window.addEventListener('error', e => { if (e.error) api.fail(e.error); });
    lime.embed('Funkin', 'openfl-content', 0, 0, {allowHighDPI:true, parameters:{}});
   } catch (e) { api.fail(e); }

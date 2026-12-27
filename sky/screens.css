@@ -16,7 +16,8 @@
 /* The Codename ports' loading screen: the picture, a black bar that fills up, and how much has arrived. */
 html #loading .card{gap:6px!important;padding:14px 11.7vw max(10px,env(safe-area-inset-bottom))!important;background:color-mix(in srgb,var(--dt-dark,#111) 90%,transparent)}
 .load-bar{height:clamp(14px,3.4vh,26px);padding:clamp(3px,.7vh,5px);background:#000}.load-bar i{display:block;height:100%;width:100%;transform:scaleX(0);transform-origin:left;background:var(--dt-accent,var(--main));transition:transform .12s linear}
-#load-text{font:clamp(12px,2.4vh,18px) DTMod,system-ui,sans-serif;text-align:center;font-variant-numeric:tabular-nums;text-shadow:0 0 2px #000,0 1px 3px #000;min-height:1.3em}
+#status,html #loading .load-stats{font:clamp(12px,2.4vh,18px) DTMod,system-ui,sans-serif;font-variant-numeric:tabular-nums;text-shadow:0 0 2px #000,0 1px 3px #000;min-height:1.3em}
+#lost{position:fixed;inset:0;z-index:30;display:grid;place-content:center;justify-items:center;gap:16px;padding:20px;background:#000d;color:#fff;font:18px system-ui;text-align:center}#lost[hidden]{display:none}#lost button{font:inherit;padding:12px 22px;border:0;border-radius:8px;background:var(--main);color:var(--ink)}
 @keyframes bump{20%{transform:translateX(10px)}45%{transform:translateX(-8px)}70%{transform:translateX(5px)}}#loading.bump{animation:bump .22s}
 .build{margin:0;font-size:12px;opacity:.8}
 #error{position:fixed;inset:auto 0 0;max-height:50vh;overflow:auto;z-index:40;margin:0;background:#4e1020;color:#fff;padding:16px;white-space:pre-wrap;font:14px monospace}

@@ -5,10 +5,10 @@
 <title>VS. Whitty: X-Pansion</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="game-build" content="646629529c">
-<meta name="game-stamp" content="Build 7 | Dec 26, 2026, 11:52 PM">
+<meta name="game-build" content="f1c5d6d6b7">
+<meta name="game-stamp" content="Build 11 | Dec 27, 2026, 12:51 PM">
 <link rel="icon" href="logo.png">
-<link rel="stylesheet" href="screens.css?v=646629529c">
+<link rel="stylesheet" href="screens.css?v=f1c5d6d6b7">
 <!--dt--><link rel="stylesheet" href="diesmos-theme/theme.css?v=0b9e2e62ed"><style>@font-face{font-family:DTMod;src:url("diesmos-theme/font.ttf?v=0b9e2e62ed");font-display:swap}:root{--dt-accent:#ff9d2e;--dt-dark:#1a0a00;--dt-start-img:url("start.webp?v=0b9e2e62ed");--dt-load-img:url("loading.webp?v=0b9e2e62ed")}</style><script>window.DIESMOS_THEME={"name": "VS. Whitty: X-Pansion", "tag": "Back in the alley, louder than ever.", "startSel": "#start", "start": true, "base": "diesmos-theme/", "rev": "0b9e2e62ed"}</script><script src="diesmos-theme/theme.js?v=0b9e2e62ed" defer></script><!--/dt--></head>
 <body>
 <div id="openfl-content"></div>
@@ -21,14 +21,15 @@
    <label class="touch"><input type="checkbox" id="potato-option"> Potato sprites (less memory, blurrier)</label>
    <label class="touch"><input type="checkbox" id="shaders-option"> Disable shaders</label>
    <p class="credit">Ported by Diesmos Games</p>
-   <p class="build">Build 7 | Dec 26, 2026, 11:52 PM</p>
+   <p class="build">Build 11 | Dec 27, 2026, 12:51 PM</p>
   </div>
  </div>
 </section>
 <section id="loading" hidden>
- <div class="card"><div class="load-bar"><i id="progress"></i></div><div id="load-text"></div></div>
+ <div class="card"><div id="status" role="status"></div><div class="load-bar"><i id="progress"></i></div><div class="load-stats"><span id="load-bytes"></span><span id="load-percent">0%</span></div></div>
 </section>
+<section id="lost" hidden><p>Your device ran out of graphics memory.</p><button id="lost-reload">Reload the game</button></section>
 <pre id="error" hidden></pre>
-<script src="runtime.js?v=646629529c"></script>
+<script src="runtime.js?v=f1c5d6d6b7"></script>
 </body>
 </html>
